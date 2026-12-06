@@ -1,4 +1,4 @@
-"""Essay-phrase MP3s (all four Paper 2 works): one MP3 per question / answer, listed in _tools/epmp3/manifest.json, made into lhaudio/<clip id>.mp3, with lhaudio/index.json.
+"""Essay-phrase MP3s (all four Paper 2 works): one MP3 per question / answer, listed in _tools/epmp3/manifest.json, made into epaudio/<clip id>.mp3, with epaudio/index.json.
 
 Runs on GitHub (workflow epmp3.yml): it needs the internet to reach Microsoft Natural voices (edge-tts). French: Remy (Henri if unavailable); English: Ryan (Thomas if unavailable). Both men, kept exactly as Microsoft makes them.
     python3 _tools/epmp3/make.py --max 500      # make up to 500 missing clips; prints "remaining N"
