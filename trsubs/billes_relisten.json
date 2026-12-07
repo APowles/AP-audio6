@@ -1,0 +1,982 @@
+{
+ "large-v3|0-13|tempo1.0|plain|prompt0": [
+  [
+   0.0,
+   "Tu n'avais pas passé l'âge de ce genre de bêtisant ?"
+  ],
+  [
+   3.5,
+   "Non."
+  ],
+  [
+   3.8,
+   "Et le mal non plus !"
+  ],
+  [
+   6.0,
+   "Tu veux voir toi ?"
+  ],
+  [
+   8.5,
+   "On t'a égardé, tu vas t'en prendre une."
+  ],
+  [
+   11.0,
+   "Il y a un problème ?"
+  ]
+ ],
+ "large-v3|0-13|tempo1.0|plain|prompt1": [
+  [
+   0.0,
+   "Il y a un problème ?"
+  ]
+ ],
+ "large-v3|0-13|tempo1.0|boost|prompt0": [
+  [
+   0.0,
+   "Tu n'avais pas passé l'âge de ce genre de bêtisant ?"
+  ],
+  [
+   3.5,
+   "Non."
+  ],
+  [
+   3.8,
+   "Et le mal non plus !"
+  ],
+  [
+   6.0,
+   "Tu veux voir toi ?"
+  ],
+  [
+   8.5,
+   "Faut ne t'en garder, tu vas t'en prendre une."
+  ],
+  [
+   11.0,
+   "Il y a un problème ?"
+  ]
+ ],
+ "large-v3|0-13|tempo1.0|boost|prompt1": [
+  [
+   0.0,
+   "Dialogue en français, enfants, police, fuite, étoile jaune."
+  ]
+ ],
+ "large-v3|0-13|tempo0.8|plain|prompt0": [
+  [
+   0.0,
+   "Tu n'avais pas passé l'âge de ce genre de bêtise, hein ?"
+  ],
+  [
+   3.5,
+   "Non."
+  ],
+  [
+   3.7,
+   "Et le vin non plus !"
+  ],
+  [
+   4.8,
+   "Tu veux voir, toi ?"
+  ],
+  [
+   8.5,
+   "On t'a égardé, tu vas t'en prendre une."
+  ],
+  [
+   11.0,
+   "Il y a un problème ?"
+  ]
+ ],
+ "large-v3|0-13|tempo0.8|plain|prompt1": [
+  [
+   0.0,
+   "Sous-titrage Société Radio-Canada"
+  ]
+ ],
+ "large-v3|0-13|tempo0.8|boost|prompt0": [
+  [
+   0.0,
+   "Tu n'avais pas passé l'âge de ce genre de bêtise, hein ?"
+  ],
+  [
+   3.5,
+   "Non."
+  ],
+  [
+   3.7,
+   "Et le vin non plus !"
+  ],
+  [
+   4.8,
+   "Tu veux voir toi ?"
+  ],
+  [
+   8.5,
+   "On t'a égardé, tu vas t'en prendre une."
+  ],
+  [
+   11.0,
+   "Il y a un problème ?"
+  ]
+ ],
+ "large-v3|0-13|tempo0.8|boost|prompt1": [
+  [
+   0.0,
+   "Dialogue en français, enfants, police, fuite, étoile jaune."
+  ]
+ ],
+ "large-v3|22-27|tempo1.0|plain|prompt0": [
+  [
+   22.2,
+   "Vous direz à qui que ce soit que vous êtes juif."
+  ],
+  [
+   24.8,
+   "Promis."
+  ],
+  [
+   25.8,
+   "Tout."
+  ]
+ ],
+ "large-v3|22-27|tempo1.0|plain|prompt1": [
+  [
+   22.0,
+   "Vous direz à qui que ce soit que vous êtes juif."
+  ],
+  [
+   24.8,
+   "Promis."
+  ],
+  [
+   25.8,
+   "Jo."
+  ]
+ ],
+ "large-v3|22-27|tempo1.0|boost|prompt0": [
+  [
+   22.2,
+   "Vous direz à qui que ce soit que vous êtes juif."
+  ],
+  [
+   24.8,
+   "Promis."
+  ],
+  [
+   25.8,
+   "Tout."
+  ]
+ ],
+ "large-v3|22-27|tempo1.0|boost|prompt1": [
+  [
+   22.0,
+   "Vous direz à qui que ce soit que vous êtes juif."
+  ],
+  [
+   24.8,
+   "Promis."
+  ],
+  [
+   25.8,
+   "Tout."
+  ]
+ ],
+ "large-v3|22-27|tempo0.8|plain|prompt0": [
+  [
+   22.1,
+   "Vous direz à qui que ce soit que vous êtes juif."
+  ],
+  [
+   24.7,
+   "Promis."
+  ],
+  [
+   25.8,
+   "Tout."
+  ]
+ ],
+ "large-v3|22-27|tempo0.8|plain|prompt1": [
+  [
+   22.0,
+   "Vous direz à qui que ce soit que vous êtes juif."
+  ],
+  [
+   24.7,
+   "Promis."
+  ],
+  [
+   25.8,
+   "Tout."
+  ]
+ ],
+ "large-v3|22-27|tempo0.8|boost|prompt0": [
+  [
+   22.0,
+   "Vous direz à qui que ce soit que vous êtes juif."
+  ],
+  [
+   24.7,
+   "Promis."
+  ],
+  [
+   25.8,
+   "Tout."
+  ]
+ ],
+ "large-v3|22-27|tempo0.8|boost|prompt1": [
+  [
+   22.0,
+   "Vous direz à qui que ce soit que vous êtes juif."
+  ],
+  [
+   24.7,
+   "Promis."
+  ],
+  [
+   25.8,
+   "Tout."
+  ]
+ ],
+ "large-v3|36-47|tempo1.0|plain|prompt0": [
+  [
+   36.0,
+   "On va prendre une claque qui fait mal."
+  ],
+  [
+   41.5,
+   "Que de perdre la vie parce qu'on a peur d'en prendre une."
+  ],
+  [
+   44.9,
+   "Ça va aller."
+  ]
+ ],
+ "large-v3|36-47|tempo1.0|plain|prompt1": [
+  [
+   36.0,
+   "Sous-titrage Société Radio-Canada"
+  ]
+ ],
+ "large-v3|36-47|tempo1.0|boost|prompt0": [
+  [
+   36.0,
+   "Ça va aller."
+  ]
+ ],
+ "large-v3|36-47|tempo1.0|boost|prompt1": [
+  [
+   36.0,
+   "Générique"
+  ]
+ ],
+ "large-v3|36-47|tempo0.8|plain|prompt0": [
+  [
+   36.0,
+   "Il faut mieux prendre une claque qui fait mal."
+  ],
+  [
+   41.4,
+   "Que de perdre la vie parce qu'on a peur d'en prendre une."
+  ],
+  [
+   44.9,
+   "Ça va aller."
+  ]
+ ],
+ "large-v3|36-47|tempo0.8|plain|prompt1": [
+  [
+   36.0,
+   "Dialogue en français, enfants, police, fuite, étoile jaune."
+  ]
+ ],
+ "large-v3|36-47|tempo0.8|boost|prompt0": [
+  [
+   36.0,
+   "« Faut mieux prendre une claque qui fait mal, que de perdre la vie parce qu'on a peur d'en prendre une. Ça va aller. »"
+  ]
+ ],
+ "large-v3|36-47|tempo0.8|boost|prompt1": [
+  [
+   36.0,
+   "Générique"
+  ]
+ ],
+ "large-v3|72-81|tempo1.0|plain|prompt0": [
+  [
+   72.0,
+   "Je veux le voir, il me manque"
+  ],
+  [
+   76.0,
+   "On peut pas rester ensemble"
+  ],
+  [
+   77.5,
+   "C'est trop dangereux"
+  ],
+  [
+   78.7,
+   "Il faut regarder devant maintenant"
+  ]
+ ],
+ "large-v3|72-81|tempo1.0|plain|prompt1": [
+  [
+   72.0,
+   "Dialogue en français, enfants, police, fuite, étoile jaune."
+  ]
+ ],
+ "large-v3|72-81|tempo1.0|boost|prompt0": [
+  [
+   72.0,
+   "Je veux les voir, ils me manquent."
+  ],
+  [
+   76.5,
+   "On ne peut pas rester ensemble, c'est trop dangereux."
+  ],
+  [
+   79.2,
+   "Allez, allez, il faut regarder devant maintenant."
+  ]
+ ],
+ "large-v3|72-81|tempo1.0|boost|prompt1": [
+  [
+   72.0,
+   "Dialogue en français, enfants, police, fuite, étoile jaune."
+  ]
+ ],
+ "large-v3|72-81|tempo0.8|plain|prompt0": [
+  [
+   72.0,
+   "Je veux le voir, il me manque."
+  ],
+  [
+   76.5,
+   "On ne peut pas rester ensemble."
+  ],
+  [
+   78.0,
+   "C'est trop doux."
+  ],
+  [
+   78.9,
+   "Allez, allez, il faut regarder devant maintenant."
+  ]
+ ],
+ "large-v3|72-81|tempo0.8|plain|prompt1": [
+  [
+   72.0,
+   "Dialogue en français, enfants, police, fuite, étoile jaune."
+  ]
+ ],
+ "large-v3|72-81|tempo0.8|boost|prompt0": [
+  [
+   72.0,
+   "Je veux le voir, il me manque."
+  ],
+  [
+   76.5,
+   "On ne peut pas rester ensemble, c'est trop doux."
+  ],
+  [
+   78.9,
+   "Allez, allez, il faut regarder devant maintenant."
+  ]
+ ],
+ "large-v3|72-81|tempo0.8|boost|prompt1": [
+  [
+   72.0,
+   "Dialogue en français, enfants, police, fuite, étoile jaune."
+  ]
+ ],
+ "large-v3|88-97|tempo1.0|plain|prompt0": [
+  [
+   88.0,
+   "Personne ne bouge."
+  ],
+  [
+   90.0,
+   "Non, toi tu restes là."
+  ],
+  [
+   91.0,
+   "On s'en sortira jamais."
+  ],
+  [
+   92.0,
+   "Dis pas ça."
+  ],
+  [
+   93.0,
+   "T'inquiète, l'espoir ne lâche rien."
+  ]
+ ],
+ "large-v3|88-97|tempo1.0|plain|prompt1": [
+  [
+   88.0,
+   "Dialogue en français, enfants, police, fuite, étoile jaune."
+  ]
+ ],
+ "large-v3|88-97|tempo1.0|boost|prompt0": [
+  [
+   88.0,
+   "Personne ne bouge."
+  ],
+  [
+   90.0,
+   "Toi tu restes là."
+  ],
+  [
+   91.0,
+   "On s'en sortira jamais."
+  ],
+  [
+   92.0,
+   "Dis pas ça."
+  ],
+  [
+   93.0,
+   "T'inquiète l'espoir, on lâche rien."
+  ]
+ ],
+ "large-v3|88-97|tempo1.0|boost|prompt1": [
+  [
+   88.0,
+   "Dialogue en français, enfants, police, fuite, étoile jaune."
+  ]
+ ],
+ "large-v3|88-97|tempo0.8|plain|prompt0": [
+  [
+   88.0,
+   "Personne n'a vu ce qu'il y a dans toi, tu restes là."
+  ],
+  [
+   90.9,
+   "On s'en sortira jamais."
+  ],
+  [
+   92.2,
+   "N'oublie pas ça."
+  ],
+  [
+   93.4,
+   "Tant qu'il y a de l'espoir, on lâche rien."
+  ]
+ ],
+ "large-v3|88-97|tempo0.8|plain|prompt1": [
+  [
+   88.0,
+   "Sous-titrage Société Radio-Canada"
+  ]
+ ],
+ "large-v3|88-97|tempo0.8|boost|prompt0": [
+  [
+   88.0,
+   "Personne n'a vu ce qu'il y a dans toi, tu restes là."
+  ],
+  [
+   90.9,
+   "On s'en sortira jamais."
+  ],
+  [
+   92.2,
+   "N'oublie pas ça."
+  ],
+  [
+   93.4,
+   "Tant qu'il y a de l'espoir, on lâche rien."
+  ]
+ ],
+ "large-v3|88-97|tempo0.8|boost|prompt1": [
+  [
+   88.0,
+   "Sous-titrage ST' 501"
+  ]
+ ],
+ "large-v3|97-109|tempo1.0|plain|prompt0": [
+  [
+   97.0,
+   "Tiens, t'as l'air d'y tenir, si tu continues à te battre, à tenir ta vie serrée dans ton poing, comme ça, tu vas t'en sortir."
+  ]
+ ],
+ "large-v3|97-109|tempo1.0|plain|prompt1": [
+  [
+   97.0,
+   "Dialogue en français, enfants, police, fuite, étoile jaune."
+  ]
+ ],
+ "large-v3|97-109|tempo1.0|boost|prompt0": [
+  [
+   97.0,
+   "Tiens, t'as l'air d'y tenir, si tu continues à te battre, à tenir ta vie serrée dans ton poing, comme ça, tu vas t'en sortir."
+  ]
+ ],
+ "large-v3|97-109|tempo1.0|boost|prompt1": [
+  [
+   97.0,
+   "Dialogue en français, enfants, police, fuite, étoile jaune."
+  ]
+ ],
+ "large-v3|97-109|tempo0.8|plain|prompt0": [
+  [
+   97.0,
+   "Tiens, t'as gardé tenir, si tu continues à te battre, à tenir ta vie serrée dans ton poing, comme ça, tu vas t'en sortir."
+  ]
+ ],
+ "large-v3|97-109|tempo0.8|plain|prompt1": [
+  [
+   97.0,
+   "Sous-titrage Société Radio-Canada"
+  ]
+ ],
+ "large-v3|97-109|tempo0.8|boost|prompt0": [
+  [
+   97.0,
+   "Tiens, t'as gardé tenir, si tu continues à te battre, à tenir ta vie serrée dans ton poing, comme ça, tu vas t'en sortir."
+  ]
+ ],
+ "large-v3|97-109|tempo0.8|boost|prompt1": [
+  [
+   97.0,
+   "Sous-titrage Société Radio-Canada"
+  ]
+ ],
+ "medium|0-13|tempo1.0|plain|prompt0": [
+  [
+   0.0,
+   "Sous-titres réalisés para la communauté d'Amara.org"
+  ]
+ ],
+ "medium|0-13|tempo1.0|plain|prompt1": [
+  [
+   0.0,
+   "Dialogue en français, enfants, police, fuite, étoile jaune."
+  ]
+ ],
+ "medium|0-13|tempo1.0|boost|prompt0": [
+  [
+   0.0,
+   "Sous-titres réalisés para la communauté d'Amara.org"
+  ]
+ ],
+ "medium|0-13|tempo1.0|boost|prompt1": [
+  [
+   0.0,
+   "Dialogue en français, enfants, police, fuite, étoile jaune."
+  ]
+ ],
+ "medium|0-13|tempo0.8|plain|prompt0": [
+  [
+   0.0,
+   "..."
+  ]
+ ],
+ "medium|0-13|tempo0.8|plain|prompt1": [
+  [
+   0.0,
+   "Dialogue en français, enfants, police, fuite, étoile jaune."
+  ]
+ ],
+ "medium|0-13|tempo0.8|boost|prompt0": [
+  [
+   0.0,
+   "..."
+  ]
+ ],
+ "medium|0-13|tempo0.8|boost|prompt1": [
+  [
+   0.0,
+   "..."
+  ]
+ ],
+ "medium|22-27|tempo1.0|plain|prompt0": [
+  [
+   22.0,
+   "Vous direz à qui que ce soit que vous êtes juif."
+  ],
+  [
+   24.0,
+   "Promis."
+  ],
+  [
+   25.0,
+   "Tout."
+  ]
+ ],
+ "medium|22-27|tempo1.0|plain|prompt1": [
+  [
+   22.0,
+   "Vous direz à qui que ce soit que vous êtes juif."
+  ],
+  [
+   24.0,
+   "Promis."
+  ],
+  [
+   25.0,
+   "Tout."
+  ]
+ ],
+ "medium|22-27|tempo1.0|boost|prompt0": [
+  [
+   22.0,
+   "Vous direz à qui que ce soit que vous êtes juif."
+  ],
+  [
+   24.0,
+   "Promis."
+  ],
+  [
+   25.0,
+   "Tout."
+  ]
+ ],
+ "medium|22-27|tempo1.0|boost|prompt1": [
+  [
+   22.0,
+   "Vous direz à qui que ce soit que vous êtes juif."
+  ],
+  [
+   24.0,
+   "Promis."
+  ],
+  [
+   25.0,
+   "Tout."
+  ]
+ ],
+ "medium|22-27|tempo0.8|plain|prompt0": [
+  [
+   22.0,
+   "Vous direz à qui que ce soit que vous êtes juif."
+  ],
+  [
+   24.4,
+   "Promis."
+  ],
+  [
+   25.2,
+   "Tout."
+  ]
+ ],
+ "medium|22-27|tempo0.8|plain|prompt1": [
+  [
+   22.0,
+   "Vous direz à qui que ce soit que vous êtes juifs."
+  ],
+  [
+   24.4,
+   "Promis."
+  ],
+  [
+   25.2,
+   "Tout."
+  ]
+ ],
+ "medium|22-27|tempo0.8|boost|prompt0": [
+  [
+   22.0,
+   "Vous direz à qui ça sera que vous êtes juif ?"
+  ],
+  [
+   24.4,
+   "Promis."
+  ],
+  [
+   25.2,
+   "Tout."
+  ]
+ ],
+ "medium|22-27|tempo0.8|boost|prompt1": [
+  [
+   22.0,
+   "Vous direz à qui que ce soit que vous êtes juifs."
+  ],
+  [
+   24.4,
+   "Promis."
+  ],
+  [
+   25.2,
+   "Tout."
+  ]
+ ],
+ "medium|36-47|tempo1.0|plain|prompt0": [
+  [
+   36.0,
+   "Sous-titres réalisés para la communauté d'Amara.org"
+  ]
+ ],
+ "medium|36-47|tempo1.0|plain|prompt1": [
+  [
+   36.0,
+   "Dialogue en français, enfants, police, fuite."
+  ]
+ ],
+ "medium|36-47|tempo1.0|boost|prompt0": [
+  [
+   36.0,
+   "Sous-titres réalisés para la communauté d'Amara.org"
+  ]
+ ],
+ "medium|36-47|tempo1.0|boost|prompt1": [
+  [
+   36.0,
+   "Dialogue en français, enfants, police, fuite, étoile jaune."
+  ]
+ ],
+ "medium|36-47|tempo0.8|plain|prompt0": [
+  [
+   36.0,
+   "Sous-titres réalisés para la communauté d'Amara.org"
+  ]
+ ],
+ "medium|36-47|tempo0.8|plain|prompt1": [
+  [
+   36.0,
+   "Dialogue en français."
+  ]
+ ],
+ "medium|36-47|tempo0.8|boost|prompt0": [
+  [
+   36.0,
+   "Sous-titres réalisés para la communauté d'Amara.org"
+  ]
+ ],
+ "medium|36-47|tempo0.8|boost|prompt1": [
+  [
+   36.0,
+   "Dialogue en français, enfants, police, fuite, étoile jaune."
+  ]
+ ],
+ "medium|72-81|tempo1.0|plain|prompt0": [
+  [
+   72.0,
+   "Sous-titres réalisés para la communauté d'Amara.org"
+  ]
+ ],
+ "medium|72-81|tempo1.0|plain|prompt1": [
+  [
+   72.0,
+   "Je veux les voir, ils me manquent."
+  ],
+  [
+   76.3,
+   "On ne peut pas rester ensemble, c'est trop dangereux, il faut regarder devant maintenant."
+  ]
+ ],
+ "medium|72-81|tempo1.0|boost|prompt0": [
+  [
+   72.0,
+   "Sous-titres réalisés para la communauté d'Amara.org"
+  ]
+ ],
+ "medium|72-81|tempo1.0|boost|prompt1": [
+  [
+   72.0,
+   "Je veux les voir, ils me manquent."
+  ],
+  [
+   76.3,
+   "On ne peut pas rester ensemble, c'est trop dangereux, il faut regarder devant maintenant."
+  ]
+ ],
+ "medium|72-81|tempo0.8|plain|prompt0": [
+  [
+   72.0,
+   "Sous-titres réalisés para la communauté d'Amara.org"
+  ]
+ ],
+ "medium|72-81|tempo0.8|plain|prompt1": [
+  [
+   72.0,
+   "J'voulais voir, j'me manque."
+  ],
+  [
+   76.5,
+   "On peut pas rester ensemble, Joseph, c'est trop dangereux."
+  ],
+  [
+   79.1,
+   "Allez, allez, il faut regarder devant maintenant."
+  ]
+ ],
+ "medium|72-81|tempo0.8|boost|prompt0": [
+  [
+   72.0,
+   "Sous-titres réalisés para la communauté d'Amara.org"
+  ]
+ ],
+ "medium|72-81|tempo0.8|boost|prompt1": [
+  [
+   72.0,
+   "Je veux les voir, ils me manquent."
+  ],
+  [
+   76.5,
+   "On peut pas rester ensemble, Joseph, c'est trop doux."
+  ],
+  [
+   79.1,
+   "Allez, allez, il faut regarder devant maintenant."
+  ]
+ ],
+ "medium|88-97|tempo1.0|plain|prompt0": [
+  [
+   88.0,
+   "Personne ne bouge."
+  ],
+  [
+   90.0,
+   "Non, toi tu restes là."
+  ],
+  [
+   91.0,
+   "On s'en sortirait jamais."
+  ],
+  [
+   92.0,
+   "Qui va ça ?"
+  ],
+  [
+   93.0,
+   "Tant qu'il y a de l'espoir, on ne lâche rien."
+  ]
+ ],
+ "medium|88-97|tempo1.0|plain|prompt1": [
+  [
+   88.0,
+   "Dialogue en français, enfants, police, fuite, étoile jaune."
+  ]
+ ],
+ "medium|88-97|tempo1.0|boost|prompt0": [
+  [
+   88.0,
+   "Personne ne bouge."
+  ],
+  [
+   90.0,
+   "Non, toi tu restes là."
+  ],
+  [
+   91.0,
+   "On s'en sortirait jamais."
+  ],
+  [
+   92.0,
+   "Qu'est-ce que c'est ?"
+  ],
+  [
+   93.0,
+   "Tant qu'il y a de l'espoir, on ne lâche rien."
+  ]
+ ],
+ "medium|88-97|tempo1.0|boost|prompt1": [
+  [
+   88.0,
+   "Dialogue en français, enfants, police, fuite, étoile jaune."
+  ]
+ ],
+ "medium|88-97|tempo0.8|plain|prompt0": [
+  [
+   88.0,
+   "Personne n'a honte."
+  ],
+  [
+   90.2,
+   "En tout cas, tu restes là."
+  ],
+  [
+   91.0,
+   "On s'en sortira jamais."
+  ],
+  [
+   92.2,
+   "Tu vois ça ?"
+  ],
+  [
+   93.4,
+   "T'inquiètes l'espoir, ma chérie."
+  ]
+ ],
+ "medium|88-97|tempo0.8|plain|prompt1": [
+  [
+   88.0,
+   "Dialogue en français, enfants, police, fuite."
+  ]
+ ],
+ "medium|88-97|tempo0.8|boost|prompt0": [
+  [
+   88.0,
+   "Personne n'a honte, en toi tu restes là."
+  ],
+  [
+   90.8,
+   "On s'en sortira jamais."
+  ],
+  [
+   92.0,
+   "Tu vois ça ?"
+  ],
+  [
+   93.2,
+   "T'inquiètes l'espoir, ma chérie."
+  ]
+ ],
+ "medium|88-97|tempo0.8|boost|prompt1": [
+  [
+   88.0,
+   "Dialogue en français, enfants, police, fuite."
+  ]
+ ],
+ "medium|97-109|tempo1.0|plain|prompt0": [
+  [
+   97.0,
+   "Tiens, t'as l'air d'y tenir. Si tu continues à te battre, à tenir ta vie serrée dans ton poing, comme ça, tu vas t'en sortir."
+  ]
+ ],
+ "medium|97-109|tempo1.0|plain|prompt1": [
+  [
+   97.0,
+   "Dialogue en français."
+  ]
+ ],
+ "medium|97-109|tempo1.0|boost|prompt0": [
+  [
+   97.0,
+   "Tiens, t'as l'air d'y tenir. Si tu continues à te battre, à tenir ta vie serrée dans ton poing, comme ça, tu vas t'en sortir."
+  ]
+ ],
+ "medium|97-109|tempo1.0|boost|prompt1": [
+  [
+   97.0,
+   "Dialogue en français."
+  ]
+ ],
+ "medium|97-109|tempo0.8|plain|prompt0": [
+  [
+   97.0,
+   "Tien, t'as gardé de tenir. Si tu continues à te battre, à tenir ta vie si elle est dans ton poing, comme ça, tu vas t'en sortir."
+  ]
+ ],
+ "medium|97-109|tempo0.8|plain|prompt1": [
+  [
+   97.0,
+   "Dialogue en français."
+  ]
+ ],
+ "medium|97-109|tempo0.8|boost|prompt0": [
+  [
+   97.0,
+   "Tien, t'as gardé de tenir. Si tu continues à te battre, à tenir ta vie sérée dans ton feu, comme ça, tu vas t'en sortir."
+  ]
+ ],
+ "medium|97-109|tempo0.8|boost|prompt1": [
+  [
+   97.0,
+   "Dialogue en français."
+  ]
+ ]
+}
