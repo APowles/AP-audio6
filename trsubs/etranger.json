@@ -1,0 +1,110 @@
+{
+ "duration": 83.008,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "text": "Pourquoi as-tu tué cet homme ?",
+   "no_speech": 0.09,
+   "avg_logprob": -0.18
+  },
+  {
+   "start": 4.0,
+   "end": 6.0,
+   "text": "Pourquoi avoir brisé ce bonheur qui nous attendait ?",
+   "no_speech": 0.09,
+   "avg_logprob": -0.18
+  },
+  {
+   "start": 12.0,
+   "end": 15.0,
+   "text": "Vous portez en vous le poids d'un péché dont il faut vous débarrasser.",
+   "no_speech": 0.09,
+   "avg_logprob": -0.18
+  },
+  {
+   "start": 16.0,
+   "end": 19.0,
+   "text": "Il y a des choses dans votre geste qui nous échappent et nous aurons besoin que vous nous aidiez.",
+   "no_speech": 0.09,
+   "avg_logprob": -0.18
+  },
+  {
+   "start": 19.0,
+   "end": 20.0,
+   "text": "Allez, comprenez.",
+   "no_speech": 0.09,
+   "avg_logprob": -0.18
+  },
+  {
+   "start": 22.0,
+   "end": 24.0,
+   "text": "Le mort, regrettez-vous votre acte.",
+   "no_speech": 0.09,
+   "avg_logprob": -0.18
+  },
+  {
+   "start": 31.0,
+   "end": 33.0,
+   "text": "Pourquoi étiez-vous armés d'un rébol maire ?",
+   "no_speech": 0.01,
+   "avg_logprob": -0.23
+  },
+  {
+   "start": 36.0,
+   "end": 38.0,
+   "text": "Et pourquoi revenir vers cet endroit à procès des morts ?",
+   "no_speech": 0.01,
+   "avg_logprob": -0.23
+  },
+  {
+   "start": 42.0,
+   "end": 44.0,
+   "text": "Moi aussi, je me demande parfois si je t'aime.",
+   "no_speech": 0.01,
+   "avg_logprob": -0.23
+  },
+  {
+   "start": 47.0,
+   "end": 49.0,
+   "text": "C'est bizarre, pas comme les autres.",
+   "no_speech": 0.01,
+   "avg_logprob": -0.23
+  },
+  {
+   "start": 53.0,
+   "end": 55.0,
+   "text": "Monsieur le Président, Meursault est innocent.",
+   "no_speech": 0.01,
+   "avg_logprob": -0.23
+  },
+  {
+   "start": 56.0,
+   "end": 57.0,
+   "text": "C'était un accident ?",
+   "no_speech": 0.01,
+   "avg_logprob": -0.23
+  },
+  {
+   "start": 61.0,
+   "end": 64.0,
+   "text": "Avez-vous vu monsieur Meursault pleurer ?",
+   "no_speech": 0.01,
+   "avg_logprob": -0.12
+  },
+  {
+   "start": 65.0,
+   "end": 67.0,
+   "text": "Mais l'avez-vous vu qu'il ne pleurait pas ?",
+   "no_speech": 0.01,
+   "avg_logprob": -0.12
+  },
+  {
+   "start": 76.0,
+   "end": 79.0,
+   "text": "Maman disait souvent qu'on nous aimait tout à fait malheureux.",
+   "no_speech": 0.01,
+   "avg_logprob": -0.12
+  }
+ ]
+}

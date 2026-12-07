@@ -1,0 +1,61 @@
+{
+ "duration": 81.024,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 6.0,
+   "text": "C'est l'histoire d'un homme qui tombe d'un immeuble de 50 étages.",
+   "no_speech": 0.6,
+   "avg_logprob": -0.14
+  },
+  {
+   "start": 6.0,
+   "end": 11.0,
+   "text": "Le mec, au fur et à mesure de sa chute, il se répète sans cesse pour se rassurer.",
+   "no_speech": 0.6,
+   "avg_logprob": -0.14
+  },
+  {
+   "start": 11.0,
+   "end": 18.0,
+   "text": "Jusqu'ici, tout va bien. Jusqu'ici, tout va bien. Jusqu'ici, tout va bien.",
+   "no_speech": 0.6,
+   "avg_logprob": -0.14
+  },
+  {
+   "start": 18.0,
+   "end": 24.0,
+   "text": "Mais l'important, c'est pas la chute, c'est l'atterrissage.",
+   "no_speech": 0.6,
+   "avg_logprob": -0.14
+  },
+  {
+   "start": 24.0,
+   "end": 53.0,
+   "text": "Il y a deux jours, il avait sévèrement blessé un jeune de la cité pendant une garde à vue.",
+   "no_speech": 0.47,
+   "avg_logprob": -0.24
+  },
+  {
+   "start": 53.0,
+   "end": 56.0,
+   "text": "Il est mortel en vérité, putain.",
+   "no_speech": 0.63,
+   "avg_logprob": -0.35
+  },
+  {
+   "start": 56.0,
+   "end": 57.0,
+   "text": "Alors, qu'est-ce que tu vas en faire?",
+   "no_speech": 0.63,
+   "avg_logprob": -0.35
+  },
+  {
+   "start": 57.0,
+   "end": 58.0,
+   "text": "Vas-y, on verra si il y a des mineurs.",
+   "no_speech": 0.63,
+   "avg_logprob": -0.35
+  }
+ ]
+}

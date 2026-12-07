@@ -1,0 +1,348 @@
+{
+ "duration": 108.5013125,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 2.0,
+   "text": "T'avais pas passé l'âge de ce genre de bêtises, hein ?",
+   "no_speech": 0.12,
+   "avg_logprob": -0.31
+  },
+  {
+   "start": 2.0,
+   "end": 3.0,
+   "text": "Non.",
+   "no_speech": 0.12,
+   "avg_logprob": -0.31
+  },
+  {
+   "start": 3.0,
+   "end": 4.0,
+   "text": "Et non pas non plus !",
+   "no_speech": 0.12,
+   "avg_logprob": -0.31
+  },
+  {
+   "start": 5.0,
+   "end": 6.0,
+   "text": "Prends ça !",
+   "no_speech": 0.12,
+   "avg_logprob": -0.31
+  },
+  {
+   "start": 6.0,
+   "end": 7.0,
+   "text": "Tu vas voir toi.",
+   "no_speech": 0.12,
+   "avg_logprob": -0.31
+  },
+  {
+   "start": 7.0,
+   "end": 9.0,
+   "text": "On te regarde, tu vas t'en prendre une.",
+   "no_speech": 0.12,
+   "avg_logprob": -0.31
+  },
+  {
+   "start": 10.0,
+   "end": 11.0,
+   "text": "Il y a un problème ?",
+   "no_speech": 0.12,
+   "avg_logprob": -0.31
+  },
+  {
+   "start": 12.0,
+   "end": 13.0,
+   "text": "Faut partir d'ici.",
+   "no_speech": 0.12,
+   "avg_logprob": -0.31
+  },
+  {
+   "start": 14.0,
+   "end": 15.0,
+   "text": "Mais c'est trop dangereux.",
+   "no_speech": 0.12,
+   "avg_logprob": -0.31
+  },
+  {
+   "start": 15.0,
+   "end": 16.0,
+   "text": "Baisse-toi !",
+   "no_speech": 0.12,
+   "avg_logprob": -0.31
+  },
+  {
+   "start": 18.0,
+   "end": 23.0,
+   "text": "Vous allez me jurer que jamais vous direz à qui que ce soit que vous êtes juif.",
+   "no_speech": 0.12,
+   "avg_logprob": -0.31
+  },
+  {
+   "start": 23.0,
+   "end": 24.0,
+   "text": "Promis.",
+   "no_speech": 0.12,
+   "avg_logprob": -0.31
+  },
+  {
+   "start": 24.0,
+   "end": 25.0,
+   "text": "Tu ?",
+   "no_speech": 0.12,
+   "avg_logprob": -0.31
+  },
+  {
+   "start": 27.0,
+   "end": 28.0,
+   "text": "T'es juif ?",
+   "no_speech": 0.12,
+   "avg_logprob": -0.31
+  },
+  {
+   "start": 28.0,
+   "end": 29.0,
+   "text": "Non, non.",
+   "no_speech": 0.12,
+   "avg_logprob": -0.31
+  },
+  {
+   "start": 29.0,
+   "end": 30.0,
+   "text": "Non, non.",
+   "no_speech": 0.0,
+   "avg_logprob": -0.16
+  },
+  {
+   "start": 30.0,
+   "end": 31.0,
+   "text": "Arrêtez !",
+   "no_speech": 0.0,
+   "avg_logprob": -0.16
+  },
+  {
+   "start": 31.0,
+   "end": 32.0,
+   "text": "Je sais que t'es juif !",
+   "no_speech": 0.0,
+   "avg_logprob": -0.16
+  },
+  {
+   "start": 32.0,
+   "end": 33.0,
+   "text": "Est-ce que t'es juif ?",
+   "no_speech": 0.0,
+   "avg_logprob": -0.16
+  },
+  {
+   "start": 33.0,
+   "end": 34.0,
+   "text": "Non !",
+   "no_speech": 0.0,
+   "avg_logprob": -0.16
+  },
+  {
+   "start": 34.0,
+   "end": 35.0,
+   "text": "Je sais que t'es juif !",
+   "no_speech": 0.0,
+   "avg_logprob": -0.16
+  },
+  {
+   "start": 35.0,
+   "end": 36.0,
+   "text": "Non, je suis pas juif !",
+   "no_speech": 0.0,
+   "avg_logprob": -0.16
+  },
+  {
+   "start": 39.0,
+   "end": 41.0,
+   "text": "Vous me prenez une claque et c'est mal.",
+   "no_speech": 0.0,
+   "avg_logprob": -0.16
+  },
+  {
+   "start": 41.0,
+   "end": 44.0,
+   "text": "Que de perdre la vie parce qu'on a peur d'en prendre une.",
+   "no_speech": 0.0,
+   "avg_logprob": -0.16
+  },
+  {
+   "start": 45.0,
+   "end": 46.0,
+   "text": "Ça va aller.",
+   "no_speech": 0.0,
+   "avg_logprob": -0.16
+  },
+  {
+   "start": 50.0,
+   "end": 52.0,
+   "text": "Ça y est, on a été partis.",
+   "no_speech": 0.0,
+   "avg_logprob": -0.16
+  },
+  {
+   "start": 53.0,
+   "end": 54.0,
+   "text": "Attention !",
+   "no_speech": 0.0,
+   "avg_logprob": -0.16
+  },
+  {
+   "start": 55.0,
+   "end": 58.0,
+   "text": "Voyager, libre, comme on l'avait jamais été.",
+   "no_speech": 0.0,
+   "avg_logprob": -0.16
+  },
+  {
+   "start": 58.0,
+   "end": 59.0,
+   "text": "Tu sais que tu pues des pieds, toi ?",
+   "no_speech": 0.0,
+   "avg_logprob": -0.15
+  },
+  {
+   "start": 59.0,
+   "end": 60.0,
+   "text": "Toi, tu pues du cul.",
+   "no_speech": 0.0,
+   "avg_logprob": -0.15
+  },
+  {
+   "start": 60.0,
+   "end": 62.0,
+   "text": "Je te porterai jusqu'au bout du monde s'il le fallait.",
+   "no_speech": 0.0,
+   "avg_logprob": -0.15
+  },
+  {
+   "start": 63.0,
+   "end": 64.0,
+   "text": "Tout le monde avait peur.",
+   "no_speech": 0.0,
+   "avg_logprob": -0.15
+  },
+  {
+   "start": 65.0,
+   "end": 67.0,
+   "text": "Même si tout le monde faisait semblant.",
+   "no_speech": 0.0,
+   "avg_logprob": -0.15
+  },
+  {
+   "start": 69.0,
+   "end": 71.0,
+   "text": "On a fini pour oublier qu'on refusait quelque chose.",
+   "no_speech": 0.0,
+   "avg_logprob": -0.15
+  },
+  {
+   "start": 74.0,
+   "end": 75.0,
+   "text": "Je veux le voir.",
+   "no_speech": 0.0,
+   "avg_logprob": -0.15
+  },
+  {
+   "start": 75.0,
+   "end": 76.0,
+   "text": "Je me manque.",
+   "no_speech": 0.0,
+   "avg_logprob": -0.15
+  },
+  {
+   "start": 76.0,
+   "end": 78.0,
+   "text": "On peut pas rester ensemble.",
+   "no_speech": 0.0,
+   "avg_logprob": -0.15
+  },
+  {
+   "start": 78.0,
+   "end": 79.0,
+   "text": "C'est trop dangereux.",
+   "no_speech": 0.0,
+   "avg_logprob": -0.15
+  },
+  {
+   "start": 79.0,
+   "end": 82.0,
+   "text": "Il faut regarder devant maintenant et pas te retourner.",
+   "no_speech": 0.0,
+   "avg_logprob": -0.15
+  },
+  {
+   "start": 86.0,
+   "end": 87.0,
+   "text": "Police ! Ouvrez !",
+   "no_speech": 0.0,
+   "avg_logprob": -0.15
+  },
+  {
+   "start": 89.0,
+   "end": 90.0,
+   "text": "Personne ne bouge.",
+   "no_speech": 0.02,
+   "avg_logprob": -0.17
+  },
+  {
+   "start": 90.0,
+   "end": 91.0,
+   "text": "Tu restes là.",
+   "no_speech": 0.02,
+   "avg_logprob": -0.17
+  },
+  {
+   "start": 91.0,
+   "end": 92.0,
+   "text": "On s'en sortirait jamais.",
+   "no_speech": 0.02,
+   "avg_logprob": -0.17
+  },
+  {
+   "start": 92.0,
+   "end": 93.0,
+   "text": "C'est pas ça.",
+   "no_speech": 0.02,
+   "avg_logprob": -0.17
+  },
+  {
+   "start": 93.0,
+   "end": 95.0,
+   "text": "Tant qu'il y a de l'espoir, on lâche rien.",
+   "no_speech": 0.02,
+   "avg_logprob": -0.17
+  },
+  {
+   "start": 99.0,
+   "end": 101.0,
+   "text": "Tiens, t'as l'air d'y tenir.",
+   "no_speech": 0.02,
+   "avg_logprob": -0.17
+  },
+  {
+   "start": 101.0,
+   "end": 103.0,
+   "text": "Si tu continues à te battre,",
+   "no_speech": 0.02,
+   "avg_logprob": -0.17
+  },
+  {
+   "start": 104.0,
+   "end": 106.0,
+   "text": "à tenir ta vie serrée dans ton poing,",
+   "no_speech": 0.02,
+   "avg_logprob": -0.17
+  },
+  {
+   "start": 106.0,
+   "end": 108.0,
+   "text": "comme ça, tu vas t'en sortir.",
+   "no_speech": 0.02,
+   "avg_logprob": -0.17
+  }
+ ]
+}
