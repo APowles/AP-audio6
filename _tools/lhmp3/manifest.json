@@ -253,6 +253,10 @@
 "lang": "fr",
 "text": "Il représente le témoin qui désapprouve sans agir, et peut-être le spectateur."
 },
+"aa4b1c4a2b47a60a": {
+"lang": "fr",
+"text": "Il tire avec un pistolet à plomb par le judas de la porte."
+},
 "64741c6288fda14a": {
 "lang": "fr",
 "text": "Il tuera un policier."
@@ -312,6 +316,10 @@
 "65456274b5742d0c": {
 "lang": "fr",
 "text": "Le dernier train."
+},
+"9370fdcab18438d3": {
+"lang": "fr",
+"text": "Le frapper."
 },
 "0361ad5e51e4f7d8": {
 "lang": "fr",
@@ -653,13 +661,17 @@
 "lang": "fr",
 "text": "Que fait Vinz devant le miroir ?"
 },
-"36b5eaf549a54b44": {
+"c06baa11aef21381": {
 "lang": "fr",
-"text": "Que fera Vinz si Abdel meurt ?"
+"text": "Que fait un ami de Vinz devant la boîte de nuit ?"
 },
 "6700583d225f073c": {
 "lang": "fr",
 "text": "Que leur arrive-t-il à la fin de la soirée ?"
+},
+"81af366c02c1f5b7": {
+"lang": "fr",
+"text": "Que menace de faire Hubert à Vinz quand il voit le revolver ?"
 },
 "461fb5c23b30bf57": {
 "lang": "fr",
@@ -845,10 +857,6 @@
 "lang": "fr",
 "text": "Sur qui Vinz braque-t-il le revolver ?"
 },
-"d1bbbe3c3d7c5dee": {
-"lang": "fr",
-"text": "Sur qui tire-t-on devant la boîte de nuit ?"
-},
 "07e103c1c9259892": {
 "lang": "fr",
 "text": "Sur un policier."
@@ -857,13 +865,13 @@
 "lang": "fr",
 "text": "Sur un toit."
 },
-"cbb3be97f4ab5f69": {
-"lang": "fr",
-"text": "Sur un videur."
-},
 "c5315fe4fffc7a5d": {
 "lang": "fr",
 "text": "Sur une camionnette des CRS."
+},
+"807f69269688ede9": {
+"lang": "fr",
+"text": "Trois contractuels."
 },
 "230b84ba989d140b": {
 "lang": "fr",
@@ -876,10 +884,6 @@
 "0bfa22e967143a69": {
 "lang": "fr",
 "text": "Un vernissage dans une galerie d'art."
-},
-"897371448a68c019": {
-"lang": "fr",
-"text": "Un vigile."
 },
 "841aae698a299518": {
 "lang": "fr",
