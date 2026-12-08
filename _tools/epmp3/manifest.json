@@ -49,6 +49,102 @@
 "lang": "fr",
 "text": "Il serait trop simpliste d’affirmer que ce livre n’est qu’un récit d’aventures."
 },
+"3250fd9f7db56ae8": {
+"lang": "en",
+"text": "Given that X, one might expect SUBJ to"
+},
+"13a1d4d68de66520": {
+"lang": "fr",
+"text": "Dans la mesure où X, on pourrait s’attendre à ce que SUBJ"
+},
+"3e0b21409fa40284": {
+"lang": "fr",
+"text": "Dans la mesure où Joseph raconte lui-même sa fuite, on pourrait s’attendre à ce que le récit soit rempli de peur."
+},
+"67c12f1df2f5aa20": {
+"lang": "en",
+"text": "Yet X has pulled off the feat of VERBING"
+},
+"52e3132ffb87ef15": {
+"lang": "fr",
+"text": "Pourtant, X a réussi le tour de force de INF"
+},
+"e4b2a94643e463c1": {
+"lang": "fr",
+"text": "Pourtant, l’auteur a réussi le tour de force de faire sourire le lecteur au milieu du danger."
+},
+"930fc2ff046382f8": {
+"lang": "en",
+"text": "I would therefore argue that X"
+},
+"cc4c8bae58b97b88": {
+"lang": "fr",
+"text": "Je soutiendrais donc que X"
+},
+"3f9ff788861c6d91": {
+"lang": "fr",
+"text": "Je soutiendrais donc que Joseph grandit trop vite à cause de la guerre."
+},
+"1f650f2ada10d4aa": {
+"lang": "en",
+"text": "Describing X as Y does not therefore seem out of place."
+},
+"c94fa1bd5cec12fb": {
+"lang": "fr",
+"text": "Qualifier X de Y ne semble donc pas être hors de propos."
+},
+"f3b3d30b5989043f": {
+"lang": "fr",
+"text": "Qualifier Joseph de petit héros ne semble donc pas être hors de propos."
+},
+"530cc693476ba182": {
+"lang": "en",
+"text": "That is what I intend to examine in this essay."
+},
+"4c5ea473c0344720": {
+"lang": "fr",
+"text": "C’est ce que je me propose d’étudier dans la présente dissertation."
+},
+"9cdbd3044687a941": {
+"lang": "fr",
+"text": "C’est la manière dont Joseph échappe au danger que je me propose d’étudier dans la présente dissertation."
+},
+"a69e3e4ed0e870ad": {
+"lang": "en",
+"text": "To understand X, we shall consider in turn Y, Z and W."
+},
+"13ef8d4aa5257b3f": {
+"lang": "fr",
+"text": "Pour comprendre X, nous considérerons successivement Y, Z et W."
+},
+"203482dc5e233b0f": {
+"lang": "fr",
+"text": "Pour comprendre la fuite de Joseph, nous considérerons successivement le rôle du père, le voyage vers le sud et la maturité qu’il acquiert."
+},
+"51093702a81d2283": {
+"lang": "en",
+"text": "We should ask to what extent X"
+},
+"006d88dff963f06c": {
+"lang": "fr",
+"text": "Il convient de se demander dans quelle mesure X"
+},
+"39eea48b279b68f5": {
+"lang": "fr",
+"text": "Il convient de se demander dans quelle mesure Joseph reste un enfant malgré la guerre."
+},
+"8c550287380bf88d": {
+"lang": "en",
+"text": "One has to admit that X"
+},
+"185e25c325f2e0f7": {
+"lang": "fr",
+"text": "Force est de constater que X"
+},
+"ac7e3c7087c89754": {
+"lang": "fr",
+"text": "Force est de constater que Joseph raconte la guerre avec humour."
+},
 "733f30788944f6c5": {
 "lang": "en",
 "text": "First of all, we should consider X"
@@ -156,6 +252,66 @@
 "a869186742685b5b": {
 "lang": "fr",
 "text": "D’une part, la fuite est une aventure ; d’autre part, elle reste une épreuve."
+},
+"458bd0ec63cb6f5a": {
+"lang": "en",
+"text": "From the outset, we should focus on X"
+},
+"400fd611d8e7c56a": {
+"lang": "fr",
+"text": "D’emblée, il convient de se concentrer sur X"
+},
+"1687e57d0d66247f": {
+"lang": "fr",
+"text": "D’emblée, il convient de se concentrer sur le rôle du père de Joseph."
+},
+"c7d830f7e17a9f60": {
+"lang": "en",
+"text": "First of all, what is striking about X is Y"
+},
+"1a34ff3d5f0a3090": {
+"lang": "fr",
+"text": "Tout d’abord, ce qui est frappant au sujet de X, c’est Y"
+},
+"bbae6859fcf5fb22": {
+"lang": "fr",
+"text": "Tout d’abord, ce qui est frappant au sujet de Joseph, c’est son courage face au danger."
+},
+"e6e351d0e88285c6": {
+"lang": "en",
+"text": "What characterises X is Y"
+},
+"21ae108166f92cd8": {
+"lang": "fr",
+"text": "Ce qui caractérise X, c’est Y"
+},
+"8aced2a6da00eaa3": {
+"lang": "fr",
+"text": "Ce qui caractérise Joseph, c’est sa débrouillardise."
+},
+"fdaa60391ed4d958": {
+"lang": "en",
+"text": "It remains to examine X"
+},
+"ad77a4ca1d20d34e": {
+"lang": "fr",
+"text": "Reste à examiner X"
+},
+"d6c8135f468fc9b9": {
+"lang": "fr",
+"text": "Reste à examiner la relation entre Joseph et son frère Maurice."
+},
+"78784525081092b1": {
+"lang": "en",
+"text": "A second aspect deserves to be stressed: X"
+},
+"b372cf9f8b5ad561": {
+"lang": "fr",
+"text": "Un deuxième aspect mérite d’être souligné : X"
+},
+"81efb6e157b62916": {
+"lang": "fr",
+"text": "Un deuxième aspect mérite d’être souligné : l’humour de Joseph."
 },
 "5745c4e39b3eca04": {
 "lang": "en",
@@ -301,6 +457,66 @@
 "lang": "fr",
 "text": "Par exemple, Joseph et Maurice doivent franchir seuls la ligne de démarcation."
 },
+"1be14679145e2cbf": {
+"lang": "en",
+"text": "Like X, Y VERBS"
+},
+"e701e17fd1237078": {
+"lang": "fr",
+"text": "À la façon de X, Y VERBE"
+},
+"d634de25ca93413d": {
+"lang": "fr",
+"text": "À la façon d’un récit d’aventures, le livre suit deux frères sur les routes de France."
+},
+"30a0440aff9c8066": {
+"lang": "en",
+"text": "You need only remember X to understand Y"
+},
+"4c530d7a11abb67a": {
+"lang": "fr",
+"text": "Il suffit de se rappeler X pour comprendre Y"
+},
+"455cbef0eb9097f9": {
+"lang": "fr",
+"text": "Il suffit de se rappeler les adieux du père pour comprendre que le danger est réel."
+},
+"e672a8439ea054c6": {
+"lang": "en",
+"text": "X is visible through Y"
+},
+"23606e3fdabf7967": {
+"lang": "fr",
+"text": "X est visible à travers Y"
+},
+"04f7f750c75315a7": {
+"lang": "fr",
+"text": "L’amour fraternel est visible à travers la façon dont Joseph et Maurice se soutiennent."
+},
+"b8c8455dfa423a15": {
+"lang": "en",
+"text": "A particularly revealing passage is the one where X"
+},
+"0b81a797a83dd8f4": {
+"lang": "fr",
+"text": "Un passage particulièrement révélateur est celui où X"
+},
+"820aa50087739ac6": {
+"lang": "fr",
+"text": "Un passage particulièrement révélateur est celui où les deux frères passent la ligne de démarcation."
+},
+"be93b7d73ef2db5b": {
+"lang": "en",
+"text": "The scene where X offers a striking illustration of this."
+},
+"915b71c6dbba98b2": {
+"lang": "fr",
+"text": "La scène où X en offre une illustration frappante."
+},
+"012671ac1c352818": {
+"lang": "fr",
+"text": "La scène où les deux frères quittent leurs parents en offre une illustration frappante."
+},
 "205b63283885ee37": {
 "lang": "en",
 "text": "What this scene reveals is X"
@@ -408,6 +624,162 @@
 "8c76bc2c7c050179": {
 "lang": "fr",
 "text": "Si l’on compare avec le début du livre, on voit à quel point Joseph a changé."
+},
+"2927e679675a1bda": {
+"lang": "en",
+"text": "which has the effect of VERBING"
+},
+"fd20a937d2eaece9": {
+"lang": "fr",
+"text": "ce qui a pour effet de INF"
+},
+"6eb2ae9dd8932fab": {
+"lang": "fr",
+"text": "Joseph raconte les événements simplement, ce qui a pour effet de rendre la menace plus réelle."
+},
+"69707aab0919d765": {
+"lang": "en",
+"text": "The use of X to refer to Y suggests Z"
+},
+"4603985c715fb665": {
+"lang": "fr",
+"text": "L’utilisation de X pour désigner Y suggère Z"
+},
+"c1422c3063e7c57c": {
+"lang": "fr",
+"text": "L’utilisation de l’étoile jaune pour désigner les Juifs suggère une humiliation publique."
+},
+"12903729a9d86a00": {
+"lang": "en",
+"text": "X is emblematic of Y, in many respects"
+},
+"e4200dab9eb933fc": {
+"lang": "fr",
+"text": "X est emblématique de Y, à bien des égards"
+},
+"9333f14634ad8708": {
+"lang": "fr",
+"text": "Le départ des deux frères est emblématique de la fin de l’enfance, à bien des égards."
+},
+"e35a2b26a9c6013d": {
+"lang": "en",
+"text": "through this choice of shot, the viewer feels as if he is VERBING"
+},
+"90cc2818fd06c163": {
+"lang": "fr",
+"text": "à travers ce choix de plan, le spectateur a l’impression de INF"
+},
+"ef6e08202296c88e": {
+"lang": "fr",
+"text": "À travers ce choix de narrateur, le lecteur a l’impression de partager la peur de Joseph."
+},
+"8ec00c01a7a0b12a": {
+"lang": "en",
+"text": "X reinforces this impression of Y that emanates from Z"
+},
+"902cbbc1b10c3ee0": {
+"lang": "fr",
+"text": "X renforce cette impression de Y qui se dégage de Z"
+},
+"c1d873541b24c0ee": {
+"lang": "fr",
+"text": "Le ton simple de Joseph renforce cette impression de sincérité qui se dégage du récit."
+},
+"deaeb12171908263": {
+"lang": "en",
+"text": "Does that mean, for all that, that SUBJ?"
+},
+"3a1a76449299459b": {
+"lang": "fr",
+"text": "Cela signifie-t-il pour autant que SUBJ ?"
+},
+"8427dddefeb0395e": {
+"lang": "fr",
+"text": "Cela signifie-t-il pour autant que Joseph soit à l’abri du danger ?"
+},
+"aab41cb01f5a2e11": {
+"lang": "en",
+"text": "but how are we to define X?"
+},
+"9335e59b196fc3c3": {
+"lang": "fr",
+"text": "mais comment définir X ?"
+},
+"472d0adee56ef7d0": {
+"lang": "fr",
+"text": "Le père dit à ses fils de partir, mais comment définir un tel acte d’amour ?"
+},
+"e6e9ceef58267275": {
+"lang": "en",
+"text": "X is reinforced by Y"
+},
+"4c1b87f2ae90d744": {
+"lang": "fr",
+"text": "X se trouve renforcé(e) par Y"
+},
+"319f302e81524b37": {
+"lang": "fr",
+"text": "L’humour du narrateur se trouve renforcé par son regard d’enfant."
+},
+"6c51efdd5d6647d7": {
+"lang": "en",
+"text": "Everything suggests that X"
+},
+"55fae935dfd9d7cb": {
+"lang": "fr",
+"text": "Tout porte à croire que X"
+},
+"de3c788e048f9c78": {
+"lang": "fr",
+"text": "Tout porte à croire que Joseph survit grâce à son courage et à sa ruse."
+},
+"754203e233a1a467": {
+"lang": "en",
+"text": "It is no accident that X"
+},
+"afb1a7ed0571ef08": {
+"lang": "fr",
+"text": "Ce n’est pas un hasard si X"
+},
+"f92adfb6cf486660": {
+"lang": "fr",
+"text": "Ce n’est pas un hasard si Joseph raconte son histoire à la première personne."
+},
+"c11f562befe26c10": {
+"lang": "en",
+"text": "Seen through X’s eyes, Y seems ADJ"
+},
+"4f80d4946f06b48c": {
+"lang": "fr",
+"text": "Vu à travers le regard de X, Y paraît ADJ"
+},
+"59b1134f8cd60251": {
+"lang": "fr",
+"text": "Vu à travers le regard de Joseph, le voyage paraît presque amusant."
+},
+"2a60e8efd0384c40": {
+"lang": "en",
+"text": "X merely VERBS, leaving it to each person to VERB"
+},
+"f764b98ed819ec58": {
+"lang": "fr",
+"text": "X se contente de INF, laissant à chacun le soin de INF"
+},
+"889edc27338659f1": {
+"lang": "fr",
+"text": "Joseph se contente de raconter ce qu’il voit, laissant à chacun le soin de mesurer le danger."
+},
+"e27a18bbb94cdaff": {
+"lang": "en",
+"text": "The use of X makes it possible to INF"
+},
+"f2e9fad34450c1c6": {
+"lang": "fr",
+"text": "Le recours à X permet de INF"
+},
+"5054775827d386a5": {
+"lang": "fr",
+"text": "Le recours à l’humour permet d’alléger le récit de la fuite."
 },
 "36290f5c4d5dd3cb": {
 "lang": "en",
@@ -517,6 +889,78 @@
 "lang": "fr",
 "text": "Pourtant, Joseph ne cède pas au désespoir."
 },
+"f02cfdf9199d1ef7": {
+"lang": "en",
+"text": "It would be simplistic to see in X only Y"
+},
+"f9d85eb764f32a3a": {
+"lang": "fr",
+"text": "Il serait réducteur de ne voir en X que Y"
+},
+"7fee931e04fb2bf1": {
+"lang": "fr",
+"text": "Il serait réducteur de ne voir en Joseph qu’un enfant en fuite."
+},
+"fc8b5c93b2cad55d": {
+"lang": "en",
+"text": "It is completely false to say that X"
+},
+"8c37c0874cff4fd5": {
+"lang": "fr",
+"text": "Il est tout à fait faux de dire que X"
+},
+"ece74f65a065d636": {
+"lang": "fr",
+"text": "Il est tout à fait faux de dire que Joseph affronte seul tous les dangers."
+},
+"8a3181906658db88": {
+"lang": "en",
+"text": "One of the perverse consequences of X is that Y"
+},
+"3fbad281c2800146": {
+"lang": "fr",
+"text": "L’une des conséquences perverses de X est que Y"
+},
+"bcb8c6274b91fbf5": {
+"lang": "fr",
+"text": "L’une des conséquences perverses de la guerre est que Joseph doit se cacher alors qu’il n’est encore qu’un enfant."
+},
+"494189fad50ade1c": {
+"lang": "en",
+"text": "One should not conclude from this, however, that SUBJ"
+},
+"1d654241d6225b12": {
+"lang": "fr",
+"text": "Il ne faudrait pas pour autant en conclure que SUBJ"
+},
+"7e5142ac9824c48b": {
+"lang": "fr",
+"text": "Il ne faudrait pas pour autant en conclure que Joseph ne ressente aucune peur."
+},
+"5b5e33f4fb95bab2": {
+"lang": "en",
+"text": "Be that as it may, X"
+},
+"8951f3c15f72c4c7": {
+"lang": "fr",
+"text": "Quoi qu’il en soit, X"
+},
+"c35ed737b71ecfc0": {
+"lang": "fr",
+"text": "Quoi qu’il en soit, Joseph survit grâce à sa ruse."
+},
+"98d7136db75fd553": {
+"lang": "en",
+"text": "X, all the more so since Y"
+},
+"609f2d72e47073c2": {
+"lang": "fr",
+"text": "X, d’autant plus que Y"
+},
+"bbf9d018a26771d9": {
+"lang": "fr",
+"text": "Cette scène est poignante, d’autant plus que Joseph n’est qu’un enfant."
+},
 "463375e8d6755de9": {
 "lang": "en",
 "text": "To conclude, we have therefore tried to show that X"
@@ -564,6 +1008,78 @@
 "ffd83fadb83625cd": {
 "lang": "fr",
 "text": "Il apparaît donc que la solidarité compte autant que le courage."
+},
+"c0c4985578fd7974": {
+"lang": "en",
+"text": "In my view, X only takes on its full meaning once placed back in its context."
+},
+"be10394934d463b5": {
+"lang": "fr",
+"text": "À mon sens, X ne prend tout son sens qu’une fois replacé(e) dans son contexte."
+},
+"30e8765ce5b40d19": {
+"lang": "fr",
+"text": "À mon sens, le geste du père ne prend tout son sens qu’une fois replacé dans son contexte."
+},
+"d526499b620476d0": {
+"lang": "en",
+"text": "It is precisely against the yardstick of X that Y can be fully appreciated."
+},
+"ce1586a22b0d7759": {
+"lang": "fr",
+"text": "C’est justement à l’aune de X que Y peut être apprécié(e) à sa juste valeur."
+},
+"5545369d2173e02f": {
+"lang": "fr",
+"text": "C’est justement à l’aune de la peur que le courage de Joseph peut être apprécié à sa juste valeur."
+},
+"441bb1b96e67ad99": {
+"lang": "en",
+"text": "I would even go further, stating that X"
+},
+"fee64b97d0354666": {
+"lang": "fr",
+"text": "J’irais même plus loin, en affirmant que X"
+},
+"e365448a0d122660": {
+"lang": "fr",
+"text": "J’irais même plus loin, en affirmant que Joseph est plus mûr que bien des adultes."
+},
+"2608c050116556ea": {
+"lang": "en",
+"text": "At the end of this analysis, X"
+},
+"f2718a7030007f9d": {
+"lang": "fr",
+"text": "Au terme de cette analyse, X"
+},
+"4c77eff15f30b487": {
+"lang": "fr",
+"text": "Au terme de cette analyse, Joseph apparaît comme un enfant courageux."
+},
+"87fc464aaaf36a34": {
+"lang": "en",
+"text": "Thus, far from being simply X, Y is also Z"
+},
+"198796b92f7938d8": {
+"lang": "fr",
+"text": "Ainsi, loin d’être simplement X, Y est aussi Z"
+},
+"6149f65dc8304b38": {
+"lang": "fr",
+"text": "Ainsi, loin d’être simplement une fuite, le voyage de Joseph est aussi une leçon de vie."
+},
+"6d23f306de59f2ae": {
+"lang": "en",
+"text": "In the final analysis, X"
+},
+"5782fe183f5c2c84": {
+"lang": "fr",
+"text": "En dernière analyse, X"
+},
+"25bc0bb66520b520": {
+"lang": "fr",
+"text": "En dernière analyse, Joseph survit parce qu’il reste uni à son frère."
 },
 "7a2970f00681fec7": {
 "lang": "en",
@@ -745,6 +1261,150 @@
 "lang": "fr",
 "text": "La médaille évoque une victoire. Or, l’étoile apporte l’exclusion."
 },
+"13916e3d6324c136": {
+"lang": "en",
+"text": "despite X"
+},
+"db61fe85183266b4": {
+"lang": "fr",
+"text": "en dépit de X"
+},
+"b3b775cda5a6877f": {
+"lang": "fr",
+"text": "En dépit du danger permanent, Joseph continue d’avancer vers le sud."
+},
+"235e89dde4d47447": {
+"lang": "en",
+"text": "not only X, but Y even goes so far as to VERB"
+},
+"a5463257f5d94ab4": {
+"lang": "fr",
+"text": "non seulement X, mais Y va même jusqu’à INF"
+},
+"bc284424aa4d5928": {
+"lang": "fr",
+"text": "Non seulement Joseph doit quitter sa famille, mais il va même jusqu’à nier sa propre identité pour survivre."
+},
+"6c4dc5cb584f5f7e": {
+"lang": "en",
+"text": "although X VERBS, Y"
+},
+"693637fb52badf03": {
+"lang": "fr",
+"text": "quoique X SUBJ, Y"
+},
+"93d47207012e14db": {
+"lang": "fr",
+"text": "Quoique les frères soient souvent seuls, ils trouvent toujours des adultes pour les aider."
+},
+"717445bea2473724": {
+"lang": "en",
+"text": "it is a safe bet that if X had VERBED, Y would have VERBED"
+},
+"2f8e24ef00671319": {
+"lang": "fr",
+"text": "il y a fort à parier que si X PLUP, Y COND PERF"
+},
+"f9537bc1c12756eb": {
+"lang": "fr",
+"text": "Il y a fort à parier que si Joseph et Maurice n’avaient pas quitté Paris, ils auraient été arrêtés."
+},
+"7025fb49d90ed1be": {
+"lang": "en",
+"text": "It is thus all the more tragic that X VERBS"
+},
+"ff1ea0bd191daa23": {
+"lang": "fr",
+"text": "Ainsi est-il d’autant plus tragique que X SUBJ"
+},
+"9db2ad278d1da16e": {
+"lang": "fr",
+"text": "Ainsi est-il d’autant plus tragique que des enfants soient obligés de cacher leur identité."
+},
+"f86e2e7e87df2ac6": {
+"lang": "en",
+"text": "X, so that Y"
+},
+"f1eef104f3c4559e": {
+"lang": "fr",
+"text": "X, si bien que Y"
+},
+"15f51d409731a3ff": {
+"lang": "fr",
+"text": "Les deux frères sont seuls, si bien que Joseph doit prendre des décisions d’adulte."
+},
+"9422625fff60a082": {
+"lang": "en",
+"text": "sometimes X, sometimes Y"
+},
+"0e89c2d9ee366e19": {
+"lang": "fr",
+"text": "tantôt X, tantôt Y"
+},
+"dee4625541a64335": {
+"lang": "fr",
+"text": "Le ton du récit est tantôt léger, tantôt tragique."
+},
+"c433a54325dbbb7f": {
+"lang": "en",
+"text": "Unless X VERBS, Y"
+},
+"5bf675501330f9d8": {
+"lang": "fr",
+"text": "À moins que X ne SUBJ, Y"
+},
+"9d8982173053684c": {
+"lang": "fr",
+"text": "À moins que Joseph ne cache son identité, il ne peut pas échapper aux Allemands."
+},
+"20819e00b02d651d": {
+"lang": "en",
+"text": "It is not so much X as Y"
+},
+"a27e7b123303673d": {
+"lang": "fr",
+"text": "Ce n’est pas tant X que Y"
+},
+"012cfa0b5b7e3916": {
+"lang": "fr",
+"text": "Ce n’est pas tant la faim que la peur qui menace les deux frères."
+},
+"b30b0fbb0cf2e8eb": {
+"lang": "en",
+"text": "Hence X VERBS Y"
+},
+"009e613841a094ab": {
+"lang": "fr",
+"text": "Aussi X VERBE-t-il Y"
+},
+"2decc57542cb5212": {
+"lang": "fr",
+"text": "Aussi Joseph doit-il cacher son identité."
+},
+"8e5d484fadb5dfe2": {
+"lang": "en",
+"text": "while VERBING"
+},
+"9a861566f17942af": {
+"lang": "fr",
+"text": "tout en INF"
+},
+"7e18d40ec7e0efd5": {
+"lang": "fr",
+"text": "Tout en racontant des moments dangereux, Joseph garde le sourire."
+},
+"6c7e5af4e05c0568": {
+"lang": "en",
+"text": "Whether it be X or Y, Z"
+},
+"a5c428c5acee70f5": {
+"lang": "fr",
+"text": "Qu’il s’agisse de X ou de Y, Z"
+},
+"9182f48022cc659a": {
+"lang": "fr",
+"text": "Qu’il s’agisse de la peur ou de l’humour, la voix de Joseph reste celle d’un enfant."
+},
 "dd69850786c5f57e": {
 "lang": "fr",
 "text": "La façon dont l’auteur présente la justice mérite réflexion."
@@ -760,6 +1420,38 @@
 "b0fc806013c3702b": {
 "lang": "fr",
 "text": "Il serait trop simpliste d’affirmer que le soleil explique à lui seul le meurtre."
+},
+"e52c34cc4c3a4196": {
+"lang": "fr",
+"text": "Dans la mesure où Meursault est condamné à mort, on pourrait s’attendre à ce qu’il se révolte jusqu’au bout."
+},
+"7a41327955f52127": {
+"lang": "fr",
+"text": "Pourtant, Camus a réussi le tour de force de raconter le meurtre à travers le seul regard de Meursault."
+},
+"c73641527da27712": {
+"lang": "fr",
+"text": "Je soutiendrais donc que Meursault est condamné autant pour sa façon d’être que pour son crime."
+},
+"2d5ebc82d11edb49": {
+"lang": "fr",
+"text": "Qualifier Meursault d’étranger à la société ne semble donc pas être hors de propos."
+},
+"f4680365afb1e79f": {
+"lang": "fr",
+"text": "C’est le rôle du soleil dans la vie de Meursault que je me propose d’étudier dans la présente dissertation."
+},
+"63c4f012c15d4308": {
+"lang": "fr",
+"text": "Pour comprendre la condamnation de Meursault, nous considérerons successivement l’enterrement, le meurtre et le procès."
+},
+"14f0f55006dc7048": {
+"lang": "fr",
+"text": "Il convient de se demander dans quelle mesure Meursault est responsable de sa condamnation."
+},
+"02477e24eeeee40c": {
+"lang": "fr",
+"text": "Force est de constater que Meursault parle de sa mère sans émotion apparente."
 },
 "3cc3856bc87be46c": {
 "lang": "fr",
@@ -796,6 +1488,26 @@
 "607e16ba13c98d16": {
 "lang": "fr",
 "text": "D’une part, la mer lui apporte du plaisir ; d’autre part, le soleil l’accable."
+},
+"9c1318d15031b203": {
+"lang": "fr",
+"text": "D’emblée, il convient de se concentrer sur l’enterrement de la mère de Meursault."
+},
+"2c027945f68f363a": {
+"lang": "fr",
+"text": "Tout d’abord, ce qui est frappant au sujet de Meursault, c’est son calme devant la mort de sa mère."
+},
+"568f9bf774a58a79": {
+"lang": "fr",
+"text": "Ce qui caractérise Meursault, c’est son refus de mentir."
+},
+"2abbfb579fe8586c": {
+"lang": "fr",
+"text": "Reste à examiner la scène du procès."
+},
+"204aa13244a2f8c7": {
+"lang": "fr",
+"text": "Un deuxième aspect mérite d’être souligné : l’indifférence de Meursault."
 },
 "13cd78f873b87f5f": {
 "lang": "fr",
@@ -845,6 +1557,26 @@
 "lang": "fr",
 "text": "Par exemple, Meursault dit à Marie qu’il l’épousera si elle le veut."
 },
+"9cc5b4c88a1462ec": {
+"lang": "fr",
+"text": "À la façon d’un reportage, le récit de Meursault note les faits sans les commenter."
+},
+"a8101eb95fe9c052": {
+"lang": "fr",
+"text": "Il suffit de se rappeler les questions du procureur pour comprendre que le procès porte sur le caractère de Meursault."
+},
+"4ada7e2dcd457ca9": {
+"lang": "fr",
+"text": "L’indifférence de Meursault est visible à travers son récit de l’enterrement."
+},
+"cf1e773a8830f0ff": {
+"lang": "fr",
+"text": "Un passage particulièrement révélateur est celui où Meursault tire sur un Arabe sur la plage."
+},
+"41883522540fef72": {
+"lang": "fr",
+"text": "La scène où Meursault s’emporte contre l’aumônier en offre une illustration frappante."
+},
 "3871dc41448edb15": {
 "lang": "fr",
 "text": "Ce que révèle cette scène, c’est que Meursault vit d’abord par ses sensations."
@@ -889,6 +1621,58 @@
 "lang": "fr",
 "text": "Si l’on compare avec la première partie, Meursault réfléchit beaucoup plus en prison."
 },
+"531a4701ddb45d4d": {
+"lang": "fr",
+"text": "Meursault décrit les faits sans émotion, ce qui a pour effet de troubler le lecteur."
+},
+"fa01b9f5196bc7a2": {
+"lang": "fr",
+"text": "L’utilisation de l’expression « l’Arabe » pour désigner la victime suggère que Meursault ne la connaît pas."
+},
+"75363a1521f4b229": {
+"lang": "fr",
+"text": "Le procès de Meursault est emblématique du fossé entre lui et la société, à bien des égards."
+},
+"45de5d108ad15e20": {
+"lang": "fr",
+"text": "À travers ce choix de narrateur, le lecteur a l’impression de vivre les événements aux côtés de Meursault."
+},
+"ac0dae480875743f": {
+"lang": "fr",
+"text": "Le style sec renforce cette impression d’indifférence qui se dégage du narrateur."
+},
+"8cbe589eb619a679": {
+"lang": "fr",
+"text": "Cela signifie-t-il pour autant que Meursault soit un monstre ?"
+},
+"4afb5b207a6b2221": {
+"lang": "fr",
+"text": "Meursault dit qu’il a été heureux, mais comment définir le bonheur dans une cellule ?"
+},
+"c76c9e7ccd3567cc": {
+"lang": "fr",
+"text": "L’impression d’indifférence se trouve renforcée par les phrases courtes."
+},
+"39ced9a1050dabd9": {
+"lang": "fr",
+"text": "Tout porte à croire que Meursault accepte enfin sa mort."
+},
+"c79021e4ed434af0": {
+"lang": "fr",
+"text": "Ce n’est pas un hasard si le roman s’ouvre sur la mort de la mère."
+},
+"81e82756b37934a3": {
+"lang": "fr",
+"text": "Vu à travers le regard de Meursault, le monde paraît indifférent."
+},
+"bafa847fbce26bf7": {
+"lang": "fr",
+"text": "Meursault se contente de décrire les faits, laissant à chacun le soin de les juger."
+},
+"0764c06831c91f3e": {
+"lang": "fr",
+"text": "Le recours à la première personne permet de montrer le monde tel que Meursault le voit."
+},
 "21f082b02ab4d874": {
 "lang": "fr",
 "text": "Meursault est franc, mais cela n’enlève rien à la gravité de son crime."
@@ -925,6 +1709,42 @@
 "lang": "fr",
 "text": "Pourtant, il refuse l’aide de l’aumônier."
 },
+"f885bb14942286ab": {
+"lang": "fr",
+"text": "Il serait réducteur de ne voir en Meursault qu’un meurtrier."
+},
+"265afe41fb4a76b9": {
+"lang": "fr",
+"text": "Il est tout à fait faux de dire que Meursault ne ressent rien pour sa mère."
+},
+"9d9f8ebdec10b567": {
+"lang": "fr",
+"text": "L’une des conséquences perverses du procès est que le procureur s’intéresse davantage à l’enterrement qu’au meurtre."
+},
+"7afab12938ffd80a": {
+"lang": "fr",
+"text": "Il ne faudrait pas pour autant en conclure que Meursault soit un monstre."
+},
+"fe3e7d22f13efe29": {
+"lang": "fr",
+"text": "Quoi qu’il en soit, Meursault reste fidèle à lui-même jusqu’à la fin."
+},
+"6d988e687e500d68": {
+"lang": "fr",
+"text": "Cette scène est choquante, d’autant plus que Meursault reste calme."
+},
+"7d6d3ce76778c932": {
+"lang": "en",
+"text": "X is not without echoes of Y"
+},
+"d572403ef14f6bdd": {
+"lang": "fr",
+"text": "X n’est pas sans rappeler Y"
+},
+"197b3a9a5555ece2": {
+"lang": "fr",
+"text": "La fin du roman n’est pas sans rappeler le début : Meursault y pense à sa mère."
+},
 "2e4c53618d50bb9b": {
 "lang": "fr",
 "text": "Pour conclure, nous avons donc tâché de montrer que la société condamne surtout la différence de Meursault."
@@ -940,6 +1760,30 @@
 "70e9ad6353490397": {
 "lang": "fr",
 "text": "Il apparaît donc que le procès porte autant sur l’homme que sur le crime."
+},
+"c05a53622fe96c0c": {
+"lang": "fr",
+"text": "À mon sens, le meurtre ne prend tout son sens qu’une fois replacé dans son contexte."
+},
+"1eee8aaaae0631fc": {
+"lang": "fr",
+"text": "C’est justement à l’aune de la condamnation que la lucidité de Meursault peut être appréciée à sa juste valeur."
+},
+"0592e61ae5ba3570": {
+"lang": "fr",
+"text": "J’irais même plus loin, en affirmant que Meursault est le seul personnage à ne pas mentir."
+},
+"b8d2857925f842d9": {
+"lang": "fr",
+"text": "Au terme de cette analyse, Meursault apparaît comme un homme qui refuse de mentir."
+},
+"64f334a02a9d3584": {
+"lang": "fr",
+"text": "Ainsi, loin d’être simplement un procès pour meurtre, l’audience est aussi un jugement sur le caractère de Meursault."
+},
+"eb7d8978489a642b": {
+"lang": "fr",
+"text": "En dernière analyse, Meursault est condamné pour sa façon d’être autant que pour son crime."
 },
 "d65a6144b52d8107": {
 "lang": "fr",
@@ -1001,6 +1845,54 @@
 "lang": "fr",
 "text": "Meursault dit la vérité. Or, cette vérité le condamne."
 },
+"80c98832a5b4c540": {
+"lang": "fr",
+"text": "En dépit de l’aide de son avocat, Meursault est condamné à mort."
+},
+"fc112b765071c2ab": {
+"lang": "fr",
+"text": "Non seulement Meursault ne pleure pas à l’enterrement, mais il va même jusqu’à boire un café au lait près du cercueil."
+},
+"e3229784c42b0026": {
+"lang": "fr",
+"text": "Quoique Meursault ait tué un homme, le procureur parle surtout de l’enterrement."
+},
+"5b13ab6c222535a5": {
+"lang": "fr",
+"text": "Il y a fort à parier que si Meursault avait pleuré à l’enterrement, le procureur aurait eu moins d’arguments."
+},
+"06fc254aecf5d751": {
+"lang": "fr",
+"text": "Ainsi est-il d’autant plus tragique que Meursault soit condamné pour ce qu’il est autant que pour ce qu’il a fait."
+},
+"fedd9ef8dbd424e0": {
+"lang": "fr",
+"text": "Meursault ne pleure pas à l’enterrement, si bien que les jurés le jugent froid."
+},
+"10c1418ad9ea84bf": {
+"lang": "fr",
+"text": "Meursault est tantôt calme, tantôt furieux."
+},
+"66f0050287505d05": {
+"lang": "fr",
+"text": "À moins que Meursault ne montre du remords, la société le rejette."
+},
+"59f710dd0ef893c7": {
+"lang": "fr",
+"text": "Ce n’est pas tant son crime que son attitude qui choque les jurés."
+},
+"81d9f705d82cdb0b": {
+"lang": "fr",
+"text": "Aussi Meursault est-il condamné autant pour son attitude que pour son crime."
+},
+"936cfab1d6e41d7f": {
+"lang": "fr",
+"text": "Tout en parlant de sa mère, Meursault reste distant."
+},
+"368915fe2ae19bef": {
+"lang": "fr",
+"text": "Qu’il s’agisse de la chaleur ou de la lumière, la nature pèse sur Meursault."
+},
 "a5550df61c7c1c5e": {
 "lang": "en",
 "text": "The way in which the director VERBS deserves thought."
@@ -1024,6 +1916,38 @@
 "48cc6f1d35e54645": {
 "lang": "fr",
 "text": "Il serait trop simpliste d’affirmer que Joseph n’est qu’un traître."
+},
+"8f9c99c1743fdf03": {
+"lang": "fr",
+"text": "Dans la mesure où le film se déroule dans un internat religieux, on pourrait s’attendre à ce que la guerre y reste lointaine."
+},
+"9275850f2244dbb3": {
+"lang": "fr",
+"text": "Pourtant, Malle a réussi le tour de force de montrer la guerre sans jamais filmer un champ de bataille."
+},
+"c4a75e4476e5e805": {
+"lang": "fr",
+"text": "Je soutiendrais donc que l’amitié entre Julien et Jean est le cœur du film."
+},
+"fd0c75a0d6e0acd6": {
+"lang": "fr",
+"text": "Qualifier le film de récit d’initiation ne semble donc pas être hors de propos."
+},
+"6760cc1cb2bc4566": {
+"lang": "fr",
+"text": "C’est le regard de Julien sur Jean que je me propose d’étudier dans la présente dissertation."
+},
+"c1a4c5a438e0630c": {
+"lang": "fr",
+"text": "Pour comprendre cette amitié, nous considérerons successivement la méfiance de Julien, leurs échanges et l’arrestation de Jean."
+},
+"55b124333b4c86af": {
+"lang": "fr",
+"text": "Il convient de se demander dans quelle mesure la guerre entre dans le collège."
+},
+"0c20fdb1d1624f11": {
+"lang": "fr",
+"text": "Force est de constater que Julien et Jean deviennent amis."
 },
 "522edc1a326e304e": {
 "lang": "fr",
@@ -1060,6 +1984,26 @@
 "ddc5b71d020f9f49": {
 "lang": "fr",
 "text": "D’une part, Julien est protégé par sa famille ; d’autre part, Jean est séparé de la sienne."
+},
+"d932e5c06ec5a759": {
+"lang": "fr",
+"text": "D’emblée, il convient de se concentrer sur l’arrivée de Jean à l’internat."
+},
+"def4dd5f19efc7e4": {
+"lang": "fr",
+"text": "Tout d’abord, ce qui est frappant au sujet de Julien, c’est sa curiosité envers le nouvel élève."
+},
+"e9185cb173f78e69": {
+"lang": "fr",
+"text": "Ce qui caractérise le père Jean, c’est sa bonté envers les enfants qu’il cache."
+},
+"f472d572e2a40cdf": {
+"lang": "fr",
+"text": "Reste à examiner le rôle du Père Jean."
+},
+"4fdb4e8ecdd1d5ed": {
+"lang": "fr",
+"text": "Un deuxième aspect mérite d’être souligné : l’amitié de Julien et de Jean."
 },
 "db60597e8c88706c": {
 "lang": "fr",
@@ -1108,6 +2052,26 @@
 "2f81acd00f532524": {
 "lang": "fr",
 "text": "Par exemple, les deux garçons jouent du piano ensemble."
+},
+"94ea9554b08fb1a1": {
+"lang": "fr",
+"text": "À la façon d’un souvenir, le film s’achève sur la voix du narrateur adulte."
+},
+"367c583324f1dadb": {
+"lang": "fr",
+"text": "Il suffit de se rappeler le regard de Julien dans la classe pour comprendre que Jean est découvert."
+},
+"e2554fb92a1849b6": {
+"lang": "fr",
+"text": "La naissance de l’amitié est visible à travers la nuit que Julien et Jean passent perdus dans la forêt."
+},
+"1bc809cef8da3758": {
+"lang": "fr",
+"text": "Un passage particulièrement révélateur est celui où Müller demande s’il y a d’autres juifs."
+},
+"aff6bbb2182f6f6e": {
+"lang": "fr",
+"text": "La scène où le Père Jean part avec les soldats en offre une illustration frappante."
 },
 "a0ca415b06aa4065": {
 "lang": "fr",
@@ -1161,6 +2125,82 @@
 "lang": "fr",
 "text": "Si l’on compare avec Julien, Jean paraît beaucoup plus mûr."
 },
+"1bb32c42b67bb947": {
+"lang": "fr",
+"text": "Le film est raconté du point de vue de Julien, ce qui a pour effet de nous faire partager sa découverte du secret de Jean."
+},
+"06d9fbe01af1921a": {
+"lang": "fr",
+"text": "L’utilisation de « Bonnet » pour désigner Jean suggère qu’il doit cacher son identité."
+},
+"484901597a307b1d": {
+"lang": "fr",
+"text": "Le père Jean est emblématique du courage moral, à bien des égards."
+},
+"38fc09fbd72bbf16": {
+"lang": "fr",
+"text": "À travers ce choix de plan, le spectateur a l’impression de regarder la scène avec Julien."
+},
+"487f7631e217ea34": {
+"lang": "fr",
+"text": "Le silence de Jean renforce cette impression de mystère qui se dégage de lui."
+},
+"259c686d581ba038": {
+"lang": "fr",
+"text": "Cela signifie-t-il pour autant que Julien soit un lâche ?"
+},
+"6deb50e755823258": {
+"lang": "fr",
+"text": "Julien et Jean sont amis, mais comment définir cette amitié dans un tel contexte ?"
+},
+"b1914bd498588f64": {
+"lang": "fr",
+"text": "La tension se trouve renforcée par le silence qui suit la question de Müller."
+},
+"2366c7be1c20e772": {
+"lang": "fr",
+"text": "Tout porte à croire que Julien devine le secret de Jean."
+},
+"9a95a3ba253449d3": {
+"lang": "fr",
+"text": "Ce n’est pas un hasard si le film se termine sur les mots « Au revoir, les enfants »."
+},
+"e3c4b9791d21b500": {
+"lang": "fr",
+"text": "Vu à travers le regard de Julien, Jean paraît mystérieux."
+},
+"429317774a91567e": {
+"lang": "fr",
+"text": "Malle se contente de montrer l’arrestation, laissant à chacun le soin de ressentir l’injustice."
+},
+"b2b5130143f70ed2": {
+"lang": "fr",
+"text": "Le recours à un film de Chaplin permet de réunir les élèves dans un moment de joie."
+},
+"72204ddc62d7b953": {
+"lang": "en",
+"text": "The camera stays on X’s side, which invites the viewer to INF"
+},
+"8e48abc9d311562a": {
+"lang": "fr",
+"text": "La caméra reste du côté de X, ce qui invite le spectateur à INF"
+},
+"4c65d66866df7d5c": {
+"lang": "fr",
+"text": "La caméra reste du côté de Julien, ce qui invite le spectateur à voir le collège avec ses yeux."
+},
+"f94b59c1be6e8f2f": {
+"lang": "en",
+"text": "The silence that follows X heightens Y"
+},
+"1b46a5ee9b06e7e9": {
+"lang": "fr",
+"text": "Le silence qui suit X accentue Y"
+},
+"8b2ef88d3bd9ae12": {
+"lang": "fr",
+"text": "Le silence qui suit la question de Müller accentue la peur des élèves."
+},
 "fe56a30fe2cd5c80": {
 "lang": "fr",
 "text": "Cela n’enlève rien à la gravité de la trahison."
@@ -1193,6 +2233,34 @@
 "lang": "fr",
 "text": "Pourtant, la guerre semble d’abord lointaine."
 },
+"2e0dc48e0719195d": {
+"lang": "fr",
+"text": "Il serait réducteur de ne voir en Julien qu’un enfant jaloux."
+},
+"f2c06917ff3900f1": {
+"lang": "fr",
+"text": "Il est tout à fait faux de dire que les enfants de l’internat ignorent la guerre."
+},
+"716fa56bf6efb0f0": {
+"lang": "fr",
+"text": "L’une des conséquences perverses de la guerre est qu’elle sépare Julien de son ami."
+},
+"056d37fd5edce20f": {
+"lang": "fr",
+"text": "Il ne faudrait pas pour autant en conclure que le collège soit à l’abri de la guerre."
+},
+"15281f2e154017bb": {
+"lang": "fr",
+"text": "Quoi qu’il en soit, l’amitié de Julien et de Jean est sincère."
+},
+"43cda0bcd4d2651a": {
+"lang": "fr",
+"text": "Cette séparation est douloureuse, d’autant plus que Julien et Jean sont amis."
+},
+"ddf1a70b49e1d9d7": {
+"lang": "fr",
+"text": "La dernière réplique du film n’est pas sans rappeler son titre."
+},
 "b0448ff8f148c249": {
 "lang": "fr",
 "text": "Pour conclure, nous avons donc tâché de montrer que le film est à la fois intime et historique."
@@ -1208,6 +2276,30 @@
 "394e59fb6c667c2c": {
 "lang": "fr",
 "text": "Il apparaît donc que l’intolérance détruit des vies."
+},
+"2afe5c761d180b4a": {
+"lang": "fr",
+"text": "À mon sens, la dernière réplique du père Jean ne prend tout son sens qu’une fois replacée dans son contexte."
+},
+"8172500d66a15789": {
+"lang": "fr",
+"text": "C’est justement à l’aune de l’arrestation que le courage du père Jean peut être apprécié à sa juste valeur."
+},
+"269a3442011a974a": {
+"lang": "fr",
+"text": "J’irais même plus loin, en affirmant que le film est surtout l’histoire de la perte d’un ami."
+},
+"fca66b1efbbf32ba": {
+"lang": "fr",
+"text": "Au terme de cette analyse, l’amitié apparaît comme le cœur du film."
+},
+"31603ace4a6c37cf": {
+"lang": "fr",
+"text": "Ainsi, loin d’être simplement un film sur la guerre, le film est aussi un film sur l’amitié."
+},
+"a1a75d23e130ee6e": {
+"lang": "fr",
+"text": "En dernière analyse, le film est le souvenir d’une amitié brisée."
 },
 "d57e6d0220e81a0a": {
 "lang": "fr",
@@ -1269,6 +2361,54 @@
 "lang": "fr",
 "text": "Julien se croit à l’abri. Or, la guerre entre dans l’école."
 },
+"7717b0699a53ed0f": {
+"lang": "fr",
+"text": "En dépit de la guerre, les élèves de l’internat continuent de suivre leurs cours."
+},
+"235d4bc393e68d55": {
+"lang": "fr",
+"text": "Non seulement Julien se méfie de Jean, mais il va même jusqu’à chercher à découvrir son secret."
+},
+"7d78232f5b1d0b33": {
+"lang": "fr",
+"text": "Quoique Julien soit d’abord hostile à Jean, il finit par devenir son ami."
+},
+"468ad0056df76b22": {
+"lang": "fr",
+"text": "Il y a fort à parier que si Julien n’avait pas regardé Jean, Müller ne l’aurait pas découvert."
+},
+"edcc8a2a45de9f83": {
+"lang": "fr",
+"text": "Ainsi est-il d’autant plus tragique que Jean soit arrêté dans l’internat qui devait le protéger."
+},
+"d14c379f4df6f8e1": {
+"lang": "fr",
+"text": "Müller pose sa question, si bien que le silence s’installe."
+},
+"2f9298fd70e45e74": {
+"lang": "fr",
+"text": "Les élèves sont tantôt joyeux, tantôt inquiets."
+},
+"30581b8f5b9d7939": {
+"lang": "fr",
+"text": "À moins que Jean ne se cache, il est en danger."
+},
+"e61b10f52475f898": {
+"lang": "fr",
+"text": "Ce n’est pas tant la guerre que l’amitié qui est au centre du film."
+},
+"c40e33abb04bfc18": {
+"lang": "fr",
+"text": "Aussi Julien cherche-t-il à comprendre le secret de Jean."
+},
+"fac43dc14b0fcc48": {
+"lang": "fr",
+"text": "Tout en montrant la vie du collège, Malle annonce le drame."
+},
+"2e759a7d8fbb018a": {
+"lang": "fr",
+"text": "Qu’il s’agisse de Julien ou de Jean, les deux garçons aiment lire."
+},
 "8be37efe4c5bfd2d": {
 "lang": "fr",
 "text": "La façon dont Kassovitz présente la banlieue mérite réflexion."
@@ -1284,6 +2424,38 @@
 "908dd0237105107c": {
 "lang": "fr",
 "text": "Il serait trop simpliste d’affirmer que ce film est « anti-flics »."
+},
+"a5ae476c1a532945": {
+"lang": "fr",
+"text": "Dans la mesure où le film suit trois amis pendant vingt-quatre heures, on pourrait s’attendre à ce que l’intrigue soit simple."
+},
+"60f0beed38e460bc": {
+"lang": "fr",
+"text": "Pourtant, Kassovitz a réussi le tour de force de rendre ses héros attachants malgré leur violence."
+},
+"d5d49d667a40f7a6": {
+"lang": "fr",
+"text": "Je soutiendrais donc que l’histoire de l’homme qui tombe annonce le destin de Vinz."
+},
+"a4752daf4268866f": {
+"lang": "fr",
+"text": "Qualifier Vinz de personnage tragique ne semble donc pas être hors de propos."
+},
+"ab18f79a6823de74": {
+"lang": "fr",
+"text": "C’est la place du temps dans le film que je me propose d’étudier dans la présente dissertation."
+},
+"52405b9d11f410b2": {
+"lang": "fr",
+"text": "Pour comprendre ce destin, nous considérerons successivement la cité, Paris et la fin du film."
+},
+"ea683e4d794c2e8f": {
+"lang": "fr",
+"text": "Il convient de se demander dans quelle mesure les trois amis sont responsables de la violence."
+},
+"9403262678be1c0a": {
+"lang": "fr",
+"text": "Force est de constater que le film se termine par un coup de feu."
 },
 "354b67cc819354e1": {
 "lang": "fr",
@@ -1320,6 +2492,26 @@
 "b5b61e95445f1f00": {
 "lang": "fr",
 "text": "D’une part, la cité enferme les jeunes ; d’autre part, la capitale les rejette."
+},
+"6c557ff32592ba88": {
+"lang": "fr",
+"text": "D’emblée, il convient de se concentrer sur les images d’émeute qui ouvrent le film."
+},
+"eb4b7e159330171f": {
+"lang": "fr",
+"text": "Tout d’abord, ce qui est frappant au sujet de Saïd, c’est son humour constant."
+},
+"c1b9f079c0dced14": {
+"lang": "fr",
+"text": "Ce qui caractérise Hubert, c’est son désir de quitter la cité."
+},
+"4c6a721f215e9d4c": {
+"lang": "fr",
+"text": "Reste à examiner le rôle de la police."
+},
+"69544d3f54a9273b": {
+"lang": "fr",
+"text": "Un deuxième aspect mérite d’être souligné : le rôle de la police."
 },
 "cceb4188ccefaacb": {
 "lang": "fr",
@@ -1369,6 +2561,26 @@
 "lang": "fr",
 "text": "Par exemple, Saïd tague une camionnette de police."
 },
+"620c4fcaab7893d1": {
+"lang": "fr",
+"text": "À la façon d’un compte à rebours, le film affiche l’heure à l’écran."
+},
+"3431f728bcf21604": {
+"lang": "fr",
+"text": "Il suffit de se rappeler l’histoire de l’homme qui tombe pour comprendre que le titre est une mise en garde."
+},
+"98ab3d53f3935ad7": {
+"lang": "fr",
+"text": "L’amitié du trio est visible à travers leurs déplacements toujours à trois."
+},
+"e0438cee414c9395": {
+"lang": "fr",
+"text": "Un passage particulièrement révélateur est celui où la voix d’Hubert raconte l’histoire de l’homme qui tombe."
+},
+"f4ae399147c8362d": {
+"lang": "fr",
+"text": "La scène où Vinz est tué en offre une illustration frappante."
+},
 "f62c273031531f13": {
 "lang": "fr",
 "text": "Ce que révèle cette scène, c’est la fracture sociale."
@@ -1413,6 +2625,74 @@
 "lang": "fr",
 "text": "Si l’on compare avec Vinz, Hubert paraît bien plus réfléchi."
 },
+"d6a0ac531c6aad5f": {
+"lang": "fr",
+"text": "Le film est tourné en noir et blanc, ce qui a pour effet de donner à la cité un aspect dur et presque documentaire."
+},
+"0f60ccabbde63b38": {
+"lang": "fr",
+"text": "L’utilisation de l’histoire de l’homme qui tombe pour désigner la société suggère que la chute est inévitable."
+},
+"7a3027ed2b5ab7c4": {
+"lang": "fr",
+"text": "Vinz est emblématique de la colère de la cité, à bien des égards."
+},
+"46e11eb09d5348d5": {
+"lang": "fr",
+"text": "À travers ce choix de plan, le spectateur a l’impression d’être dans la cité, au milieu des amis."
+},
+"af4042e188beeb68": {
+"lang": "fr",
+"text": "Le noir et blanc renforce cette impression de réalisme qui se dégage de la cité."
+},
+"f34c5bdb2956a42e": {
+"lang": "fr",
+"text": "Cela signifie-t-il pour autant que Vinz soit un simple criminel ?"
+},
+"c56515de0702cf32": {
+"lang": "fr",
+"text": "Hubert dit que la haine attire la haine, mais comment définir la haine dans un tel contexte ?"
+},
+"25c66d0b85969c5a": {
+"lang": "fr",
+"text": "Le choc final se trouve renforcé par l’écran noir et par le coup de feu."
+},
+"fe022a0a2dae2c5f": {
+"lang": "fr",
+"text": "Tout porte à croire que la violence va continuer."
+},
+"bd055cf08f2e7a59": {
+"lang": "fr",
+"text": "Ce n’est pas un hasard si l’histoire de l’homme qui tombe ouvre le film."
+},
+"245b87377362ec79": {
+"lang": "fr",
+"text": "Vu à travers le regard de Vinz, la police paraît hostile."
+},
+"4b634bb1a67e3d94": {
+"lang": "fr",
+"text": "Kassovitz se contente de montrer la violence, laissant à chacun le soin de la juger."
+},
+"5aad32e3806f3b68": {
+"lang": "fr",
+"text": "Le recours à l’histoire de l’homme qui tombe permet d’annoncer la fin du film."
+},
+"bf31e219516b86e6": {
+"lang": "fr",
+"text": "La caméra reste du côté des trois amis, ce qui invite le spectateur à comprendre leur colère."
+},
+"5242b4fd70bf92e7": {
+"lang": "en",
+"text": "The voice-over announces X"
+},
+"6dde25b444247085": {
+"lang": "fr",
+"text": "La voix off annonce X"
+},
+"7c9f1adb12019c70": {
+"lang": "fr",
+"text": "La voix off d’Hubert annonce le destin tragique du film par l’histoire de l’homme qui tombe."
+},
 "ed620c823ddd725f": {
 "lang": "fr",
 "text": "Cela n’enlève rien à la brutalité de certains policiers."
@@ -1445,6 +2725,34 @@
 "lang": "fr",
 "text": "Pourtant, la journée semblait d’abord ordinaire."
 },
+"da401015286a402f": {
+"lang": "fr",
+"text": "Il serait réducteur de ne voir en Saïd que le comique du trio."
+},
+"0df06f8655316842": {
+"lang": "fr",
+"text": "Il est tout à fait faux de dire que le film glorifie la violence."
+},
+"5df85a61a63660e1": {
+"lang": "fr",
+"text": "L’une des conséquences perverses de la violence policière est que Vinz veut se venger."
+},
+"b1c6420fbbf9bf8e": {
+"lang": "fr",
+"text": "Il ne faudrait pas pour autant en conclure que la violence soit leur seul langage."
+},
+"53ddcb80d08d0fcd": {
+"lang": "fr",
+"text": "Quoi qu’il en soit, Vinz est tué à la fin."
+},
+"418b4b3f4fd158b1": {
+"lang": "fr",
+"text": "Cette fin est tragique, d’autant plus que le film l’a annoncée dès le début."
+},
+"0a78bd80acf56cec": {
+"lang": "fr",
+"text": "La chute de Vinz n’est pas sans rappeler l’histoire de l’homme qui tombe."
+},
 "ad0f30e7e666fad0": {
 "lang": "fr",
 "text": "Pour conclure, nous avons donc tâché de montrer que la haine naît de l’exclusion."
@@ -1460,6 +2768,30 @@
 "8fc0920eba5f8d28": {
 "lang": "fr",
 "text": "Il apparaît donc que personne ne sort indemne de cet engrenage."
+},
+"7c8f1d51b6a41f8f": {
+"lang": "fr",
+"text": "À mon sens, la phrase « Jusqu’ici tout va bien » ne prend tout son sens qu’une fois replacée dans son contexte."
+},
+"34f89bd082785a99": {
+"lang": "fr",
+"text": "C’est justement à l’aune de la violence finale que l’amitié des trois jeunes peut être appréciée à sa juste valeur."
+},
+"fcb12621fbac71dc": {
+"lang": "fr",
+"text": "J’irais même plus loin, en affirmant que la mort de Vinz est annoncée dès l’histoire de l’homme qui tombe."
+},
+"d5a3ae24694b60b6": {
+"lang": "fr",
+"text": "Au terme de cette analyse, la violence apparaît comme un engrenage."
+},
+"8ef5d50abbf40e6e": {
+"lang": "fr",
+"text": "Ainsi, loin d’être simplement un film de violence, le film est aussi un film sur l’exclusion."
+},
+"ea63d10c25adbe1c": {
+"lang": "fr",
+"text": "En dernière analyse, le film montre un engrenage que personne ne maîtrise."
 },
 "fdf46e8ea372d817": {
 "lang": "fr",
@@ -1520,6 +2852,54 @@
 "6d8253e53813cea6": {
 "lang": "fr",
 "text": "Vinz renonce à la violence. Or, c’est à ce moment qu’il meurt."
+},
+"fe3546c2dde2e511": {
+"lang": "fr",
+"text": "En dépit de la colère de ses amis, Hubert cherche à calmer Vinz."
+},
+"d0b5ee4ed32cdc85": {
+"lang": "fr",
+"text": "Non seulement Vinz trouve l’arme d’un policier, mais il va même jusqu’à parler de tuer un policier si Abdel meurt."
+},
+"cf23368ff3c3d926": {
+"lang": "fr",
+"text": "Quoique les trois amis soient très différents, ils restent toujours ensemble."
+},
+"33dac0a4f319c7c8": {
+"lang": "fr",
+"text": "Il y a fort à parier que si Abdel n’avait pas été grièvement blessé, Vinz n’aurait pas trouvé de raison de se venger."
+},
+"6185b6277bfa1d33": {
+"lang": "fr",
+"text": "Ainsi est-il d’autant plus tragique que Vinz soit tué par un policier."
+},
+"b70ccb98b7115db5": {
+"lang": "fr",
+"text": "La police est violente, si bien que les jeunes la détestent."
+},
+"12dbaefb148c2688": {
+"lang": "fr",
+"text": "Les trois amis sont tantôt drôles, tantôt violents."
+},
+"bd8bdb9244e1d9b9": {
+"lang": "fr",
+"text": "À moins que Vinz ne renonce à son arme, la violence semble inévitable."
+},
+"a313db12b9d3b7f6": {
+"lang": "fr",
+"text": "Ce n’est pas tant la chute que l’atterrissage qui compte."
+},
+"9c20ca4b7baa9586": {
+"lang": "fr",
+"text": "Aussi Hubert veut-il quitter la cité."
+},
+"40c69e893769552e": {
+"lang": "fr",
+"text": "Tout en suivant trois amis, Kassovitz montre la violence de la banlieue."
+},
+"8fb7c637739fbf0e": {
+"lang": "fr",
+"text": "Qu’il s’agisse de Vinz ou d’Hubert, les deux amis vivent dans la même cité."
 },
 "501af4c968910783": {
 "lang": "fr",
