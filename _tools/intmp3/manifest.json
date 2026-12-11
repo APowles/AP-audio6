@@ -237,10 +237,6 @@
 "lang": "fr",
 "text": "Il quitte la table et s'éloigne."
 },
-"7c2b5792e6806eee": {
-"lang": "fr",
-"text": "Il sait ce qu'est la peur et voit que Philippe a besoin de temps, pas de pression."
-},
 "c921b9615c116eca": {
 "lang": "fr",
 "text": "Il se met à peindre."
@@ -469,6 +465,10 @@
 "lang": "fr",
 "text": "Par rapport à la vie de Philippe, celle de Driss est beaucoup plus difficile."
 },
+"c8f42cac2f3e67b5": {
+"lang": "fr",
+"text": "Parce qu'il a besoin de son ami : avec Driss, il peut partir et oublier sa peur pendant quelque temps."
+},
 "0916d45eb4377cc3": {
 "lang": "fr",
 "text": "Parce qu'il le respecte en tant qu'ami et comprend que sa famille a plus besoin de lui que lui-même."
@@ -553,10 +553,6 @@
 "lang": "fr",
 "text": "Pourquoi Adama a-t-il des ennuis ?"
 },
-"90320b8c2bfa0d82": {
-"lang": "fr",
-"text": "Pourquoi Driss ne critique-t-il pas Philippe quand il quitte le café ?"
-},
 "1a961cb2ba1d843d": {
 "lang": "fr",
 "text": "Pourquoi Driss s'éloigne-t-il de la table à la fin ?"
@@ -580,6 +576,10 @@
 "81dffbceba9a907f": {
 "lang": "fr",
 "text": "Pourquoi Philippe présente-t-il le tableau de Driss comme l'œuvre d'un nouvel artiste ?"
+},
+"301dc421eebafa83": {
+"lang": "fr",
+"text": "Pourquoi Philippe téléphone-t-il à Driss après avoir quitté le café ?"
 },
 "64617f608b5b19f0": {
 "lang": "fr",
@@ -853,9 +853,9 @@
 "lang": "fr",
 "text": "Un jour, j'espère pouvoir faire du parapente dans les Alpes, comme Driss et Philippe."
 },
-"44630d97c99d9aca": {
+"d8cebd8556527d71": {
 "lang": "fr",
-"text": "Une vieille photo."
+"text": "Une vieille photo, d'avant son accident."
 },
 "5ea9df1d45d0227b": {
 "lang": "fr",
