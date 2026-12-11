@@ -33,14 +33,6 @@
 "lang": "fr",
 "text": "Au début, il n'est pas content de son petit frère. À la fin, il aime son petit frère."
 },
-"24948c1c2c69a497": {
-"lang": "fr",
-"text": "Avec les amies de sa mère."
-},
-"22d9602c21dcd219": {
-"lang": "fr",
-"text": "Avec qui Nicolas prend-il le thé ?"
-},
 "77542e833098d431": {
 "lang": "fr",
 "text": "Avec qui avez-vous regardé le film ?"
@@ -69,9 +61,9 @@
 "lang": "fr",
 "text": "Ce week-end, j'ai regardé « Le Petit Nicolas » avec ma famille. C'est mon film préféré ! Le film est très drôle et l'histoire est amusante. J'aime beaucoup les amis de Nicolas. Je veux regarder le film encore une fois."
 },
-"78cb40cec552d3e8": {
+"4f1d8e1f62bd1481": {
 "lang": "fr",
-"text": "Chez le glacier."
+"text": "Chez une amie de sa mère, Madame Courteplaque, où il joue avec sa fille, Marie-Edwige."
 },
 "0c7204b173d5caa1": {
 "lang": "fr",
@@ -85,9 +77,9 @@
 "lang": "fr",
 "text": "Clotaire est le dernier de la classe. Il est souvent puni. Mais il est gentil avec ses amis."
 },
-"e1dc235687d9d197": {
+"d21282f55d369883": {
 "lang": "fr",
-"text": "D'un bébé."
+"text": "Comment les garçons gagnent-ils les 500 francs ?"
 },
 "be614771f871b3b6": {
 "lang": "fr",
@@ -121,17 +113,9 @@
 "lang": "fr",
 "text": "Dans les livres, Maixent est un garçon très grand. Louisette est une fille : elle a des tresses blondes et les yeux bleus. Marie-Edwige est une petite fille blonde. Elle est gentille."
 },
-"5effbb7c9a6b0a09": {
-"lang": "fr",
-"text": "Dans les livres, Rufus a un sifflet."
-},
 "4287e94502353d6d": {
 "lang": "fr",
 "text": "De quoi Nicolas a-t-il peur ?"
-},
-"ae1ba45935dc99c8": {
-"lang": "fr",
-"text": "De quoi Nicolas pense-t-il que ses parents parlent ?"
 },
 "e9da170ddfac8510": {
 "lang": "fr",
@@ -189,13 +173,13 @@
 "lang": "fr",
 "text": "Eudes est très fort."
 },
-"452d463730841002": {
+"09781e14f6365314": {
 "lang": "fr",
-"text": "Eudes est très fort. Il aime être le chef et il donne souvent des coups de poing à ses amis. Il n'est pas toujours gentil, mais il fait rire les autres garçons."
+"text": "Eudes est très fort. Il aime se battre et il donne souvent des coups de poing à ses amis. Il n'est pas toujours gentil, mais il fait rire les autres garçons."
 },
-"eebeb2f1d9a91079": {
+"da2a52f6e6ba36df": {
 "lang": "fr",
-"text": "Eudes est très fort. Il aime être le chef. Il n'est pas toujours gentil."
+"text": "Eudes est très fort. Il aime se battre. Il n'est pas toujours gentil."
 },
 "9ffb8a211e9860f2": {
 "lang": "fr",
@@ -229,6 +213,14 @@
 "lang": "fr",
 "text": "Il a un petit frère."
 },
+"73afc8e43968a000": {
+"lang": "fr",
+"text": "Il achète une glace."
+},
+"934ca19a026a6a03": {
+"lang": "fr",
+"text": "Il adore faire des bêtises."
+},
 "cc86f76365e241cd": {
 "lang": "fr",
 "text": "Il aide Nicolas à changer d'avis."
@@ -237,9 +229,9 @@
 "lang": "fr",
 "text": "Il aime sa vie et il aime ses parents."
 },
-"17c67d7003bedfbe": {
+"7ca7f2483edf982c": {
 "lang": "fr",
-"text": "Il aime être le chef."
+"text": "Il aime se battre."
 },
 "131f54b21466855d": {
 "lang": "fr",
@@ -293,10 +285,6 @@
 "lang": "fr",
 "text": "Il est un ami de Nicolas."
 },
-"516987a35279fb9c": {
-"lang": "fr",
-"text": "Il est un peu sérieux."
-},
 "f9e4ece4a5aaf8d3": {
 "lang": "fr",
 "text": "Il mange tout le temps, comme moi !"
@@ -336,6 +324,10 @@
 "84a0307586d8b3cb": {
 "lang": "fr",
 "text": "Il veut faire rire les gens."
+},
+"623a1bf3396bf5e0": {
+"lang": "fr",
+"text": "Ils vendent une « potion magique » à d'autres enfants."
 },
 "703864f61084fa65": {
 "lang": "fr",
@@ -397,17 +389,17 @@
 "lang": "fr",
 "text": "Joachim."
 },
-"5492429e0f6ef69a": {
+"28d469c9895008b0": {
 "lang": "fr",
-"text": "Joachim. Il a la varicelle."
+"text": "Joachim. Il a eu la varicelle."
 },
 "23d603d0142a50c0": {
 "lang": "fr",
 "text": "Kad Merad joue le père de Nicolas."
 },
-"b734218ac2a8ae82": {
+"1a656dd2cf5ba99a": {
 "lang": "fr",
-"text": "L'histoire se passe dans les années cinquante."
+"text": "L'histoire se passe dans les années soixante."
 },
 "aac545e8cef14276": {
 "lang": "fr",
@@ -433,9 +425,9 @@
 "lang": "fr",
 "text": "Le film est très drôle."
 },
-"fff5c67895c430b6": {
+"8f7a8078b2d235bc": {
 "lang": "fr",
-"text": "Le film se passe à Paris, dans les années cinquante. Nicolas habite avec son père et sa mère. Il va à l'école avec ses amis. C'est un film français, drôle et plein de couleurs."
+"text": "Le film se passe à Paris, dans les années soixante. Nicolas habite avec son père et sa mère. Il va à l'école avec ses amis. C'est un film français, drôle et plein de couleurs."
 },
 "2ce49a52e127a968": {
 "lang": "fr",
@@ -553,33 +545,25 @@
 "lang": "fr",
 "text": "Où Clotaire va-t-il souvent ?"
 },
-"0bf4789d71979cde": {
+"7782668ace0041c8": {
 "lang": "fr",
-"text": "Où habite Nicolas ?"
+"text": "Où Nicolas va-t-il prendre le thé ?"
 },
 "fd5ee62c839f6d32": {
 "lang": "fr",
 "text": "Où le film se passe-t-il ?"
 },
-"083e1454f5eece36": {
-"lang": "fr",
-"text": "Où les garçons se retrouvent-ils ?"
-},
 "fa5147a0245cdde6": {
 "lang": "fr",
 "text": "Par exemple Alceste, Agnan et Geoffroy."
 },
-"1bd8ac7666257d6e": {
+"8d86901e8d03f68c": {
 "lang": "fr",
-"text": "Parce qu'il a peur de perdre sa place dans la famille."
+"text": "Parce qu'après sa punition, il est sûr qu'il n'y a pas de place pour lui à la maison."
 },
 "6df31c7cc87dbb4d": {
 "lang": "fr",
 "text": "Parce qu'il aime sa vie et il ne veut pas de changement."
-},
-"1e8402f1b8b67a92": {
-"lang": "fr",
-"text": "Parce qu'il entend seulement une partie de la conversation et il pense que ses parents parlent d'un bébé."
 },
 "c43c56277a77d152": {
 "lang": "fr",
@@ -597,13 +581,13 @@
 "lang": "fr",
 "text": "Parce que Joachim parle de son frère et Nicolas change d'avis."
 },
+"27f07c5c5f8e5689": {
+"lang": "fr",
+"text": "Parce que son père est soudain très gentil avec sa mère, les parents sont très tendres l'un avec l'autre, et Joachim lui a raconté ce qui se passe quand un bébé arrive."
+},
 "d76fd0a92d094ff3": {
 "lang": "fr",
 "text": "Parce que tout le monde regarde le bébé."
-},
-"b1e6ca78048a7c72": {
-"lang": "fr",
-"text": "Pour emmener le bébé."
 },
 "9d6ddd46fa503390": {
 "lang": "fr",
@@ -612,10 +596,6 @@
 "33158309ddfe626f": {
 "lang": "fr",
 "text": "Pourquoi Nicolas arrête-t-il le plan ?"
-},
-"2ab4b5557bcc1126": {
-"lang": "fr",
-"text": "Pourquoi Nicolas essaie-t-il de faire plaisir à sa mère ?"
 },
 "d7d4c22fb0af39dc": {
 "lang": "fr",
@@ -633,6 +613,10 @@
 "lang": "fr",
 "text": "Pourquoi Nicolas refuse-t-il de sortir de la voiture ?"
 },
+"1af9159493535fda": {
+"lang": "fr",
+"text": "Pourquoi Nicolas veut-il partir de la maison ?"
+},
 "f18845a27ca084a4": {
 "lang": "fr",
 "text": "Pourquoi aimez-vous le film ?"
@@ -649,9 +633,13 @@
 "lang": "fr",
 "text": "Pourquoi ses amis forment-ils un club secret ?"
 },
-"c4395ddbea7f96ba": {
+"54d071de1b2aed2d": {
 "lang": "fr",
-"text": "Qu'est-ce que Nicolas essaie de faire au début de la partie 3 ?"
+"text": "Qu'est-ce que Nicolas entend ses parents dire ?"
+},
+"ce14c4deafff0122": {
+"lang": "fr",
+"text": "Qu'est-ce que Nicolas essaie de faire après sa punition ?"
 },
 "919a78907b269918": {
 "lang": "fr",
@@ -673,10 +661,6 @@
 "lang": "fr",
 "text": "Qu'est-ce que les amis de Nicolas forment ?"
 },
-"56f2a4482e7b35a8": {
-"lang": "fr",
-"text": "Qu'est-ce que les amis veulent payer un gangster pour faire ?"
-},
 "3811b23d96de8448": {
 "lang": "fr",
 "text": "Qu'est-ce que vous avez regardé ce week-end ?"
@@ -684,6 +668,10 @@
 "127539abd018398b": {
 "lang": "fr",
 "text": "Qu'il n'y a pas de bébé."
+},
+"70aaea8673087e69": {
+"lang": "fr",
+"text": "Qu'ils ne peuvent pas le garder avec eux : il est trop agité."
 },
 "8ce25e9c38a4caf6": {
 "lang": "fr",
@@ -696,6 +684,10 @@
 "4d32c95af0780950": {
 "lang": "fr",
 "text": "Que fait Alceste tout le temps ?"
+},
+"3a3f9102026c921e": {
+"lang": "fr",
+"text": "Que fait le chauffeur de Geoffroy quand les garçons prennent la voiture ?"
 },
 "29f3ee7e4df28d68": {
 "lang": "fr",
@@ -729,6 +721,10 @@
 "lang": "fr",
 "text": "Que veut faire Nicolas plus tard ?"
 },
+"af2474393d5f39f1": {
+"lang": "fr",
+"text": "Que veut le gangster quand les garçons ont l'argent ?"
+},
 "8f7ccdb235459c4c": {
 "lang": "fr",
 "text": "Quel est votre personnage préféré ?"
@@ -749,10 +745,6 @@
 "lang": "fr",
 "text": "Qui est Monsieur Moucheboume ?"
 },
-"ee8ec2f500dbe0af": {
-"lang": "fr",
-"text": "Qui est là avec son petit frère, et qu'est-ce qu'il a ?"
-},
 "ebdf02ae45637c60": {
 "lang": "fr",
 "text": "Qui est votre acteur préféré, et pourquoi ?"
@@ -764,6 +756,10 @@
 "e59c0d1db27898ac": {
 "lang": "fr",
 "text": "Qui joue les parents de Nicolas ?"
+},
+"a055ec1c25238a41": {
+"lang": "fr",
+"text": "Qui passe avec son petit frère, et pourquoi était-il absent ?"
 },
 "f636ef9e525f5710": {
 "lang": "fr",
@@ -777,13 +773,17 @@
 "lang": "fr",
 "text": "René Goscinny est aussi l'auteur d'Astérix."
 },
+"bf6d712ca7d2c773": {
+"lang": "fr",
+"text": "Rufus a un sifflet de son père."
+},
 "ae2247a42734b6ca": {
 "lang": "fr",
 "text": "Rufus est un ami de Nicolas."
 },
-"922c9743a9a7ff59": {
+"17cccfee2ba88d60": {
 "lang": "fr",
-"text": "Rufus est un ami de Nicolas. Son père est agent de police et Rufus est très fier de son père. Dans les livres, il a un sifflet."
+"text": "Rufus est un ami de Nicolas. Son père est agent de police et Rufus est très fier de son père. Il a un sifflet de son père, et il adore faire des bêtises."
 },
 "2b770cc8906a95c8": {
 "lang": "fr",
@@ -825,6 +825,10 @@
 "lang": "fr",
 "text": "Un week-end dans la forêt."
 },
+"4deeb6f28b201c53": {
+"lang": "fr",
+"text": "Une voiture."
+},
 "a3738b3f206a0715": {
 "lang": "fr",
 "text": "Valérie Lemercier joue la mère de Nicolas."
@@ -840,10 +844,6 @@
 "5c5dd067352361df": {
 "lang": "fr",
 "text": "Y a-t-il un personnage que vous n'aimez pas ? Dites pourquoi."
-},
-"d5709ba95ac742cc": {
-"lang": "fr",
-"text": "À Paris."
 },
 "9dfccbb13b3c06ab": {
 "lang": "fr",
