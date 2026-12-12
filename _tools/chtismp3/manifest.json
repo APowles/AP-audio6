@@ -1317,6 +1317,18 @@
 "lang": "fr",
 "text": "chaleureux, chaleureuse"
 },
+"c12e72cabf2d1765": {
+"lang": "fr",
+"text": "coupable"
+},
+"fb5121e3b1d8c599": {
+"lang": "fr",
+"text": "déprimé"
+},
+"89d49b81a2ef331d": {
+"lang": "fr",
+"text": "désespéré"
+},
 "b35ad60bd9ecdded": {
 "lang": "fr",
 "text": "en colère"
@@ -1324,6 +1336,18 @@
 "70b792b6e5ca27c3": {
 "lang": "fr",
 "text": "ensoleillé"
+},
+"6f57d099d00b97c0": {
+"lang": "fr",
+"text": "glacial"
+},
+"4d77e4be597e5891": {
+"lang": "fr",
+"text": "ivre"
+},
+"408414f72c5a2d9a": {
+"lang": "fr",
+"text": "l'accueil"
 },
 "74e9404a25b6cba6": {
 "lang": "fr",
@@ -1364,6 +1388,10 @@
 "979e0d885775a6cb": {
 "lang": "fr",
 "text": "la chambre"
+},
+"ae3e88e13458f238": {
+"lang": "fr",
+"text": "la culpabilité"
 },
 "1c8a56e099afa844": {
 "lang": "fr",
@@ -1429,6 +1457,14 @@
 "lang": "fr",
 "text": "le bar"
 },
+"8a84d049779ab8d4": {
+"lang": "fr",
+"text": "le beffroi"
+},
+"cef0840b7c8550a5": {
+"lang": "fr",
+"text": "le carillon"
+},
 "2f9cfefe632cb489": {
 "lang": "fr",
 "text": "le chat"
@@ -1440,6 +1476,10 @@
 "e26712f88dd71c24": {
 "lang": "fr",
 "text": "le couple"
+},
+"95c280b7dea97876": {
+"lang": "fr",
+"text": "le directeur"
 },
 "cda2134e5ed3c464": {
 "lang": "fr",
@@ -1477,6 +1517,10 @@
 "lang": "fr",
 "text": "le mari"
 },
+"b22093b9c56a620b": {
+"lang": "fr",
+"text": "le maroilles"
+},
 "5abc45653332a040": {
 "lang": "fr",
 "text": "le petit-déjeuner"
@@ -1513,17 +1557,41 @@
 "lang": "fr",
 "text": "les vacances"
 },
+"c69ec40de50e0849": {
+"lang": "fr",
+"text": "loyal"
+},
+"28fdb2b3a2d21db5": {
+"lang": "fr",
+"text": "patient"
+},
+"6963ef6b862b21ea": {
+"lang": "fr",
+"text": "rude"
+},
 "9766525f0a034aef": {
 "lang": "fr",
 "text": "un accent"
+},
+"a7f9889d92ac6a47": {
+"lang": "fr",
+"text": "un avertissement"
 },
 "a0b085c0eae1ab96": {
 "lang": "fr",
 "text": "un bureau de poste"
 },
+"f4a94a1fd7f49eb7": {
+"lang": "fr",
+"text": "un cliché"
+},
 "6688a7a5c6eced14": {
 "lang": "fr",
 "text": "un collègue"
+},
+"8d769b6761160134": {
+"lang": "fr",
+"text": "un dialecte"
 },
 "a4ca47c7d944cb13": {
 "lang": "fr",
@@ -1537,6 +1605,14 @@
 "lang": "fr",
 "text": "un fauteuil roulant"
 },
+"f79eb38f7c0e49a7": {
+"lang": "fr",
+"text": "un inspecteur"
+},
+"e274ec0aa3254e70": {
+"lang": "fr",
+"text": "un mensonge"
+},
 "9032e06a7d2ebd39": {
 "lang": "fr",
 "text": "un meuble"
@@ -1549,6 +1625,10 @@
 "lang": "fr",
 "text": "un petit ami"
 },
+"f06ec5f26e568738": {
+"lang": "fr",
+"text": "un préjugé"
+},
 "41a7a37c2591031b": {
 "lang": "fr",
 "text": "un verre"
@@ -1557,9 +1637,29 @@
 "lang": "fr",
 "text": "un vélo"
 },
+"0faa10b3c11b4914": {
+"lang": "fr",
+"text": "une bagarre"
+},
+"f68260f1c6bd9bab": {
+"lang": "fr",
+"text": "une baraque à frites"
+},
+"50226401b38396c2": {
+"lang": "fr",
+"text": "une demande"
+},
+"8c66544bd7a6a7fa": {
+"lang": "fr",
+"text": "une mutation"
+},
 "bc81f074160af022": {
 "lang": "fr",
 "text": "une punition"
+},
+"a17a086f1d92c3e6": {
+"lang": "fr",
+"text": "une tournée"
 },
 "6bf7519104b8d200": {
 "lang": "fr",
@@ -1628,6 +1728,10 @@
 "70e0d6a18c62a5e6": {
 "lang": "fr",
 "text": "Étant donné que Julie est triste, Philippe demande une mutation sur la côte."
+},
+"054fb62f59cf9f9a": {
+"lang": "fr",
+"text": "émouvant"
 },
 "ebacff0fdfc87983": {
 "lang": "en",

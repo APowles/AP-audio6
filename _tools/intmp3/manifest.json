@@ -1109,6 +1109,34 @@
 "lang": "fr",
 "text": "Yvonne."
 },
+"6941fad8470bf2fe": {
+"lang": "fr",
+"text": "abstrait"
+},
+"1fc99acc3671092a": {
+"lang": "fr",
+"text": "ahurissant"
+},
+"d773a8acd0e99f9a": {
+"lang": "fr",
+"text": "désapprobateur, désapprobatrice"
+},
+"fa8cefbc2cdec59a": {
+"lang": "fr",
+"text": "fidèle"
+},
+"0b0f4bf3d206f4c7": {
+"lang": "fr",
+"text": "guindé"
+},
+"a27318de4aa437c2": {
+"lang": "fr",
+"text": "généreux, généreuse"
+},
+"1ac71e44fd010469": {
+"lang": "fr",
+"text": "impatient"
+},
 "8070107e98be39bf": {
 "lang": "fr",
 "text": "impoli"
@@ -1161,6 +1189,10 @@
 "lang": "fr",
 "text": "l'invité"
 },
+"882d1e4eeaa70fa0": {
+"lang": "fr",
+"text": "l'opéra"
+},
 "b4ed29789fa9837e": {
 "lang": "fr",
 "text": "la banlieue"
@@ -1176,6 +1208,10 @@
 "9e70e20219a0b01c": {
 "lang": "fr",
 "text": "la cité"
+},
+"1f20341f9de7204a": {
+"lang": "fr",
+"text": "la confiance"
 },
 "1a241abce1f8896b": {
 "lang": "fr",
@@ -1205,6 +1241,10 @@
 "lang": "fr",
 "text": "la lettre"
 },
+"1bd7e88e55bc50de": {
+"lang": "fr",
+"text": "la liberté"
+},
 "7a013235c687557a": {
 "lang": "fr",
 "text": "la maison"
@@ -1229,6 +1269,14 @@
 "lang": "fr",
 "text": "la peur"
 },
+"01c342eeb8748168": {
+"lang": "fr",
+"text": "la pitié"
+},
+"a35e882cc9a59220": {
+"lang": "fr",
+"text": "la reconnaissance"
+},
 "e3eb686ce02beff8": {
 "lang": "fr",
 "text": "la rue"
@@ -1236,6 +1284,10 @@
 "c0715d833a696b4f": {
 "lang": "fr",
 "text": "la table"
+},
+"3cbbb993fa78d448": {
+"lang": "fr",
+"text": "la tenue de soirée"
 },
 "62c2914fa3a703ba": {
 "lang": "fr",
@@ -1289,6 +1341,10 @@
 "lang": "fr",
 "text": "le frère"
 },
+"ff4e4b67af1f81ba": {
+"lang": "fr",
+"text": "le goût"
+},
 "47a6698cf355a84d": {
 "lang": "fr",
 "text": "le handicap"
@@ -1296,6 +1352,10 @@
 "e165ec1fdb310e03": {
 "lang": "fr",
 "text": "le livre"
+},
+"8f839f114959b154": {
+"lang": "fr",
+"text": "le parapente"
 },
 "9d8a8af3a0cad953": {
 "lang": "fr",
@@ -1333,13 +1393,37 @@
 "lang": "fr",
 "text": "les allocations chômage"
 },
+"c9696a7e2fab7ec8": {
+"lang": "fr",
+"text": "maladroit"
+},
 "1f4a8800aad7d3f2": {
 "lang": "fr",
 "text": "malheureux, malheureuse"
 },
+"5f3f9ab549c25b9e": {
+"lang": "fr",
+"text": "paralysé du cou aux pieds"
+},
+"5911602def519587": {
+"lang": "fr",
+"text": "prometteur, prometteuse"
+},
+"bc69a5391012ee89": {
+"lang": "fr",
+"text": "prudent"
+},
 "b5b5e77a6cb1d652": {
 "lang": "fr",
 "text": "rapprocher deux mondes"
+},
+"961f014e8059dc27": {
+"lang": "fr",
+"text": "spectaculaire"
+},
+"060a1e28aacfdabf": {
+"lang": "fr",
+"text": "terrifié"
 },
 "2750974fce8d7699": {
 "lang": "fr",
@@ -1349,9 +1433,41 @@
 "lang": "fr",
 "text": "traiter quelqu'un d'égal à égal"
 },
+"281351cdb55ebf0e": {
+"lang": "fr",
+"text": "tétraplégique"
+},
+"0db67d1c538a908f": {
+"lang": "fr",
+"text": "un alexandrin"
+},
+"f2b2147409bc71aa": {
+"lang": "fr",
+"text": "un artiste"
+},
+"00e9531c675dcb45": {
+"lang": "fr",
+"text": "un auxiliaire de vie"
+},
+"c37412aa7bc82f32": {
+"lang": "fr",
+"text": "un candidat"
+},
+"1500daebd5cd1dc2": {
+"lang": "fr",
+"text": "un casier judiciaire"
+},
+"133adda98fc74f72": {
+"lang": "fr",
+"text": "un complice"
+},
 "8891c80e2325d7bf": {
 "lang": "fr",
 "text": "un concert"
+},
+"1940ba5340ed46a6": {
+"lang": "fr",
+"text": "un costume"
 },
 "599f544910f759e8": {
 "lang": "fr",
@@ -1373,6 +1489,18 @@
 "lang": "fr",
 "text": "un formulaire"
 },
+"53a29436dcc5d92a": {
+"lang": "fr",
+"text": "un geste"
+},
+"eb8e56b6ca27d288": {
+"lang": "fr",
+"text": "un jet privé"
+},
+"35ec1c61c467a94c": {
+"lang": "fr",
+"text": "un lien"
+},
 "8cd19bb1f202c80b": {
 "lang": "fr",
 "text": "un milieu social"
@@ -1389,17 +1517,49 @@
 "lang": "fr",
 "text": "un salaire"
 },
+"b1bc5fa20503f69b": {
+"lang": "fr",
+"text": "un slogan"
+},
 "3de21ebcb2ee6572": {
 "lang": "fr",
 "text": "un tableau"
+},
+"048e3e4e879c69c3": {
+"lang": "fr",
+"text": "un tube"
 },
 "2a1e15464a752e6e": {
 "lang": "fr",
 "text": "un vol"
 },
+"5ff0d95f9c888ed8": {
+"lang": "fr",
+"text": "une bande"
+},
 "490e466ad3ddab85": {
 "lang": "fr",
 "text": "une cité"
+},
+"3d5bd7c9779846d7": {
+"lang": "fr",
+"text": "une course-poursuite"
+},
+"93c754d4bcf4f347": {
+"lang": "fr",
+"text": "une crise"
+},
+"c2daa32514246f42": {
+"lang": "fr",
+"text": "une escorte"
+},
+"c1b4ba7c05a1db32": {
+"lang": "fr",
+"text": "une fin heureuse"
+},
+"2a316760ed129ede": {
+"lang": "fr",
+"text": "une galerie d'art"
 },
 "a5d5effb25765be5": {
 "lang": "fr",
@@ -1409,13 +1569,33 @@
 "lang": "fr",
 "text": "une photo"
 },
+"57d7647a9c10733b": {
+"lang": "fr",
+"text": "une piste de danse"
+},
 "eb174a5c4821ba5b": {
 "lang": "fr",
 "text": "une période d'essai"
 },
+"76ffcd682a2eab2e": {
+"lang": "fr",
+"text": "une révélation"
+},
+"97ff8e171ed49345": {
+"lang": "fr",
+"text": "une somme"
+},
 "c71c48ff3c94648e": {
 "lang": "fr",
 "text": "vide"
+},
+"9a07ce11ee3ab402": {
+"lang": "fr",
+"text": "vif, vive"
+},
+"1b3963f2f20d79f1": {
+"lang": "fr",
+"text": "vulnérable"
 },
 "8db8ae7047fc5290": {
 "lang": "fr",
@@ -1480,6 +1660,14 @@
 "3b8cae36a9c20236": {
 "lang": "fr",
 "text": "Étant donné que Philippe est seul sans Driss, Yvonne téléphone à Driss."
+},
+"054fb62f59cf9f9a": {
+"lang": "fr",
+"text": "émouvant"
+},
+"715b163b8e895d4b": {
+"lang": "fr",
+"text": "étonné"
 },
 "7f06d1cc763d0017": {
 "lang": "en",
