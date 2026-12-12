@@ -5,14 +5,6 @@
 "lang": "fr",
 "text": "Aimeriez-vous visiter la région ? Pourquoi ?"
 },
-"fedc5a8fba5732a8": {
-"lang": "fr",
-"text": "Annabelle, une collègue."
-},
-"86b69047097bd0b2": {
-"lang": "fr",
-"text": "Annabelle."
-},
 "71e4345c4c21863f": {
 "lang": "fr",
 "text": "Anne Marivin joue Annabelle, la collègue dont Antoine est amoureux."
@@ -53,13 +45,13 @@
 "lang": "fr",
 "text": "Au début du film, Philippe demande un poste sur la côte, mais on l'envoie dans le Nord, à Bergues. Là-bas, il rencontre Antoine et ses collègues, qui lui font découvrir la région et son dialecte. Comme sa femme ne le croit pas quand il dit qu'il est heureux, il lui raconte que sa vie est affreuse. Quand elle vient le voir, ses amis l'aident à la tromper, et l'histoire se termine de façon touchante."
 },
-"0164039aa04652ea": {
-"lang": "fr",
-"text": "Au début il a peur du Nord ; à la fin il est triste de le quitter."
-},
 "9442488833f109b7": {
 "lang": "fr",
 "text": "Au début, Philippe est froid et formel ; en revanche, ses collègues sont patients."
+},
+"1d1725b388037ebe": {
+"lang": "fr",
+"text": "Au début, il a peur du Nord ; à la fin, il est triste de le quitter."
 },
 "0d0b6c6549856129": {
 "lang": "fr",
@@ -73,10 +65,6 @@
 "lang": "fr",
 "text": "Avec quel cliché la scène de la boisson joue-t-elle ?"
 },
-"3a4209a4e0d227bd": {
-"lang": "fr",
-"text": "Avec un message sur un grand drap accroché au beffroi."
-},
 "a1b47226a7ad4f28": {
 "lang": "fr",
 "text": "Beaucoup de gens du Sud pensent qu'il fait toujours froid dans le Nord, mais le film montre que c'est un cliché."
@@ -84,6 +72,22 @@
 "37e54022cb2818ad": {
 "lang": "fr",
 "text": "Beaucoup de gens du Sud pensent qu'il fait toujours froid dans le Nord, mais le film montre que c'est un cliché. Le film m'a fait comprendre qu'on ne doit pas juger les gens avant de les connaître."
+},
+"587693f4b773130f": {
+"lang": "fr",
+"text": "Bergues se trouve dans le nord de la France, près de Dunkerque."
+},
+"7341ad76249c906b": {
+"lang": "fr",
+"text": "C'est Annabelle qui a un nouveau petit ami."
+},
+"7a6d63ac7cfbff00": {
+"lang": "fr",
+"text": "C'est la gentillesse des gens qui change son opinion, surtout quand ils lui apportent des meubles."
+},
+"98ae61e8eb6fcd4f": {
+"lang": "fr",
+"text": "C'est la mère d'Antoine, Madame Bailleul, qui est très autoritaire."
 },
 "c7d133bc59ea0faf": {
 "lang": "fr",
@@ -137,25 +141,13 @@
 "lang": "fr",
 "text": "Ce serait chouette s’il était possible de monter au beffroi de Bergues."
 },
-"bb9677deaebccaa6": {
-"lang": "fr",
-"text": "Cela correspond aux craintes de Philippe et au cliché du Nord ; la surprise sera plus grande ensuite."
-},
 "bc961b154896c1c4": {
 "lang": "fr",
 "text": "Cela dit, Philippe n'est pas un mauvais chef."
 },
-"e8d3ea51f921ae74": {
-"lang": "fr",
-"text": "Celui des gens du Nord qui boivent beaucoup ; le film l'exagère pour nous faire rire."
-},
 "6d9baebdd781b366": {
 "lang": "fr",
 "text": "Chaque fois que Philippe téléphone à Julie, il lui dit que sa vie est affreuse."
-},
-"fa7b290a014105e1": {
-"lang": "fr",
-"text": "Chez Antoine, avec Antoine et sa mère."
 },
 "b3dd041e427addd3": {
 "lang": "fr",
@@ -209,17 +201,9 @@
 "lang": "fr",
 "text": "Dans le Sud, tout est facile pour Philippe ; en revanche, dans le Nord, il a peur de tout."
 },
-"5d41ccd94365308b": {
-"lang": "fr",
-"text": "Dans le nord de la France, près de Dunkerque."
-},
 "bc19415eb90a2015": {
 "lang": "fr",
 "text": "Dans quel état Antoine revient-il de sa tournée ?"
-},
-"99071c859574f84f": {
-"lang": "fr",
-"text": "Dans une ancienne cité minière, qu'ils font passer pour Bergues."
 },
 "9c06164060de3d79": {
 "lang": "fr",
@@ -229,14 +213,6 @@
 "lang": "fr",
 "text": "De quoi Antoine joue-t-il aussi ?"
 },
-"5243123a65a2f993": {
-"lang": "fr",
-"text": "De tenir tête à sa mère."
-},
-"ceef9ea8b0c8fd0e": {
-"lang": "fr",
-"text": "Des meubles pour son nouvel appartement."
-},
 "d95b967319ea999c": {
 "lang": "fr",
 "text": "Dites ce que vous avez ressenti en regardant la scène."
@@ -244,10 +220,6 @@
 "5ef3ac577dec9bc4": {
 "lang": "fr",
 "text": "Dites ce qui se passe dans la scène ."
-},
-"a76fc362920fa5eb": {
-"lang": "fr",
-"text": "Du carillon, dans le beffroi."
 },
 "a4efd9789077d85d": {
 "lang": "fr",
@@ -257,29 +229,65 @@
 "lang": "fr",
 "text": "D’ici vingt ans, le Nord ne sera peut-être plus la cible de tant de clichés."
 },
-"c0fae48b90d87f7f": {
+"c09c7b597b348a60": {
 "lang": "fr",
-"text": "Elle complète son voyage : il a peur du Nord au début et il est triste de le quitter à la fin."
+"text": "Elle décide de venir parce qu'elle s'inquiète pour Philippe et veut voir comment il va vraiment."
 },
-"14e13796f321c9fe": {
+"ad4e4c9f35292df9": {
 "lang": "fr",
-"text": "Elle croit ce qu'on dit du Nord, elle aime le soleil du Sud et elle ne veut pas déménager à cause d'une punition."
+"text": "Elle découvre qu'elle n'est pas à Bergues et qu'on l'a trompée."
 },
 "9841f20824d1f932": {
 "lang": "fr",
 "text": "Elle est blessée et en colère."
 },
+"897807f6c6f7e50d": {
+"lang": "fr",
+"text": "Elle est blessée parce que tout le monde lui a menti, et qu'elle sent que Philippe n'a pas eu confiance en elle."
+},
+"9015f40de66e03b3": {
+"lang": "fr",
+"text": "Elle est importante parce qu'elle boucle son parcours : il a peur du Nord au début et il est triste de le quitter à la fin."
+},
+"2e3d57cc3642f5f9": {
+"lang": "fr",
+"text": "Elle est importante parce qu'elle lui donne une raison de changer et de tenir tête à sa mère."
+},
 "4a2d6687df60ca71": {
 "lang": "fr",
 "text": "Elle est souvent déprimée et malheureuse."
 },
-"900e6fdb60ade811": {
+"f1cf6ea61271d7da": {
 "lang": "fr",
-"text": "Elle lui donne une raison de changer et de tenir tête à sa mère."
+"text": "Elle joue avec le cliché des gens du Nord qui boivent beaucoup ; le film l'exagère pour nous faire rire."
 },
-"075293176ecb2e41": {
+"198e0018ae0fa3e1": {
 "lang": "fr",
-"text": "Elle s'inquiète pour Philippe et veut voir comment il va vraiment."
+"text": "Elle montre qu'il est encore traité comme un enfant par sa mère, ce qui prépare son histoire plus tard dans le film."
+},
+"aaa0a83a9b37fff9": {
+"lang": "fr",
+"text": "Elle montre qu'il fait désormais partie du groupe ; il imite même les habitudes qu'il critiquait."
+},
+"f562bf22a5011b55": {
+"lang": "fr",
+"text": "Elle montre qu'une personne peut changer si elle trouve du courage et un ami qui croit en elle."
+},
+"e13deaf37a95372e": {
+"lang": "fr",
+"text": "Elle montre que les clichés sont ridicules quand on les exagère ; les collègues jouent les rôles que Philippe avait inventés."
+},
+"543fbd4935903834": {
+"lang": "fr",
+"text": "Elle nous apprend qu'un employeur peut utiliser une mutation comme sanction, et que la fraude est prise au sérieux."
+},
+"4f1cff47e6859ae5": {
+"lang": "fr",
+"text": "Elle refuse parce qu'elle croit ce qu'on dit du Nord, qu'elle aime le soleil du Sud et qu'elle ne veut pas déménager à cause d'une punition."
+},
+"4e38195460193dd4": {
+"lang": "fr",
+"text": "Elle se termine mal : Philippe a un accident et la police l'arrête."
 },
 "a43dd415becabb34": {
 "lang": "fr",
@@ -297,10 +305,6 @@
 "lang": "fr",
 "text": "En faisant la tournée avec Antoine, Philippe peut découvrir la vie des gens du Nord."
 },
-"5debf2b64c2b07dd": {
-"lang": "fr",
-"text": "Fabrice, Yann et Annabelle."
-},
 "f323cc50ea9c2616": {
 "lang": "fr",
 "text": "Grâce à ce film, j'ai appris que la France est très variée et que chaque région a sa propre identité."
@@ -309,9 +313,13 @@
 "lang": "fr",
 "text": "Grâce à ce film, j'ai appris que la France est très variée et que chaque région a sa propre identité. Le film m'a fait comprendre qu'on ne doit pas juger les gens avant de les connaître."
 },
-"290776926c9dc2bf": {
+"655b9004745c1218": {
 "lang": "fr",
-"text": "Handicapé."
+"text": "Il a dit que c'étaient des barbares."
+},
+"9ef5d31cde71d67f": {
+"lang": "fr",
+"text": "Il a du mal à le comprendre à cause de son fort accent et des mots du Nord."
 },
 "32777096139976f9": {
 "lang": "fr",
@@ -321,33 +329,89 @@
 "lang": "fr",
 "text": "Il a fallu quelques semaines à Philippe pour s’habituer au Nord."
 },
+"92a73fd2e93a1ff4": {
+"lang": "fr",
+"text": "Il aime Annabelle, une collègue."
+},
+"9d8218fa746285d0": {
+"lang": "fr",
+"text": "Il commence ainsi pour montrer les clichés que beaucoup de Français ont ; on découvre ensuite qu'ils sont faux."
+},
 "b819f4d1ae2d54eb": {
 "lang": "fr",
 "text": "Il dirige un bureau de poste."
+},
+"3b1f4dde5d214303": {
+"lang": "fr",
+"text": "Il dort chez Antoine, qui habite chez sa mère."
+},
+"01630e4cb0e1c5c5": {
+"lang": "fr",
+"text": "Il découvre peu à peu qu'il aime la région et ses habitants."
 },
 "141d4b6a6e16bd1d": {
 "lang": "fr",
 "text": "Il est facteur."
 },
-"95315c7e0e7e6f51": {
+"ba6121fd6e320d25": {
 "lang": "fr",
-"text": "Il est faible devant les autres et veut faire plaisir ; l'hospitalité de la région fait paraître un refus impoli."
+"text": "Il est muté à Porquerolles, une île de la Méditerranée."
 },
-"6e1207da9f251fd7": {
+"4938e345740e714e": {
 "lang": "fr",
-"text": "Il est fatigué, il a peur et il a plein de préjugés ; il ne laisse pas sa chance à Antoine."
-},
-"d104da7f8dcf9530": {
-"lang": "fr",
-"text": "Il est ivre et grossier."
+"text": "Il est prêt à mentir parce qu'il aime Julie et veut la rendre heureuse ; il pense qu'il n'a pas d'autre solution."
 },
 "391b7f367ae8dc32": {
 "lang": "fr",
 "text": "Il est timide avec sa mère, mais il a un cœur d'or et il aime profondément sa région."
 },
-"d2c23a30ebabe094": {
+"5e9cad33653fc374": {
 "lang": "fr",
-"text": "Il fait désormais partie du groupe ; il imite même les habitudes qu'il critiquait."
+"text": "Il fait semblant afin d'avoir la priorité pour une mutation."
+},
+"e767b2e6df1a0ddc": {
+"lang": "fr",
+"text": "Il fait semblant d'être handicapé."
+},
+"1154c95d564fa9e1": {
+"lang": "fr",
+"text": "Il frappe Philippe par erreur."
+},
+"c6d5d57e2a935252": {
+"lang": "fr",
+"text": "Il goûte le maroilles."
+},
+"3097900a91773220": {
+"lang": "fr",
+"text": "Il joue aussi du carillon, dans le beffroi."
+},
+"d69b6a7d68db590e": {
+"lang": "fr",
+"text": "Il la demande en mariage avec un message sur un grand drap accroché au beffroi."
+},
+"cd7f36b030bbea99": {
+"lang": "fr",
+"text": "Il le juge si vite parce qu'il est fatigué, qu'il a peur et qu'il a plein de préjugés ; il ne laisse pas sa chance à Antoine."
+},
+"2a912870737a1824": {
+"lang": "fr",
+"text": "Il le montre ainsi parce que cela correspond aux craintes de Philippe et au cliché du Nord ; la surprise sera plus grande ensuite."
+},
+"820bb39e7d9f0d7a": {
+"lang": "fr",
+"text": "Il les emmène à Lille."
+},
+"5a2c0f6d08f6cc3f": {
+"lang": "fr",
+"text": "Il les mentionne pour montrer comment les préjugés se transmettent : on répète ce qu'on a entendu sans jamais y être allé."
+},
+"954f8a076a81d750": {
+"lang": "fr",
+"text": "Il lui conseille de tenir tête à sa mère."
+},
+"1714fddcf30ad9d3": {
+"lang": "fr",
+"text": "Il lui dit qu'il va quitter la maison."
 },
 "92c1d1dd252f451b": {
 "lang": "fr",
@@ -357,9 +421,13 @@
 "lang": "fr",
 "text": "Il ment à sa femme en lui disant qu'il est malheureux, alors qu'en réalité il se plaît beaucoup à Bergues. Quand sa femme vient lui rendre visite, ses collègues l'aident à jouer la comédie."
 },
-"9a9f50ca5daefafb": {
+"4090631999d882fa": {
 "lang": "fr",
-"text": "Il ne sait pas refuser un verre."
+"text": "Il ne peut pas refuser parce qu'il est faible devant les autres et veut faire plaisir ; l'hospitalité de la région fait paraître un refus impoli."
+},
+"6903eb822948b5f4": {
+"lang": "fr",
+"text": "Il parle ainsi pour montrer deux rôles : les règles du travail et la loyauté de l'amitié. Il tient aux deux."
 },
 "bc485b8d49865312": {
 "lang": "fr",
@@ -381,17 +449,61 @@
 "lang": "fr",
 "text": "Il rencontre Antoine, qui parle avec un fort accent, et Philippe ne comprend presque rien. Antoine lui propose gentiment de dormir chez lui, ce qui montre l'hospitalité des gens du Nord."
 },
+"cbb85db7ea192a25": {
+"lang": "fr",
+"text": "Il revient ivre et grossier."
+},
+"0d27f11cd542f4e5": {
+"lang": "fr",
+"text": "Il se met à le dire parce qu'elle ne le croit pas quand il dit qu'il est heureux, alors il lui dit ce qu'elle s'attend à entendre."
+},
+"8220bf7a0e8740a1": {
+"lang": "fr",
+"text": "Il se met à lui raconter que sa vie dans le Nord est horrible."
+},
+"ef5ec024611212d2": {
+"lang": "fr",
+"text": "Il travaille à Salon-de-Provence, dans le sud de la France."
+},
+"0ea5053b7d367697": {
+"lang": "fr",
+"text": "Il veut partir parce que sa femme veut habiter au bord de la Méditerranée."
+},
+"d27f3f6f981028cb": {
+"lang": "fr",
+"text": "Ils déjeunent près d'une baraque à frites."
+},
+"c8be73da26700854": {
+"lang": "fr",
+"text": "Ils l'emmènent dans une ancienne cité minière, qu'ils font passer pour Bergues."
+},
+"abab76b8754e466a": {
+"lang": "fr",
+"text": "Ils l'invitent parce qu'ils sont généreux et patients, ce qui contredit l'idée que les gens du Nord sont peu accueillants."
+},
+"57d3d6ea4e036079": {
+"lang": "fr",
+"text": "Ils la retrouvent à Lille."
+},
+"5794ec24d67af232": {
+"lang": "fr",
+"text": "Ils lui apportent des meubles pour son nouvel appartement."
+},
+"1709ba653f2a4c6a": {
+"lang": "fr",
+"text": "Ils ne sont plus ensemble parce qu'Antoine obéit trop à sa mère et ne sait pas dire non, même à un verre."
+},
+"edde69e6d74b23ba": {
+"lang": "fr",
+"text": "Ils s'appellent Fabrice, Yann et Annabelle."
+},
 "e28d76af33c24a94": {
 "lang": "fr",
 "text": "Ils se battent."
 },
-"2079f68a50dd5a62": {
+"557fa4db47eba0ba": {
 "lang": "fr",
-"text": "Ils sont bruyants et grossiers ; ils jouent les clichés."
-},
-"9c471ce71d0cbc4f": {
-"lang": "fr",
-"text": "Ils sont généreux et patients, ce qui contredit l'idée que les gens du Nord sont peu accueillants."
+"text": "Ils sont bruyants et grossiers : ils exagèrent tous les clichés sur le Nord."
 },
 "2f6c15e54c35fe18": {
 "lang": "fr",
@@ -501,9 +613,9 @@
 "lang": "fr",
 "text": "Julie est déprimée depuis longtemps."
 },
-"780d7de3616f809e": {
+"a3d1030a20dfe25d": {
 "lang": "fr",
-"text": "Julie ne croit pas qu’il est heureux ; c’est pour cette raison que Philippe lui dit que sa vie est affreuse."
+"text": "Julie ne croit pas qu’il soit heureux ; c’est pour cette raison que Philippe lui dit que sa vie est affreuse."
 },
 "13b52fa8d5bba46b": {
 "lang": "fr",
@@ -529,10 +641,6 @@
 "lang": "fr",
 "text": "La fin du film s’est avérée plus émouvante que je ne le pensais."
 },
-"7b1afa7d5603c777": {
-"lang": "fr",
-"text": "La gentillesse des gens, montrée surtout par les meubles qu'ils lui apportent."
-},
 "793ffd466e9b1dbb": {
 "lang": "fr",
 "text": "La meilleure façon de comprendre les clichés est d’aller sur place pour voir la réalité."
@@ -540,10 +648,6 @@
 "070e9464689ff1eb": {
 "lang": "fr",
 "text": "La mère d'Antoine leur prépare le petit déjeuner."
-},
-"e4cb0250459c7472": {
-"lang": "fr",
-"text": "La mère d'Antoine, Madame Bailleul."
 },
 "868a767c4b046d8f": {
 "lang": "fr",
@@ -593,10 +697,6 @@
 "lang": "fr",
 "text": "Le fromage sent très fort ; en revanche, les gens sont très accueillants."
 },
-"431b447d37674928": {
-"lang": "fr",
-"text": "Le maroilles."
-},
 "c74a10802864e2bd": {
 "lang": "fr",
 "text": "Le rêve de Philippe est de pouvoir vivre avec Julie sur la Côte d’Azur."
@@ -604,6 +704,10 @@
 "dec6442d3929e6d7": {
 "lang": "fr",
 "text": "Les deux acteurs principaux sont Kad Merad et Dany Boon. Kad Merad joue le rôle de Philippe Abrams, un directeur de poste venu du Sud, qui est d'abord très méfiant. Dany Boon, qui a aussi réalisé le film, joue Antoine, un facteur sympathique mais timide, qui vit encore chez sa mère. Leurs deux personnages sont très différents, mais ils deviennent de vrais amis, et c'est cette amitié qui fait le charme du film."
+},
+"b73a0f09b81ace56": {
+"lang": "fr",
+"text": "Leur fils s'appelle Raphaël."
 },
 "71d25f625f637441": {
 "lang": "fr",
@@ -641,21 +745,21 @@
 "lang": "fr",
 "text": "Même si je connais déjà l'histoire, j'ai envie de le revoir chaque année."
 },
+"0269b6b17660fafc": {
+"lang": "fr",
+"text": "Non, elle ne croit pas qu'il soit vraiment heureux dans le Nord."
+},
 "e37f37d24506b7e0": {
 "lang": "fr",
 "text": "Non, elle reste dans le Sud avec leur fils."
 },
-"698e99e6595cb2f1": {
+"5a498a4242a05849": {
 "lang": "fr",
-"text": "Non, il sent trop fort pour lui."
+"text": "Non, il ne l'aime pas : il sent trop fort pour lui."
 },
-"ac8d88e8d12b15c5": {
+"a68ed7b4f7466c7b": {
 "lang": "fr",
-"text": "Non, la tromperie est découverte."
-},
-"bbc6ccdcff49d45c": {
-"lang": "fr",
-"text": "Non."
+"text": "Non, son plan ne marche pas : la tromperie est découverte."
 },
 "722e43c6ebd81091": {
 "lang": "fr",
@@ -672,6 +776,10 @@
 "1b3921b6b2b4667c": {
 "lang": "fr",
 "text": "On a regardé ce film en classe de français, et franchement, je ne m'attendais pas à l'aimer autant. Les acteurs sont excellents et l'histoire est pleine de surprises. Après le cours, je l'ai revu avec deux amis, un soir de la semaine dernière. Si j'avais le choix, je le regarderais tous les mois ! Ce qui me touche le plus, c'est que, malgré les clichés, tout le monde finit par s'entendre."
+},
+"15cf40fd058b7d3b": {
+"lang": "fr",
+"text": "On lui répond que cela dépend de ce qu'on trouve ; puis quelqu'un tire sur un chat, et elle craint le pire."
 },
 "fb2aec299301c9cc": {
 "lang": "fr",
@@ -729,26 +837,6 @@
 "lang": "fr",
 "text": "Par rapport à ce que Philippe imagine, les gens du Nord sont beaucoup plus gentils."
 },
-"c0389ccd95e55bc7": {
-"lang": "fr",
-"text": "Parce qu'Antoine obéit trop à sa mère et ne sait pas dire non, même à un verre."
-},
-"2cf010e1fbec3422": {
-"lang": "fr",
-"text": "Parce qu'elle ne le croit pas quand il dit qu'il est heureux, alors il lui dit ce qu'elle s'attend à entendre."
-},
-"9cfc1fe34bfbea80": {
-"lang": "fr",
-"text": "Parce qu'il aime Julie et veut la rendre heureuse ; il pense qu'il n'a pas d'autre solution."
-},
-"a2c895e2e80e2782": {
-"lang": "fr",
-"text": "Parce que sa femme veut habiter au bord de la Méditerranée."
-},
-"d29eeb19e3178d0b": {
-"lang": "fr",
-"text": "Parce que tout le monde lui a menti, et qu'elle sent que Philippe n'a pas eu confiance en elle."
-},
 "01376dce1ba25bd1": {
 "lang": "fr",
 "text": "Parlez de Julie et de la mère d'Antoine : qui les joue, et comment sont-elles ?"
@@ -781,10 +869,6 @@
 "lang": "fr",
 "text": "Philippe a passé la première soirée à essayer de comprendre l’accent d’Antoine."
 },
-"e66bdedf748186e8": {
-"lang": "fr",
-"text": "Philippe a un accident et la police l'arrête."
-},
 "ecfcac61059753da": {
 "lang": "fr",
 "text": "Philippe avait toujours pensé que les gens du Nord étaient rudes."
@@ -813,10 +897,6 @@
 "lang": "fr",
 "text": "Philippe travaille dans un bureau de poste dans le sud de la France."
 },
-"20c4650c415fd097": {
-"lang": "fr",
-"text": "Philippe."
-},
 "82fc17a24071ddf7": {
 "lang": "fr",
 "text": "Plus j'y pense, plus je trouve qu'Antoine a besoin d'un ami."
@@ -829,25 +909,9 @@
 "lang": "fr",
 "text": "Plus j’y pense, plus je trouve que son mensonge est une erreur."
 },
-"3be2da49aa90b7c5": {
-"lang": "fr",
-"text": "Pour avoir la priorité pour une mutation."
-},
 "1de2402cd8249279": {
 "lang": "fr",
 "text": "Pour moi, c'est un film à voir en famille, car il plaît à tous les âges."
-},
-"b7ab774f68bd3c10": {
-"lang": "fr",
-"text": "Pour montrer comment les préjugés se transmettent : on répète ce qu'on a entendu sans jamais y être allé."
-},
-"348a385c765539ce": {
-"lang": "fr",
-"text": "Pour montrer deux rôles : les règles du travail et la loyauté de l'amitié. Il tient aux deux."
-},
-"977e1b5ad39995a1": {
-"lang": "fr",
-"text": "Pour montrer les clichés que beaucoup de Français ont ; on découvre ensuite qu'ils sont faux."
 },
 "0ca3885c0b4e64c0": {
 "lang": "fr",
@@ -929,17 +993,9 @@
 "lang": "fr",
 "text": "Pourquoi, à votre avis, Philippe se met-il à dire à Julie que sa vie est horrible ?"
 },
-"b226236bb69d5323": {
-"lang": "fr",
-"text": "Près d'une baraque à frites."
-},
 "40588ede3765b0d0": {
 "lang": "fr",
 "text": "Qu'avez-vous envie de faire après avoir vu le film ?"
-},
-"2b65ef73db58767a": {
-"lang": "fr",
-"text": "Qu'elle n'est pas à Bergues et qu'on l'a trompée."
 },
 "f0e876fd55ce395c": {
 "lang": "fr",
@@ -960,30 +1016,6 @@
 "60c6ca891610ebe9": {
 "lang": "fr",
 "text": "Qu'est-ce qui change l'opinion de Philippe sur le Nord ?"
-},
-"30504d8fb7b0f42f": {
-"lang": "fr",
-"text": "Qu'il aime la région et ses habitants."
-},
-"9e4254ffce1d075b": {
-"lang": "fr",
-"text": "Qu'il est encore traité comme un enfant par sa mère, ce qui prépare son histoire plus tard dans le film."
-},
-"b28717c73ec3aea8": {
-"lang": "fr",
-"text": "Qu'il va quitter la maison."
-},
-"aad9dcc84d12fd3e": {
-"lang": "fr",
-"text": "Qu'ils sont des barbares."
-},
-"c1db884784b93829": {
-"lang": "fr",
-"text": "Qu'on peut changer si l'on trouve du courage et un ami qui croit en vous."
-},
-"8e5515994b9b5630": {
-"lang": "fr",
-"text": "Qu'un employeur peut utiliser une mutation comme sanction, et que la fraude est prise au sérieux."
 },
 "4ba4b3e5ae95caba": {
 "lang": "fr",
@@ -1009,10 +1041,6 @@
 "lang": "fr",
 "text": "Quand sa femme vient lui rendre visite, ses collègues l'aident à jouer la comédie."
 },
-"fb24c24f3debfac6": {
-"lang": "fr",
-"text": "Que cela dépend de ce qu'on trouve ; puis quelqu'un tire sur un chat, et elle craint le pire."
-},
 "e10bdf063350233c": {
 "lang": "fr",
 "text": "Que dit Antoine à sa mère ?"
@@ -1028,10 +1056,6 @@
 "e34a05863663a8a9": {
 "lang": "fr",
 "text": "Que fait semblant d'être Philippe ?"
-},
-"ed39ab953e0f7245": {
-"lang": "fr",
-"text": "Que les clichés sont ridicules quand on les exagère ; les collègues jouent les rôles que Philippe avait inventés."
 },
 "91bc0d0533a1e2b1": {
 "lang": "fr",
@@ -1060,10 +1084,6 @@
 "c7c0ae456d268f0a": {
 "lang": "fr",
 "text": "Que ressent-elle ?"
-},
-"422f09dc3caf1212": {
-"lang": "fr",
-"text": "Que sa vie dans le Nord est horrible."
 },
 "98863dacb796cfc6": {
 "lang": "fr",
@@ -1161,21 +1181,17 @@
 "lang": "fr",
 "text": "Racontez la scène au passé ."
 },
-"36d92d13a9bbfcf8": {
+"5041cff14fbbebe0": {
 "lang": "fr",
-"text": "Raphaël."
+"text": "Réponse libre. Par exemple : il est gentil, parce que les gens sont chaleureux ; mais il utilise aussi des clichés."
 },
-"66ff1c37d3a752eb": {
+"4de270d11cc68b65": {
 "lang": "fr",
-"text": "Réponse libre. Par exemple : gentil, parce que les gens sont chaleureux ; mais il utilise aussi des clichés."
+"text": "Réponse libre. Par exemple : l'humour vient des malentendus sur l'accent, du fromage et des idées fausses de Philippe."
 },
-"32848ee0e024f527": {
+"bc6f1f6e507574d2": {
 "lang": "fr",
-"text": "Réponse libre. Par exemple : les malentendus sur l'accent, le fromage, les idées fausses de Philippe."
-},
-"f165df7e243f12f5": {
-"lang": "fr",
-"text": "Réponse libre. Par exemple : oui, parce qu'il agit par amour ; non, parce qu'il ment et triche."
+"text": "Réponse libre. Par exemple : oui, il est sympathique parce qu'il agit par amour ; non, il ne l'est pas, parce qu'il ment et triche."
 },
 "74a0c323e3afdb8e": {
 "lang": "fr",
@@ -1188,6 +1204,10 @@
 "aef3fe3572c381b5": {
 "lang": "fr",
 "text": "Sa femme rêve d'habiter au bord de la mer."
+},
+"ba9b3e3e937416ee": {
+"lang": "fr",
+"text": "Sa punition est une mutation de deux ans à Bergues, dans le Nord."
 },
 "696b3fa53997a435": {
 "lang": "fr",
@@ -1241,6 +1261,10 @@
 "lang": "fr",
 "text": "Son plan s’est avéré plus difficile que Philippe ne le pensait."
 },
+"6d5e201e0724689f": {
+"lang": "fr",
+"text": "Son problème, c'est qu'il ne sait pas refuser un verre."
+},
 "36a772e401d37f52": {
 "lang": "fr",
 "text": "Tout d'abord, il corrige ses collègues ; ensuite, ils l'invitent à déjeuner."
@@ -1268,10 +1292,6 @@
 "01b0804cf839a515": {
 "lang": "fr",
 "text": "Un jour, j'espère pouvoir retourner à Bergues."
-},
-"bf417733211a2596": {
-"lang": "fr",
-"text": "Une mutation de deux ans à Bergues, dans le Nord."
 },
 "a841048a4593aada": {
 "lang": "fr",
@@ -1301,9 +1321,9 @@
 "lang": "fr",
 "text": "accueillant"
 },
-"83612d6b32b47990": {
+"f5c171a038a69008": {
 "lang": "fr",
-"text": "affreux, affreuse"
+"text": "affreux"
 },
 "9d9c37432849d422": {
 "lang": "fr",
@@ -1340,10 +1360,6 @@
 "9e37756f59fe26fb": {
 "lang": "fr",
 "text": "chaleureux"
-},
-"d2fc4436bd31b82b": {
-"lang": "fr",
-"text": "chaleureux, chaleureuse"
 },
 "5908de2eb5e2c604": {
 "lang": "fr",
@@ -1884,22 +1900,6 @@
 "7cf1c0ca2da91fa1": {
 "lang": "fr",
 "text": "« Bienvenue chez les Ch'tis » est une comédie française qui se passe dans le Nord de la France. Philippe, directeur d'un bureau de poste dans le Sud, est muté à Bergues pour deux ans, comme punition. Il a peur de cette région, car tout le monde lui dit qu'il y fait froid et que les gens sont durs. En réalité, il y trouve des amis fidèles, et il ne veut plus partir."
-},
-"2d489779978341ae": {
-"lang": "fr",
-"text": "À Lille."
-},
-"3582e0af80b33d4d": {
-"lang": "fr",
-"text": "À Porquerolles, une île de la Méditerranée."
-},
-"02c734bd46518da4": {
-"lang": "fr",
-"text": "À Salon-de-Provence, dans le sud de la France."
-},
-"11d6bf2e05ea5746": {
-"lang": "fr",
-"text": "À cause de son fort accent et des mots du Nord."
 },
 "711b6784c06c2e3d": {
 "lang": "fr",
