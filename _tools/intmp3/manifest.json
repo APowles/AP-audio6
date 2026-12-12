@@ -17,6 +17,10 @@
 "lang": "fr",
 "text": "Aucun ne lui convient."
 },
+"3fce50356ab5033f": {
+"lang": "fr",
+"text": "C'est important parce que Philippe est fatigué des gens qui le ménagent ; l'honnêteté de Driss lui fait du bien."
+},
 "ed574ea9f3c5210f": {
 "lang": "fr",
 "text": "C'est un de mes films préférés parce qu'il me fait à la fois rire et réfléchir."
@@ -117,21 +121,17 @@
 "lang": "fr",
 "text": "Dans « Intouchables », Omar Sy joue le rôle de Driss, un jeune homme de banlieue qui devient l'aide à domicile de Philippe. François Cluzet joue le rôle de Philippe, un homme riche qui est paralysé depuis un accident. Les deux acteurs sont très différents, mais ils s'entendent parfaitement à l'écran. À mon avis, Omar Sy est extraordinaire : il a d'ailleurs reçu un César pour ce rôle."
 },
-"6affbd03652b99a7": {
-"lang": "fr",
-"text": "De leur expérience et de leurs diplômes."
-},
 "c7ee1a750ca43b86": {
 "lang": "fr",
 "text": "De libérer Driss de son emploi pour qu'il retourne auprès de sa famille."
 },
+"6656cbbd232a5d7b": {
+"lang": "fr",
+"text": "De quoi les candidats parlent-ils pendant les entretiens ?"
+},
 "58767e9c660a4416": {
 "lang": "fr",
 "text": "De quoi parle ce film ? Résumez-le en trois ou quatre phrases, sans tout raconter."
-},
-"83e52ac8244880d6": {
-"lang": "fr",
-"text": "De quoi parle-t-on avec les candidats au poste ?"
 },
 "a82d74e4842a5f2b": {
 "lang": "fr",
@@ -177,10 +177,6 @@
 "lang": "fr",
 "text": "Driss ne fait pas de discours ; en revanche, il agit."
 },
-"92c5eecc0dbae0ab": {
-"lang": "fr",
-"text": "Driss ne le plaint pas."
-},
 "b6a1e7d9b64c436a": {
 "lang": "fr",
 "text": "Driss n’a aucune expérience, ce qui veut dire qu’il n’est pas un candidat idéal sur le papier."
@@ -221,6 +217,10 @@
 "lang": "fr",
 "text": "En ce qui concerne la fin du film, je la trouve à la fois drôle et émouvante."
 },
+"db559dabfa560338": {
+"lang": "fr",
+"text": "En ce qui concerne la musique, Driss et Philippe ont des goûts très différents ; par rapport au monde de Philippe, le monde de Driss est plus populaire et plus spontané."
+},
 "e453f7cf762d7d84": {
 "lang": "fr",
 "text": "En ce qui concerne la musique, Driss et Philippe ont des goûts très différents."
@@ -245,6 +245,10 @@
 "lang": "fr",
 "text": "En peignant, Driss peut gagner de l’argent sans enfreindre la loi."
 },
+"c106d8b34149ee48": {
+"lang": "fr",
+"text": "En revanche, la scène du parapente est pleine de joie ; si j’en avais l’occasion, j’aimerais beaucoup faire du parapente dans les Alpes."
+},
 "af57f5c95f890a0b": {
 "lang": "fr",
 "text": "François Cluzet joue le rôle de Philippe, un homme très riche qui est paralysé à partir du cou."
@@ -265,13 +269,25 @@
 "lang": "fr",
 "text": "Il a peur de ce qu'elle pensera."
 },
-"f95165a6c8bf3129": {
+"a25a7edb78de5106": {
 "lang": "fr",
-"text": "Il fait le test avec de l'eau chaude."
+"text": "Il apprécie que Driss n'ait aucune pitié pour lui."
+},
+"395505c85c9761db": {
+"lang": "fr",
+"text": "Il dit que son passager est gravement malade et qu'il doit aller à l'hôpital tout de suite."
+},
+"4b215f17af5905cd": {
+"lang": "fr",
+"text": "Il en a besoin pour continuer à toucher les allocations chômage."
 },
 "f50cd7b074acee08": {
 "lang": "fr",
 "text": "Il fait semblant d'avoir une crise."
+},
+"2b34572bb02213ce": {
+"lang": "fr",
+"text": "Il fait un test avec de l'eau chaude."
 },
 "2851d253f9514577": {
 "lang": "fr",
@@ -284,6 +300,14 @@
 "4671688c7421b296": {
 "lang": "fr",
 "text": "Il le fait ressembler à un arbre."
+},
+"334aacc46a4c5fc1": {
+"lang": "fr",
+"text": "Il le prévient que Driss a un casier judiciaire pour vol."
+},
+"8bec77c518d97064": {
+"lang": "fr",
+"text": "Il montre que Driss est direct et curieux et qu'il ne traite pas Philippe comme quelqu'un de fragile ; il veut comprendre la situation par lui-même."
 },
 "364853ce3d1eb346": {
 "lang": "fr",
@@ -317,6 +341,10 @@
 "lang": "fr",
 "text": "Il se met à peindre."
 },
+"38545dd42c218fce": {
+"lang": "fr",
+"text": "Il vient pour obtenir une signature qui prouve qu'on l'a refusé."
+},
 "b78b58d44adfac16": {
 "lang": "fr",
 "text": "Il y avait de la musique classique, mais Driss s'ennuyait."
@@ -325,9 +353,13 @@
 "lang": "fr",
 "text": "Ils font du parapente."
 },
-"90f90566dfcd6dab": {
+"9417873307e3cbf7": {
 "lang": "fr",
-"text": "Ils poursuivent une voiture rapide dans les rues de Paris."
+"text": "Ils parlent de leur expérience et de leurs diplômes."
+},
+"e13d5951576f6ebf": {
+"lang": "fr",
+"text": "Ils poursuivent une voiture de sport dans les rues de Paris."
 },
 "10e79624f4ea9060": {
 "lang": "fr",
@@ -348,6 +380,10 @@
 "ac63d8714df61b46": {
 "lang": "fr",
 "text": "Ils traitent Philippe avec trop de précautions et de pitié ; il veut être traité d'égal à égal."
+},
+"3d0b28ff8b3699b4": {
+"lang": "fr",
+"text": "Ils veulent montrer tout de suite que les deux hommes sont complices et donner envie de savoir comment ils en sont arrivés là."
 },
 "06c5abe72fb26f0d": {
 "lang": "fr",
@@ -372,6 +408,10 @@
 "4a24af3c2a33ff79": {
 "lang": "fr",
 "text": "Je dirais que la scène de l’opéra est la plus drôle du film."
+},
+"5df0c3cf28732d0d": {
+"lang": "fr",
+"text": "Je dirais que la scène de l’opéra est la plus drôle du film. Driss s’ennuyait pendant le concert, c’est pour ça qu’il a mis sa propre musique. En ce qui concerne la musique, Driss et Philippe ont des goûts très différents ; par rapport au monde de Philippe, le monde de Driss est plus populaire et plus spontané. Étant donné que Philippe aime l’art, Driss décide de peindre un tableau, et en peignant, il peut gagner de l’argent sans enfreindre la loi. Ce n’est qu’en essayant de comprendre l’autre qu’on peut devenir ami. Plus j’y pense, plus je trouve que Driss n’est pas ignorant, seulement différent. Quoi de mieux que de danser avec ses amis le jour de son anniversaire !"
 },
 "68913a4e0b20429e": {
 "lang": "fr",
@@ -412,6 +452,10 @@
 "c8c0ebfe90f8ad91": {
 "lang": "fr",
 "text": "J’ai entendu dire que le film est inspiré d’une histoire vraie."
+},
+"36e28cf86a2905b0": {
+"lang": "fr",
+"text": "J’ai entendu dire que le film est inspiré d’une histoire vraie. Philippe est paralysé depuis plusieurs années ; étant donné que Driss veut seulement une signature, il n’essaie pas d’impressionner Philippe. Par rapport aux autres candidats, Driss est moins poli et plus direct ; à la différence des autres candidats, il ne cherche pas à plaire. Sachant que Driss a un casier judiciaire, Philippe l’engage quand même. Si c’était à moi de décider, j’hésiterais à engager Driss, mais en engageant Driss, Philippe peut retrouver un peu de joie de vivre. C’est le film le plus drôle et le plus touchant que je connaisse."
 },
 "c1dfaed59c785eb9": {
 "lang": "fr",
@@ -569,9 +613,9 @@
 "lang": "fr",
 "text": "On a dit à Philippe que Driss avait un casier judiciaire."
 },
-"43cc4cf6cf193d2c": {
+"6d9b46893b87f6c3": {
 "lang": "fr",
-"text": "On lui annonce qu'on l'engage à l'essai."
+"text": "On lui annonce qu'il est engagé à l'essai."
 },
 "92ec713e31936f54": {
 "lang": "fr",
@@ -605,6 +649,10 @@
 "lang": "fr",
 "text": "Par rapport au monde de Philippe, le monde de Driss est plus populaire et plus spontané."
 },
+"8ea6ce0f6f457386": {
+"lang": "fr",
+"text": "Par rapport aux autres candidats, Driss est moins poli et plus direct ; à la différence des autres candidats, il ne cherche pas à plaire."
+},
 "27b12515408ed8a7": {
 "lang": "fr",
 "text": "Par rapport aux autres candidats, Driss est moins poli et plus direct."
@@ -624,10 +672,6 @@
 "0916d45eb4377cc3": {
 "lang": "fr",
 "text": "Parce qu'il le respecte en tant qu'ami et comprend que sa famille a plus besoin de lui que lui-même."
-},
-"1f2cc196500d2d86": {
-"lang": "fr",
-"text": "Parce que Philippe est fatigué des gens qui le ménagent ; l'honnêteté de Driss lui fait du bien."
 },
 "13bf6fb7fb01d595": {
 "lang": "fr",
@@ -653,6 +697,14 @@
 "lang": "fr",
 "text": "Peut-être qu’à l’avenir, il sera possible de mieux comprendre le handicap grâce à des films comme celui-ci."
 },
+"94f6f53f316ba4e1": {
+"lang": "fr",
+"text": "Philippe a réussi à téléphoner à Éléonore, mais comme il avait peur d’être jugé, il n’a pas pu rester au café."
+},
+"d3fc4881ec3f040d": {
+"lang": "fr",
+"text": "Philippe a réussi à téléphoner à Éléonore, mais comme il avait peur d’être jugé, il n’a pas pu rester au café. Sachant que Philippe a peur, Yvonne l’aide à téléphoner à Driss. Chaque fois que Philippe a peur, Driss fait une blague pour le calmer. Si j’avais été Philippe, j’aurais attendu Éléonore au café, mais je ne pense pas que Philippe puisse la rencontrer sans l’aide de Driss. En revanche, la scène du parapente est pleine de joie ; si j’en avais l’occasion, j’aimerais beaucoup faire du parapente dans les Alpes. C’est l’exemple d’amitié le plus fort que je connaisse."
+},
 "3b09b53d0201f3ec": {
 "lang": "fr",
 "text": "Philippe a réussi à téléphoner à Éléonore, mais il n’a pas pu l’attendre au café."
@@ -664,6 +716,10 @@
 "fe6f14cd895a091e": {
 "lang": "fr",
 "text": "Philippe est le personnage le plus intéressant : il est riche, cultivé et très intelligent, mais il est aussi profondément triste. J'admire son courage, parce qu'il refuse de s'apitoyer sur son sort. En revanche, j'aime moins les gens qui l'entourent au début : ils sont trop prudents et trop polis avec lui. Ce contraste montre que Driss est exactement ce dont Philippe a besoin."
+},
+"4b1e35593dba8725": {
+"lang": "fr",
+"text": "Philippe est paralysé depuis plusieurs années ; étant donné que Driss veut seulement une signature, il n’essaie pas d’impressionner Philippe."
 },
 "a89f1e2d925c7c57": {
 "lang": "fr",
@@ -713,21 +769,9 @@
 "lang": "fr",
 "text": "Pour boucler la boucle, montrer que l'amitié a survécu et rappeler que l'histoire était un flash-back."
 },
-"e8f78ac949aa63eb": {
-"lang": "fr",
-"text": "Pour continuer à toucher les allocations chômage."
-},
 "c53f34ea78d659f2": {
 "lang": "fr",
 "text": "Pour donner une chance au travail de Driss sans préjugé, et pour lui montrer que son talent est réel."
-},
-"b9dbeaa57e02803e": {
-"lang": "fr",
-"text": "Pour montrer tout de suite que les deux hommes sont complices et pour donner envie de savoir comment ils en sont arrivés là."
-},
-"0b802bb7e26a8bae": {
-"lang": "fr",
-"text": "Pour obtenir une signature qui prouve qu'on l'a refusé."
 },
 "ebcd99bb1df27bd7": {
 "lang": "fr",
@@ -837,14 +881,6 @@
 "lang": "fr",
 "text": "Qu'est-ce que Philippe apprécie chez Driss ?"
 },
-"cf57b6b6c8bcfc51": {
-"lang": "fr",
-"text": "Qu'il est direct et curieux et qu'il ne traite pas Philippe comme quelqu'un de fragile ; il veut comprendre la situation par lui-même."
-},
-"e96f4c3a33d1add7": {
-"lang": "fr",
-"text": "Qu'il est gravement malade et doit aller à l'hôpital tout de suite."
-},
 "3bdc28bcbd36afe2": {
 "lang": "fr",
 "text": "Quand Driss a mis sa musique, les invités se sont mis à danser."
@@ -856,10 +892,6 @@
 "dd07c01df8cbcd6c": {
 "lang": "fr",
 "text": "Quand j’aurai quarante ans, j’espère avoir un ami aussi fidèle que Driss."
-},
-"dbd18192e980c21f": {
-"lang": "fr",
-"text": "Que Driss a fait de la prison pour vol."
 },
 "fd6e322b3e4333f7": {
 "lang": "fr",
@@ -1013,6 +1045,10 @@
 "lang": "fr",
 "text": "Sachant que Philippe a peur d’être jugé, Yvonne l’accompagne au café."
 },
+"4a55cc5d0ef061ab": {
+"lang": "fr",
+"text": "Sachant que Philippe a peur, Yvonne l’aide à téléphoner à Driss."
+},
 "3c9acf0ad9af7103": {
 "lang": "fr",
 "text": "Salut Tom, as-tu déjà vu « Intouchables » ? Si tu ne l'as pas encore vu, je te conseille vraiment de le regarder ce week-end. C'est l'histoire d'une amitié improbable, et tu vas rire du début à la fin. De plus, ce film te fera réfléchir sur la société. Je suis sûr que tu vas l'adorer ! Dis-moi ce que tu en penses."
@@ -1028,6 +1064,10 @@
 "fb62e9f6a5f57f30": {
 "lang": "fr",
 "text": "Selon vous, pourquoi l'amitié entre Philippe et Driss est-elle si forte ?"
+},
+"836110cdbd2b7f38": {
+"lang": "fr",
+"text": "Si c’était à moi de décider, j’hésiterais à engager Driss, mais en engageant Driss, Philippe peut retrouver un peu de joie de vivre."
 },
 "bf1c91f1ae92ba2b": {
 "lang": "fr",
@@ -1056,6 +1096,10 @@
 "01bc7f76fbef2b97": {
 "lang": "fr",
 "text": "Si j’avais plus de temps, je regarderais le film une deuxième fois pour mieux comprendre la scène du café."
+},
+"3dbb0d9c1bc9aff4": {
+"lang": "fr",
+"text": "Si j’avais été Philippe, j’aurais attendu Éléonore au café, mais je ne pense pas que Philippe puisse la rencontrer sans l’aide de Driss."
 },
 "a4b6e4257b410fb2": {
 "lang": "fr",
@@ -1817,6 +1861,10 @@
 "lang": "fr",
 "text": "Étant donné que Driss veut seulement une signature, il n’essaie pas d’impressionner Philippe."
 },
+"00a4411e901a8f15": {
+"lang": "fr",
+"text": "Étant donné que Philippe aime l’art, Driss décide de peindre un tableau, et en peignant, il peut gagner de l’argent sans enfreindre la loi."
+},
 "4c4084c171efabac": {
 "lang": "fr",
 "text": "Étant donné que Philippe aime l’art, Driss décide de peindre un tableau."
@@ -1828,6 +1876,10 @@
 "3b8cae36a9c20236": {
 "lang": "fr",
 "text": "Étant donné que Philippe est seul sans Driss, Yvonne téléphone à Driss."
+},
+"7b7480e415fae572": {
+"lang": "fr",
+"text": "Étant donné que Philippe est seul sans Driss, Yvonne téléphone à Driss. Si vous m’aviez posé la question au début du film, j’aurais répondu que Driss et Philippe n’avaient rien en commun, mais maintenant je pense qu’ils sont comme des frères. Par rapport au début du film, Philippe est plus heureux à la fin. Je trouve émouvant de voir Driss s’éloigner en souriant. Quoi de plus important que d’avoir un vrai ami ! La fin du film s’est avérée plus drôle et plus émouvante que je ne le pensais. Peut-être qu’à l’avenir, il sera possible de mieux comprendre le handicap grâce à des films comme celui-ci. Quand j’aurai quarante ans, j’espère avoir un ami aussi fidèle que Driss."
 },
 "804006b043a4e3d6": {
 "lang": "fr",
