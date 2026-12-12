@@ -1309,6 +1309,10 @@
 "lang": "fr",
 "text": "autoritaire"
 },
+"5ae2f28a1df60385": {
+"lang": "fr",
+"text": "blessé"
+},
 "f25a0f64be8912c5": {
 "lang": "fr",
 "text": "bruyant"
@@ -1545,6 +1549,10 @@
 "lang": "fr",
 "text": "le village"
 },
+"6e3e2f9dd39192ef": {
+"lang": "fr",
+"text": "les adieux"
+},
 "5c648e50c5ec3b58": {
 "lang": "fr",
 "text": "les frites"
@@ -1569,6 +1577,10 @@
 "lang": "fr",
 "text": "rude"
 },
+"a45cdae096c2da30": {
+"lang": "fr",
+"text": "sinistre"
+},
 "9766525f0a034aef": {
 "lang": "fr",
 "text": "un accent"
@@ -1576,6 +1588,10 @@
 "a7f9889d92ac6a47": {
 "lang": "fr",
 "text": "un avertissement"
+},
+"0c8f0aaaf61b2608": {
+"lang": "fr",
+"text": "un barbare"
 },
 "a0b085c0eae1ab96": {
 "lang": "fr",
@@ -1625,6 +1641,10 @@
 "lang": "fr",
 "text": "un petit ami"
 },
+"823aea31772da099": {
+"lang": "fr",
+"text": "un proverbe"
+},
 "f06ec5f26e568738": {
 "lang": "fr",
 "text": "un préjugé"
@@ -1645,9 +1665,17 @@
 "lang": "fr",
 "text": "une baraque à frites"
 },
+"299324d8cc8c3e80": {
+"lang": "fr",
+"text": "une cité minière"
+},
 "50226401b38396c2": {
 "lang": "fr",
 "text": "une demande"
+},
+"1d31a5421a2ccf32": {
+"lang": "fr",
+"text": "une demande en mariage"
 },
 "8c66544bd7a6a7fa": {
 "lang": "fr",
@@ -1656,6 +1684,10 @@
 "bc81f074160af022": {
 "lang": "fr",
 "text": "une punition"
+},
+"19016c13e27dae9c": {
+"lang": "fr",
+"text": "une ruse"
 },
 "a17a086f1d92c3e6": {
 "lang": "fr",
