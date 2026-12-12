@@ -49,6 +49,14 @@
 "lang": "fr",
 "text": "Avec qui avez-vous regardé le film ?"
 },
+"175a5001a8d4af43": {
+"lang": "fr",
+"text": "C'est Joachim qui a un nouveau petit frère."
+},
+"954749e808b2623b": {
+"lang": "fr",
+"text": "C'est Joachim qui passe ; il était absent parce qu'il a eu la varicelle."
+},
 "f991a9b98e4fbb52": {
 "lang": "fr",
 "text": "C'est le patron du père de Nicolas."
@@ -65,10 +73,6 @@
 "lang": "fr",
 "text": "C'est un film français."
 },
-"7bdc6816f27e4052": {
-"lang": "fr",
-"text": "Ce qu'ils veulent faire plus tard."
-},
 "d1eab239a105cfd7": {
 "lang": "fr",
 "text": "Ce serait bien s’il était possible de savoir ce que pensent les autres sans leur parler."
@@ -80,10 +84,6 @@
 "2c4a414949e46fb6": {
 "lang": "fr",
 "text": "Chaque fois que Nicolas rentre à la maison, ses parents sont gentils avec lui."
-},
-"4f1d8e1f62bd1481": {
-"lang": "fr",
-"text": "Chez une amie de sa mère, Madame Courteplaque, où il joue avec sa fille, Marie-Edwige."
 },
 "0c7204b173d5caa1": {
 "lang": "fr",
@@ -209,6 +209,10 @@
 "lang": "fr",
 "text": "Elle est petite et elle est gentille."
 },
+"e8a2c063f7f28eb8": {
+"lang": "fr",
+"text": "Elle leur demande d'écrire ce qu'ils veulent faire plus tard."
+},
 "6762b64dbf995cbc": {
 "lang": "fr",
 "text": "En ce qui concerne la rédaction de la maîtresse, Nicolas ne sait pas quoi écrire."
@@ -281,6 +285,10 @@
 "lang": "fr",
 "text": "Il aime se battre."
 },
+"0d1730f3442d872b": {
+"lang": "fr",
+"text": "Il arrête le plan parce que Joachim parle de son frère avec affection et que Nicolas change d'avis."
+},
 "131f54b21466855d": {
 "lang": "fr",
 "text": "Il donne souvent des coups de poing à ses amis."
@@ -333,9 +341,21 @@
 "lang": "fr",
 "text": "Il est un ami de Nicolas."
 },
+"2b30f39f57d41877": {
+"lang": "fr",
+"text": "Il est un peu déçu parce qu'il voulait un frère, et que le bébé est une fille."
+},
 "19e281fb3cc1cc1e": {
 "lang": "fr",
 "text": "Il faut beaucoup de temps à Nicolas pour dire la vérité à ses parents."
+},
+"cf439b8ccf6a4efa": {
+"lang": "fr",
+"text": "Il le pense parce que ses parents sont très gentils l'un avec l'autre, et que Joachim lui a raconté ce qui se passe quand un bébé arrive."
+},
+"11b55d4bbaf33113": {
+"lang": "fr",
+"text": "Il les entend dire qu'ils ne peuvent pas le garder avec eux parce qu'il est trop agité."
 },
 "f9e4ece4a5aaf8d3": {
 "lang": "fr",
@@ -357,21 +377,45 @@
 "lang": "fr",
 "text": "Il n'aime pas beaucoup les devoirs."
 },
+"7e7d15e05045e0fa": {
+"lang": "fr",
+"text": "Il n'est pas content parce que tout le monde regarde le bébé et que personne ne le regarde plus."
+},
 "6bae764384df96b9": {
 "lang": "fr",
 "text": "Il n'est pas toujours gentil."
+},
+"f68e043eb87fe4dd": {
+"lang": "fr",
+"text": "Il ne le sait pas parce qu'il aime sa vie et qu'il ne veut pas de changement."
 },
 "7da608d9597f64f6": {
 "lang": "fr",
 "text": "Il nous a fallu quelques minutes pour comprendre pourquoi Nicolas avait si peur."
 },
+"2794d094945a7357": {
+"lang": "fr",
+"text": "Il pense à l'histoire du Petit Poucet."
+},
 "e878b9d1dff32839": {
 "lang": "fr",
 "text": "Il porte des lunettes."
 },
+"28f73e3bae3bc448": {
+"lang": "fr",
+"text": "Il propose un week-end dans la forêt."
+},
 "fd269a3407d47482": {
 "lang": "fr",
 "text": "Il refuse de sortir de la voiture."
+},
+"89bc82c0e30c02f1": {
+"lang": "fr",
+"text": "Il refuse parce qu'il pense que ses parents veulent le laisser dans la forêt."
+},
+"7454d0c3ea6fd3d2": {
+"lang": "fr",
+"text": "Il va prendre le thé chez une amie de sa mère, Madame Courteplaque, où il joue avec sa fille, Marie-Edwige."
 },
 "e0f2a9eab8cd56b0": {
 "lang": "fr",
@@ -385,9 +429,33 @@
 "lang": "fr",
 "text": "Il veut faire rire les gens."
 },
-"623a1bf3396bf5e0": {
+"cd6abc29d03d6132": {
 "lang": "fr",
-"text": "Ils vendent une « potion magique » à d'autres enfants."
+"text": "Il veut partir parce qu'après sa punition, il est sûr qu'il n'y a pas de place pour lui à la maison."
+},
+"ab9b15b059c30d66": {
+"lang": "fr",
+"text": "Il veut une voiture."
+},
+"ae773ee973c168e4": {
+"lang": "fr",
+"text": "Ils disent qu'il n'y a pas de bébé."
+},
+"9ebfa9e1846b012c": {
+"lang": "fr",
+"text": "Ils forment un club secret parce qu'ils veulent sauver Nicolas de l'abandon."
+},
+"9f8f6395751fa68f": {
+"lang": "fr",
+"text": "Ils forment un club secret."
+},
+"ec5516d77a0343e9": {
+"lang": "fr",
+"text": "Ils gagnent les 500 francs en vendant une « potion magique » à d'autres enfants."
+},
+"25dec0a5b15ae455": {
+"lang": "fr",
+"text": "Ils prennent la voiture du père de Geoffroy."
 },
 "703864f61084fa65": {
 "lang": "fr",
@@ -461,14 +529,6 @@
 "lang": "fr",
 "text": "Joachim n’est pas content de son petit frère, c’est pour ça que Nicolas a peur d’un bébé."
 },
-"1b1d8a98d499d402": {
-"lang": "fr",
-"text": "Joachim."
-},
-"28d469c9895008b0": {
-"lang": "fr",
-"text": "Joachim. Il a eu la varicelle."
-},
 "f7a3296c4edde4ec": {
 "lang": "fr",
 "text": "J’ai entendu dire que les histoires du Petit Nicolas se passent à Paris, il y a longtemps."
@@ -500,10 +560,6 @@
 "f51a89f9e0f2c1c3": {
 "lang": "fr",
 "text": "La mère de Nicolas est gentille et elle aime son fils."
-},
-"1b04e1003b6708b4": {
-"lang": "fr",
-"text": "La voiture du père de Geoffroy."
 },
 "5762f000a803f2ef": {
 "lang": "fr",
@@ -701,42 +757,6 @@
 "lang": "fr",
 "text": "Où le film se passe-t-il ?"
 },
-"fa5147a0245cdde6": {
-"lang": "fr",
-"text": "Par exemple Alceste, Agnan et Geoffroy."
-},
-"8d86901e8d03f68c": {
-"lang": "fr",
-"text": "Parce qu'après sa punition, il est sûr qu'il n'y a pas de place pour lui à la maison."
-},
-"6df31c7cc87dbb4d": {
-"lang": "fr",
-"text": "Parce qu'il aime sa vie et il ne veut pas de changement."
-},
-"c43c56277a77d152": {
-"lang": "fr",
-"text": "Parce qu'il pense que ses parents veulent le laisser dans la forêt."
-},
-"a3ac5287af9fe90f": {
-"lang": "fr",
-"text": "Parce qu'il veut un frère, et le bébé est une fille."
-},
-"cceeffe899c75f09": {
-"lang": "fr",
-"text": "Parce qu'ils veulent aider Nicolas : ses parents doivent être fiers de lui."
-},
-"f0d8820c46b718b6": {
-"lang": "fr",
-"text": "Parce que Joachim parle de son frère et Nicolas change d'avis."
-},
-"27f07c5c5f8e5689": {
-"lang": "fr",
-"text": "Parce que son père est soudain très gentil avec sa mère, les parents sont très tendres l'un avec l'autre, et Joachim lui a raconté ce qui se passe quand un bébé arrive."
-},
-"d76fd0a92d094ff3": {
-"lang": "fr",
-"text": "Parce que tout le monde regarde le bébé."
-},
 "8d086a098816dd65": {
 "lang": "fr",
 "text": "Pendant que ses parents parlaient, Nicolas écoutait à la porte."
@@ -816,14 +836,6 @@
 "3811b23d96de8448": {
 "lang": "fr",
 "text": "Qu'est-ce que vous avez regardé ce week-end ?"
-},
-"127539abd018398b": {
-"lang": "fr",
-"text": "Qu'il n'y a pas de bébé."
-},
-"70aaea8673087e69": {
-"lang": "fr",
-"text": "Qu'ils ne peuvent pas le garder avec eux : il est trop agité."
 },
 "327aa242000461d0": {
 "lang": "fr",
@@ -989,21 +1001,13 @@
 "lang": "fr",
 "text": "Tout va mal et Nicolas est puni."
 },
-"c5a5505f0d3a6fd8": {
+"3287ecbaf8964fe9": {
 "lang": "fr",
-"text": "Un club secret."
+"text": "Trois de ses amis sont, par exemple, Alceste, Agnan et Geoffroy."
 },
 "66f248102372eb65": {
 "lang": "fr",
 "text": "Un jour, j’espère pouvoir faire rire les gens comme Nicolas."
-},
-"5b5b90773afb3666": {
-"lang": "fr",
-"text": "Un week-end dans la forêt."
-},
-"4deeb6f28b201c53": {
-"lang": "fr",
-"text": "Une voiture."
 },
 "a3738b3f206a0715": {
 "lang": "fr",
@@ -1053,9 +1057,9 @@
 "lang": "fr",
 "text": "content"
 },
-"f308cc5731065efb": {
+"9c03f7e4bcfd91cb": {
 "lang": "fr",
-"text": "cruel, cruelle"
+"text": "cruel"
 },
 "0efefe59599bcfbe": {
 "lang": "fr",
@@ -1101,25 +1105,13 @@
 "lang": "fr",
 "text": "heureux"
 },
-"605dc53b61d92935": {
-"lang": "fr",
-"text": "heureux, heureuse"
-},
 "a00128187ae60aa0": {
 "lang": "fr",
 "text": "inquiet"
 },
-"6e0b3e76f981e6e9": {
-"lang": "fr",
-"text": "inquiet, inquiète"
-},
 "5548066b39b0aa8c": {
 "lang": "fr",
 "text": "jaloux"
-},
-"7a36617ea9bd3495": {
-"lang": "fr",
-"text": "jaloux, jalouse"
 },
 "7499bf661154740e": {
 "lang": "fr",
@@ -1456,10 +1448,6 @@
 "9d56294c9b4b8bb3": {
 "lang": "fr",
 "text": "vieux"
-},
-"9dfccbb13b3c06ab": {
-"lang": "fr",
-"text": "À l'histoire du Petit Poucet."
 },
 "2376fce570c1db80": {
 "lang": "fr",
