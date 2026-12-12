@@ -38,7 +38,7 @@ jobs:
           git config user.name "audio bot"
           git config user.email "audio-bot@users.noreply.github.com"
           EXTRA=""; [ "${{ github.event.inputs.weekend }}" = "yes" ] && EXTRA="--weekend"
-          for i in $(seq 1 4); do
+          for i in $(seq 1 20); do
             python3 _tools/fsmp3/make.py --max 500 --jobs 4 $EXTRA | tee out.txt
             git add fsaudio
             if ! git diff --cached --quiet; then
