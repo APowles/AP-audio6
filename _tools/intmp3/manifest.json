@@ -1,10 +1,6 @@
 {
 "page": "Eton IGCSE French Film Taster - Intouchables.html",
 "clips": {
-"76357de148dd6db7": {
-"lang": "fr",
-"text": "Au bord de la mer, dans un restaurant à Cabourg."
-},
 "ee933e230474f91d": {
 "lang": "fr",
 "text": "Au début, Driss me semble égoïste, mais il change beaucoup au fil du film."
@@ -17,13 +13,25 @@
 "lang": "fr",
 "text": "Aucun ne lui convient."
 },
+"2f884e023d990ee0": {
+"lang": "fr",
+"text": "C'est Yvonne qui décide de téléphoner à Driss."
+},
 "3fce50356ab5033f": {
 "lang": "fr",
 "text": "C'est important parce que Philippe est fatigué des gens qui le ménagent ; l'honnêteté de Driss lui fait du bien."
 },
+"fb632e9557c5348a": {
+"lang": "fr",
+"text": "C'est significatif parce que, sur le papier, il n'est qu'un esprit et une voix ; en face d'elle, il craint d'être vu d'abord comme un homme handicapé."
+},
 "ed574ea9f3c5210f": {
 "lang": "fr",
 "text": "C'est un de mes films préférés parce qu'il me fait à la fois rire et réfléchir."
+},
+"d623c9b878c1ba3c": {
+"lang": "fr",
+"text": "C'est un tournant parce que, pour la première fois, le monde formel se laisse influencer par Driss ; Philippe est heureux et voit que Driss peut lui apporter de la joie."
 },
 "55eb349cd614fc4a": {
 "lang": "fr",
@@ -77,10 +85,6 @@
 "lang": "fr",
 "text": "Chaque fois que Philippe a peur, Driss fait une blague pour le calmer."
 },
-"78a1a2c5ad0a9194": {
-"lang": "fr",
-"text": "Combien il peut valoir."
-},
 "8a87921659868d5e": {
 "lang": "fr",
 "text": "Comme Philippe avait peur d’être jugé, il n’a pas pu rester au café."
@@ -113,17 +117,9 @@
 "lang": "fr",
 "text": "Dans le film, on voit aussi Audrey Fleurot, qui joue le rôle de Magalie, et Anne Le Ny, qui joue le rôle d'Yvonne."
 },
-"46078b15fb28c480": {
-"lang": "fr",
-"text": "Dans une galerie d'art."
-},
 "5a14a8f412bd50c2": {
 "lang": "fr",
 "text": "Dans « Intouchables », Omar Sy joue le rôle de Driss, un jeune homme de banlieue qui devient l'aide à domicile de Philippe. François Cluzet joue le rôle de Philippe, un homme riche qui est paralysé depuis un accident. Les deux acteurs sont très différents, mais ils s'entendent parfaitement à l'écran. À mon avis, Omar Sy est extraordinaire : il a d'ailleurs reçu un César pour ce rôle."
-},
-"c7ee1a750ca43b86": {
-"lang": "fr",
-"text": "De libérer Driss de son emploi pour qu'il retourne auprès de sa famille."
 },
 "6656cbbd232a5d7b": {
 "lang": "fr",
@@ -197,10 +193,6 @@
 "lang": "fr",
 "text": "Driss veut seulement une signature."
 },
-"56410d8325ed6396": {
-"lang": "fr",
-"text": "Driss, dehors, qui sourit."
-},
 "aa909f2c9dac5483": {
 "lang": "fr",
 "text": "Décrivez votre scène préférée au présent : où se passe-t-elle, et que se passe-t-il ?"
@@ -208,6 +200,18 @@
 "185745b7a45b2463": {
 "lang": "fr",
 "text": "D’ici vingt ans, il y aura peut-être beaucoup plus de films qui parlent du handicap avec humour."
+},
+"8ca6077e32857bd6": {
+"lang": "fr",
+"text": "Elle habite à Dunkerque, dans le nord de la France."
+},
+"cf51f9a4ebd9b814": {
+"lang": "fr",
+"text": "Elle nous apprend qu'il peut affronter l'activité qui a causé son accident quand il la fait avec Driss ; il réapprend à vivre."
+},
+"f46a043520264ff1": {
+"lang": "fr",
+"text": "Elle suggère que l'échange va dans les deux sens : chacun apporte quelque chose à l'autre."
 },
 "0b84616f937dbe9d": {
 "lang": "fr",
@@ -236,10 +240,6 @@
 "648752ce3dd6de0f": {
 "lang": "fr",
 "text": "En engageant Driss, Philippe peut retrouver un peu de joie de vivre."
-},
-"a3208e46ca86b4c8": {
-"lang": "fr",
-"text": "En jet privé."
 },
 "dcba60af5471f9b3": {
 "lang": "fr",
@@ -277,9 +277,17 @@
 "lang": "fr",
 "text": "Il dit que son passager est gravement malade et qu'il doit aller à l'hôpital tout de suite."
 },
+"704efd6a0cecc747": {
+"lang": "fr",
+"text": "Il décide de libérer Driss de son emploi pour qu'il retourne auprès de sa famille."
+},
 "4b215f17af5905cd": {
 "lang": "fr",
 "text": "Il en a besoin pour continuer à toucher les allocations chômage."
+},
+"669b280c3aeb20d8": {
+"lang": "fr",
+"text": "Il fait ressembler le chanteur à un arbre."
 },
 "f50cd7b074acee08": {
 "lang": "fr",
@@ -293,17 +301,45 @@
 "lang": "fr",
 "text": "Il fait écouter la musique qu'il aime."
 },
+"879a5c9363d11654": {
+"lang": "fr",
+"text": "Il insiste pour qu'ils sortent ensemble."
+},
+"e008f604fdf3252a": {
+"lang": "fr",
+"text": "Il l'aide à se raser et à s'habiller."
+},
+"faaca5e5c4ea3781": {
+"lang": "fr",
+"text": "Il l'emmène au bord de la mer, dans un restaurant à Cabourg."
+},
 "d8f678d8f1e88620": {
 "lang": "fr",
 "text": "Il le donne à Driss."
 },
-"4671688c7421b296": {
+"d8685b01ce9d80cd": {
 "lang": "fr",
-"text": "Il le fait ressembler à un arbre."
+"text": "Il le libère parce qu'il le respecte en tant qu'ami et comprend que sa famille a plus besoin de lui que lui-même."
+},
+"3eec5927e88cd170": {
+"lang": "fr",
+"text": "Il le montre pour remettre en question les habitudes solennelles du public et pour montrer que Driss est honnête, pas ignorant."
+},
+"337faa0ff99a221e": {
+"lang": "fr",
+"text": "Il le présente ainsi pour donner une chance au travail de Driss sans préjugé, et pour lui montrer que son talent est réel."
 },
 "334aacc46a4c5fc1": {
 "lang": "fr",
 "text": "Il le prévient que Driss a un casier judiciaire pour vol."
+},
+"9d52ed36bb72581b": {
+"lang": "fr",
+"text": "Il lui a envoyé une vieille photo, d'avant son accident."
+},
+"2e3600fdae012fb6": {
+"lang": "fr",
+"text": "Il lui téléphone parce qu'il a besoin de son ami : avec Driss, il peut partir et oublier sa peur pendant quelque temps."
 },
 "8bec77c518d97064": {
 "lang": "fr",
@@ -325,10 +361,6 @@
 "lang": "fr",
 "text": "Il perd courage et s'en va."
 },
-"4c00940763c9035b": {
-"lang": "fr",
-"text": "Il peut affronter l'activité qui a causé son accident quand il la fait avec Driss ; il réapprend à vivre."
-},
 "3543efb46a2d3878": {
 "lang": "fr",
 "text": "Il préfère être traité d'égal à égal plutôt que d'avoir un employé au casier vierge ; il fait confiance à son propre jugement."
@@ -337,13 +369,25 @@
 "lang": "fr",
 "text": "Il quitte la table et s'éloigne."
 },
+"fee154e0672badb7": {
+"lang": "fr",
+"text": "Il s'éloigne pour que Philippe rencontre Éléonore seul ; sa tâche est accomplie et son ami doit maintenant se débrouiller seul."
+},
 "c921b9615c116eca": {
 "lang": "fr",
 "text": "Il se met à peindre."
 },
+"93ac19a0800e7fcd": {
+"lang": "fr",
+"text": "Il veut savoir combien il peut valoir."
+},
 "38545dd42c218fce": {
 "lang": "fr",
 "text": "Il vient pour obtenir une signature qui prouve qu'on l'a refusé."
+},
+"a153d90781f2434d": {
+"lang": "fr",
+"text": "Il voit Driss, dehors, qui sourit."
 },
 "b78b58d44adfac16": {
 "lang": "fr",
@@ -352,6 +396,14 @@
 "d1e593e2f690ef82": {
 "lang": "fr",
 "text": "Ils font du parapente."
+},
+"69c5c993dfadabe8": {
+"lang": "fr",
+"text": "Ils la rappellent pour boucler la boucle, montrer que l'amitié a survécu et rappeler que l'histoire était un flash-back."
+},
+"274d7dbfa9b03182": {
+"lang": "fr",
+"text": "Ils ne conviennent pas parce qu'ils traitent Philippe avec trop de précautions et de pitié ; il veut être traité d'égal à égal."
 },
 "9417873307e3cbf7": {
 "lang": "fr",
@@ -365,25 +417,29 @@
 "lang": "fr",
 "text": "Ils prennent un jet privé pour aller dans les Alpes."
 },
+"b7de7357b272b6a3": {
+"lang": "fr",
+"text": "Ils restent en contact par lettres."
+},
 "cd335928a26cfc24": {
 "lang": "fr",
 "text": "Ils se mettent à bouger et finissent par danser."
 },
-"58a86039db5ac0c7": {
+"4fa71b2855e378e7": {
 "lang": "fr",
-"text": "Ils se retournent d'un air désapprobateur."
+"text": "Ils se tiennent dans une galerie d'art."
 },
 "f198909b83227c2e": {
 "lang": "fr",
 "text": "Ils sont toujours de bons amis."
 },
-"ac63d8714df61b46": {
-"lang": "fr",
-"text": "Ils traitent Philippe avec trop de précautions et de pitié ; il veut être traité d'égal à égal."
-},
 "3d0b28ff8b3699b4": {
 "lang": "fr",
 "text": "Ils veulent montrer tout de suite que les deux hommes sont complices et donner envie de savoir comment ils en sont arrivés là."
+},
+"e2b91fa2d88e1062": {
+"lang": "fr",
+"text": "Ils voyagent en jet privé."
 },
 "06c5abe72fb26f0d": {
 "lang": "fr",
@@ -533,9 +589,13 @@
 "lang": "fr",
 "text": "Le film se termine au bord de la mer."
 },
-"b852dab347aa19e2": {
+"6b9d5e46a36dd090": {
 "lang": "fr",
-"text": "Le jeune cousin de Driss, Adama."
+"text": "Le jeune cousin de Driss, Adama, vient se cacher à l'hôtel particulier."
+},
+"394f1de8b44acd7d": {
+"lang": "fr",
+"text": "Le public se retourne d'un air désapprobateur."
 },
 "eb8f64519e9bc5ff": {
 "lang": "fr",
@@ -613,6 +673,10 @@
 "lang": "fr",
 "text": "On a dit à Philippe que Driss avait un casier judiciaire."
 },
+"f1fe41077c1c3b2a": {
+"lang": "fr",
+"text": "On apprend que les vrais hommes sont toujours de grands amis."
+},
 "6d9b46893b87f6c3": {
 "lang": "fr",
 "text": "On lui annonce qu'il est engagé à l'essai."
@@ -620,6 +684,10 @@
 "92ec713e31936f54": {
 "lang": "fr",
 "text": "On m'a dit que ce film s'inspire d'une histoire vraie."
+},
+"f5146c93275656f9": {
+"lang": "fr",
+"text": "On organise un concert privé de musique classique."
 },
 "1c0c946727e82ee2": {
 "lang": "fr",
@@ -636,10 +704,6 @@
 "c3590f3c84a9fa17": {
 "lang": "fr",
 "text": "Où habite Éléonore ?"
-},
-"24e36e45a6f3b9ec": {
-"lang": "fr",
-"text": "Par lettres."
 },
 "46733270a4ee815a": {
 "lang": "fr",
@@ -664,22 +728,6 @@
 "d1813702e652a693": {
 "lang": "fr",
 "text": "Par rapport à la vie de Philippe, celle de Driss est beaucoup plus difficile."
-},
-"c8f42cac2f3e67b5": {
-"lang": "fr",
-"text": "Parce qu'il a besoin de son ami : avec Driss, il peut partir et oublier sa peur pendant quelque temps."
-},
-"0916d45eb4377cc3": {
-"lang": "fr",
-"text": "Parce qu'il le respecte en tant qu'ami et comprend que sa famille a plus besoin de lui que lui-même."
-},
-"13bf6fb7fb01d595": {
-"lang": "fr",
-"text": "Parce que sur le papier il n'est qu'un esprit et une voix ; en face d'elle, il craint d'être vu d'abord comme un homme handicapé."
-},
-"acc84ca3942d423e": {
-"lang": "fr",
-"text": "Parce que, pour la première fois, le monde formel se laisse influencer par Driss ; Philippe est heureux et voit que Driss peut lui apporter de la joie."
 },
 "c439a49c1fc3cef4": {
 "lang": "fr",
@@ -764,22 +812,6 @@
 "84a3d66fd56756ed": {
 "lang": "fr",
 "text": "Plus j’y pense, plus je trouve que le retour de Driss est le moment le plus émouvant."
-},
-"85ade32e2896fb54": {
-"lang": "fr",
-"text": "Pour boucler la boucle, montrer que l'amitié a survécu et rappeler que l'histoire était un flash-back."
-},
-"c53f34ea78d659f2": {
-"lang": "fr",
-"text": "Pour donner une chance au travail de Driss sans préjugé, et pour lui montrer que son talent est réel."
-},
-"ebcd99bb1df27bd7": {
-"lang": "fr",
-"text": "Pour que Philippe rencontre Éléonore seul ; sa tâche est accomplie et son ami doit maintenant se débrouiller seul."
-},
-"41cb149eeb8d4668": {
-"lang": "fr",
-"text": "Pour remettre en question les habitudes solennelles du public et montrer que Driss est honnête, pas ignorant."
 },
 "602c9a58b32748ce": {
 "lang": "fr",
@@ -936,14 +968,6 @@
 "c9a2204afee1b254": {
 "lang": "fr",
 "text": "Que font-ils ensemble dans les Alpes ?"
-},
-"ca06bae1de799c74": {
-"lang": "fr",
-"text": "Que l'échange va dans les deux sens : chacun apporte quelque chose à l'autre."
-},
-"bd518383525f173a": {
-"lang": "fr",
-"text": "Que les vrais hommes sont toujours de grands amis."
 },
 "a8ee1f6ade0f8b85": {
 "lang": "fr",
@@ -1117,10 +1141,6 @@
 "lang": "fr",
 "text": "Si vous ne l'avez pas encore vu, je vous conseille de le regarder dès que possible."
 },
-"383ed2c64cab8789": {
-"lang": "fr",
-"text": "Sur le fait qu'ils sortent ensemble."
-},
 "99e75fefd7bd41c3": {
 "lang": "fr",
 "text": "Sur quoi Driss insiste-t-il ?"
@@ -1129,13 +1149,9 @@
 "lang": "fr",
 "text": "Tout d’abord, Driss arrive à l’entretien ; ensuite il demande une signature ; et plus tard, Philippe lui propose un essai."
 },
-"6ee50bb387cdceb5": {
+"f3bf16b4e00394d9": {
 "lang": "fr",
-"text": "Un ami de Philippe."
-},
-"d73ac863acc743e0": {
-"lang": "fr",
-"text": "Un concert privé de musique classique."
+"text": "Un ami de Philippe achète le tableau."
 },
 "3cae449694fd2a5d": {
 "lang": "fr",
@@ -1144,14 +1160,6 @@
 "9153c74bfd0844cb": {
 "lang": "fr",
 "text": "Un jour, j’espère pouvoir voler au-dessus d’une vallée comme Philippe et Driss."
-},
-"d8cebd8556527d71": {
-"lang": "fr",
-"text": "Une vieille photo, d'avant son accident."
-},
-"5ea9df1d45d0227b": {
-"lang": "fr",
-"text": "Yvonne."
 },
 "6941fad8470bf2fe": {
 "lang": "fr",
@@ -1801,9 +1809,9 @@
 "lang": "fr",
 "text": "vieux"
 },
-"9a07ce11ee3ab402": {
+"f90187f3f2288454": {
 "lang": "fr",
-"text": "vif, vive"
+"text": "vif"
 },
 "1b3963f2f20d79f1": {
 "lang": "fr",
@@ -1812,10 +1820,6 @@
 "8db8ae7047fc5290": {
 "lang": "fr",
 "text": "« Intouchables » raconte l'histoire d'un homme très riche, Philippe, qui est paralysé après un accident. Il engage Driss, un jeune homme de banlieue, pour s'occuper de lui. Tout les oppose, mais, peu à peu, les deux hommes deviennent de vrais amis. Le film parle d'amitié, de préjugés et de la façon dont on peut changer la vie de quelqu'un."
-},
-"8a7f3039ceb3d1fb": {
-"lang": "fr",
-"text": "À Dunkerque, dans le nord de la France."
 },
 "721f2215a33d52c2": {
 "lang": "fr",
@@ -1841,21 +1845,17 @@
 "lang": "fr",
 "text": "À mon avis, leur amitié est forte parce que Driss n'éprouve aucune pitié pour Philippe : il le traite comme un homme et non comme un malade. Plus j'y pense, plus je trouve que c'est exactement ce qui manque aux autres personnes autour de Philippe. De plus, ils rient ensemble, ce qui les rapproche."
 },
-"c00f958d4a941d48": {
-"lang": "fr",
-"text": "À se raser et à s'habiller."
-},
 "0d8965bf4b885457": {
 "lang": "fr",
 "text": "Écrivez un message à un ami pour le convaincre de regarder ce film. Expliquez-lui ce qu'il va aimer et pourquoi."
 },
+"5ad8e9f6b3fbb75d": {
+"lang": "fr",
+"text": "Éléonore apparaît juste après le départ de Driss."
+},
 "8039cf1db22a1f7e": {
 "lang": "fr",
 "text": "Éléonore habite dans le nord de la France."
-},
-"d6377905bb91f1a4": {
-"lang": "fr",
-"text": "Éléonore."
 },
 "91afcc6c7cce42e3": {
 "lang": "fr",
