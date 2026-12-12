@@ -25,13 +25,13 @@
 "lang": "fr",
 "text": "Après les pièces closes et les mensonges viennent l'espace, le silence et le sentiment d'être vivant et libre."
 },
-"8447705b4a694996": {
-"lang": "fr",
-"text": "Au globe terrestre de l'école."
-},
 "b0ded80fd0767144": {
 "lang": "fr",
 "text": "Au maréchal Pétain."
+},
+"e5f84fb2a7e10ba4": {
+"lang": "fr",
+"text": "Au planisphère de l'école."
 },
 "6525ca0571761a84": {
 "lang": "fr",
@@ -92,6 +92,10 @@
 "1e02b5180e302763": {
 "lang": "fr",
 "text": "C'est le refuge qui a mis fin à la fuite de sa famille et qui promettait la liberté, l'égalité et la fraternité."
+},
+"f0c04a25e93b1eb5": {
+"lang": "fr",
+"text": "C'est un vieux veuf, et il aime l'ambiance et les conversations au salon."
 },
 "615996d9cecf185f": {
 "lang": "fr",
@@ -513,10 +517,6 @@
 "lang": "fr",
 "text": "Deux paniers de tomates."
 },
-"2f13e97035d3c546": {
-"lang": "fr",
-"text": "Deux parmi : c'est un vieux veuf ; son appartement est sans doute triste ; il aime l'ambiance et les conversations."
-},
 "2779b8747da11e12": {
 "lang": "fr",
 "text": "Deux parmi : des vêtements noirs ; des baudriers de cuir croisés sur la poitrine ; de hautes bottes très bien cirées."
@@ -544,6 +544,10 @@
 "ddb55e53a73aef20": {
 "lang": "fr",
 "text": "Décrivez deux détails de l'uniforme des deux hommes qui descendent l'avenue."
+},
+"44708af366f2f5b2": {
+"lang": "fr",
+"text": "Désormais, il doit se méfier de tout le monde."
 },
 "237bf0675881a39b": {
 "lang": "fr",
@@ -845,6 +849,10 @@
 "lang": "fr",
 "text": "Il parle français, avec un meilleur accent que beaucoup de gens du quartier."
 },
+"d5ee047a141dbba6": {
+"lang": "fr",
+"text": "Il passe devant l'école en se dépêchant."
+},
 "a6f4b0747f6c5ea8": {
 "lang": "fr",
 "text": "Il prend innocemment un signe de persécution pour une distinction et, en le montrant, il attire l'attaque sur Joseph."
@@ -889,6 +897,10 @@
 "lang": "fr",
 "text": "Il siffle une chanson de Tino Rossi."
 },
+"010554df56582bef": {
+"lang": "fr",
+"text": "Il tient toujours la main de son frère."
+},
 "0c46136cd73f88aa": {
 "lang": "fr",
 "text": "Il tire avec sa dernière bille, rate son coup et la perd."
@@ -917,6 +929,14 @@
 "lang": "fr",
 "text": "Ils apprennent à se faufiler grâce à une histoire, à se méfier des inconnus, à mentir sur leur identité, à jouer l'innocence et aussi à reconnaître quelqu'un à qui se fier."
 },
+"74174802170a84e7": {
+"lang": "fr",
+"text": "Ils attendent sous un arbre jusqu'à l'aube."
+},
+"84f43ff437ba4de8": {
+"lang": "fr",
+"text": "Ils doivent attendre la nuit."
+},
 "829f30f179997e33": {
 "lang": "fr",
 "text": "Ils les enlevaient et les emmenaient dans des camps pour en faire des soldats."
@@ -937,9 +957,17 @@
 "lang": "fr",
 "text": "Ils ne veulent pas être à charge et ont appris à ne compter que sur eux-mêmes, même si gagner leur vie reste pour eux un jeu passionnant."
 },
+"f34638e9a296dfb8": {
+"lang": "fr",
+"text": "Ils ont fait leur communion."
+},
 "c62cf5250b3a15c0": {
 "lang": "fr",
 "text": "Ils risquent d'être fusillés."
+},
+"7fa1816aac4506b9": {
+"lang": "fr",
+"text": "Ils s'assoient sur leurs cartables dans le couloir."
 },
 "3e7cfd4834fa7cc7": {
 "lang": "fr",
@@ -969,6 +997,14 @@
 "lang": "fr",
 "text": "Joseph joue les détectives comme un enfant, mais la prétendue espionne est elle-même une femme traquée."
 },
+"57782dc8f4c1effc": {
+"lang": "fr",
+"text": "Joseph livre les commandes du libraire."
+},
+"2ee136194ec0b0de": {
+"lang": "fr",
+"text": "Joseph meurt d'envie de voir le film."
+},
 "d355846fb147b899": {
 "lang": "fr",
 "text": "Joseph ne comprend pas pourquoi un homme qu'il n'a jamais rencontré le déteste."
@@ -977,9 +1013,17 @@
 "lang": "fr",
 "text": "Joseph pense à la Résistance et au moyen de la joindre ; Maurice prend les choses en main, impose le secret et remet la décision au lendemain."
 },
+"2f007396eb6fdd84": {
+"lang": "fr",
+"text": "Joseph respire à peine."
+},
 "dc98e08501829b1b": {
 "lang": "fr",
 "text": "Joseph reste calme en apparence et invente aussitôt un voyage convaincant, tandis que Maurice comprend que l'homme ne sait pas encore que leur père a été arrêté et poursuit la conversation avec naturel."
+},
+"771b314af16b3dc6": {
+"lang": "fr",
+"text": "Joseph reste à la fin de la rangée."
 },
 "511fb59ce19ddd9f": {
 "lang": "fr",
@@ -1021,6 +1065,10 @@
 "lang": "fr",
 "text": "L'interprète de l'hôtel Excelsior."
 },
+"5f1ed9acf7bb097b": {
+"lang": "fr",
+"text": "L'interprète leur souhaite un bon séjour."
+},
 "fa511c2a3d861564": {
 "lang": "fr",
 "text": "L'école lui a appris à ne jamais mentir ; désormais, il faut mentir pour rester en vie."
@@ -1033,9 +1081,9 @@
 "lang": "fr",
 "text": "La Pologne."
 },
-"2002f60b440891a2": {
+"45cd4f58b6965c43": {
 "lang": "fr",
-"text": "La bille préférée de Joseph est celle qui ressemble à un globe."
+"text": "La bille préférée de Joseph est celle qui ressemble à un planisphère."
 },
 "28a8f518dc35d5ea": {
 "lang": "fr",
@@ -1189,6 +1237,10 @@
 "lang": "fr",
 "text": "Le passeur avait pris vingt mille francs, lui avait donné un coup de canne puis s'était enfui."
 },
+"d1060586d3379bd1": {
+"lang": "fr",
+"text": "Le petit garçon voudrait disparaître."
+},
 "63a030bbad767db0": {
 "lang": "fr",
 "text": "Le prêtre a dit qu'il reviendrait jusqu'à ce qu'on accepte de le recevoir."
@@ -1200,6 +1252,14 @@
 "523867bf92947416": {
 "lang": "fr",
 "text": "Le refuge peut être détruit en une seule nuit, et ni l'innocence ni la vérité ne protègent : un garçon non juif est déporté simplement pour compléter un quota."
+},
+"259e8d423ab283ea": {
+"lang": "fr",
+"text": "Le regard du professeur glisse sur lui."
+},
+"ee3d3a881ab9db90": {
+"lang": "fr",
+"text": "Le repas se passe presque sans bruit, sauf celui des couverts."
 },
 "68deaf954ed45296": {
 "lang": "fr",
@@ -1269,6 +1329,10 @@
 "lang": "fr",
 "text": "Les frères sont poussés sans explication dans un camion et arrivent à l'Excelsior, d'où le lecteur sait que les Juifs sont envoyés dans les camps."
 },
+"e8a84e4af0a0f905": {
+"lang": "fr",
+"text": "Les garçons finissent leurs devoirs en quarante-cinq secondes environ."
+},
 "9d03af03397d9c01": {
 "lang": "fr",
 "text": "Les garçons ont dû mentir pour ne pas se faire remarquer."
@@ -1305,6 +1369,10 @@
 "lang": "fr",
 "text": "Leur père leur fait promettre de ne jamais dire qu'ils sont juifs."
 },
+"9645db397b95852a": {
+"lang": "fr",
+"text": "Leur train ne part que le soir."
+},
 "088056b8f83a4b5a": {
 "lang": "fr",
 "text": "Liberté, Égalité, Fraternité."
@@ -1328,6 +1396,10 @@
 "78f28012032efda8": {
 "lang": "fr",
 "text": "Mademoiselle Hauser."
+},
+"1ea27bf3c3b42143": {
+"lang": "fr",
+"text": "Maman tue les charançons dans les haricots."
 },
 "817b7883a2caf470": {
 "lang": "fr",
@@ -1353,9 +1425,21 @@
 "lang": "fr",
 "text": "Maurice a obtenu de l'argent et des renseignements sur la gare et la police ; Joseph parle peu au fermier, cache sa douleur et, quand Maurice est épuisé, leur trouve une voiture."
 },
+"7fe00bf522de216a": {
+"lang": "fr",
+"text": "Maurice a trouvé du travail à l'hôtel du Commerce."
+},
+"8c0bbbcc74503c27": {
+"lang": "fr",
+"text": "Maurice cherche du savon à barbe."
+},
 "26817ed31974526e": {
 "lang": "fr",
 "text": "Maurice est à sa droite et il ne veut pas que son frère le voie pleurer."
+},
+"67157887cfc38511": {
+"lang": "fr",
+"text": "Maurice lui dit d'arrêter de pleurer."
 },
 "e94616d9f4fbaf5c": {
 "lang": "fr",
@@ -1392,6 +1476,10 @@
 "df6bf80cedb54930": {
 "lang": "fr",
 "text": "On ne les prendrait pas parce qu'ils sont trop jeunes ; il l'a demandé à un copain."
+},
+"f8fd726f128b3828": {
+"lang": "fr",
+"text": "On paie à l'avance."
 },
 "5da4c7e22406bfe4": {
 "lang": "fr",
@@ -2141,9 +2229,9 @@
 "lang": "fr",
 "text": "Quel client non juif se lève avec les autres ?"
 },
-"eeac4347d4f70e76": {
+"78087fc81492acd6": {
 "lang": "fr",
-"text": "Quel effet produit la fin du chapitre, « une nuit comme les autres » ?"
+"text": "Quel effet produit la fin du chapitre, « une nuit comme toutes les nuits » ?"
 },
 "bce6a72297db224a": {
 "lang": "fr",
@@ -2825,6 +2913,10 @@
 "lang": "en",
 "text": "By saying that the old man had hidden him, he saved him."
 },
+"d20c8c1289b5474d": {
+"lang": "en",
+"text": "From now on he must distrust everyone."
+},
 "6a7ee4d7581c642d": {
 "lang": "en",
 "text": "Had they stayed at the camp, they would not have been arrested that day."
@@ -2837,9 +2929,17 @@
 "lang": "en",
 "text": "Having finished the haircut, the father tells him the truth."
 },
+"76f1caab135161f4": {
+"lang": "en",
+"text": "He hurries past the school."
+},
 "4213eb3f4b9ee60c": {
 "lang": "en",
 "text": "He is no longer the child that he used to be."
+},
+"2fc92ffc75fbaa59": {
+"lang": "en",
+"text": "He is still holding his brother's hand."
 },
 "fb2a875fd2527824": {
 "lang": "en",
@@ -2877,6 +2977,14 @@
 "lang": "en",
 "text": "It was only later that Joseph understood how brave the headmaster had been."
 },
+"bcc35a5990c451e4": {
+"lang": "en",
+"text": "Joseph can hardly breathe."
+},
+"d9d85a33903bf4fb": {
+"lang": "en",
+"text": "Joseph delivers the bookseller's orders."
+},
 "e489a76499633c7d": {
 "lang": "en",
 "text": "Joseph does not understand why a man whom he has never met hates him."
@@ -2884,6 +2992,14 @@
 "ef6578f43398c5b1": {
 "lang": "en",
 "text": "Joseph had imagined that the line would be much more impressive."
+},
+"27d93e1b0bfbb3d1": {
+"lang": "en",
+"text": "Joseph hangs back to the end of the line."
+},
+"d3205df6f05ea1df": {
+"lang": "en",
+"text": "Joseph longs to see the film."
 },
 "bf92455dbfbab267": {
 "lang": "en",
@@ -2893,13 +3009,29 @@
 "lang": "en",
 "text": "Joseph would like to join the Maquis, but he is too young."
 },
-"cc0b4093943416a4": {
+"fb7239ef08d40de8": {
 "lang": "en",
-"text": "Joseph’s favourite marble is the one which looks like a globe."
+"text": "Joseph’s favourite marble is the one which looks like a map of the world."
+},
+"7475825dbb9fa9bf": {
+"lang": "en",
+"text": "Maman kills the weevils in the beans."
 },
 "34d2be46ea64a858": {
 "lang": "en",
 "text": "Maurice decided that they would cross that very night."
+},
+"65f847d3a1bb1871": {
+"lang": "en",
+"text": "Maurice found a job at the Hôtel du Commerce."
+},
+"99e9519f73d5154a": {
+"lang": "en",
+"text": "Maurice looks for shaving soap."
+},
+"cd29ddcd9447bec3": {
+"lang": "en",
+"text": "Maurice tells him to stop crying."
 },
 "9df303b6d5f5770d": {
 "lang": "en",
@@ -2908,6 +3040,10 @@
 "fc3b323ffd0180c5": {
 "lang": "en",
 "text": "Not only did the shopkeeper feed them, but she also gave them a bed."
+},
+"7f4c7209179742f9": {
+"lang": "en",
+"text": "Payment is in advance."
 },
 "05388b6d219ee1f1": {
 "lang": "en",
@@ -2925,6 +3061,10 @@
 "lang": "en",
 "text": "The boys are afraid that their father will discover what they have done."
 },
+"0cef70522c06d3a5": {
+"lang": "en",
+"text": "The boys finish their homework in about forty-five seconds."
+},
 "de31f7d718585eaf": {
 "lang": "en",
 "text": "The boys had to lie in order not to be noticed."
@@ -2940,6 +3080,18 @@
 "eccda164285d5a68": {
 "lang": "en",
 "text": "The farmer’s story is one in which there are no Germans."
+},
+"62196f7a4433fde5": {
+"lang": "en",
+"text": "The interpreter wishes them a good stay."
+},
+"1f4a773d22d0cccf": {
+"lang": "en",
+"text": "The little boy wants to shrink out of sight."
+},
+"5a2f88ccaae5db1c": {
+"lang": "en",
+"text": "The meal passes with little noise but the cutlery."
 },
 "6c070bb204529235": {
 "lang": "en",
@@ -2957,6 +3109,10 @@
 "lang": "en",
 "text": "The priest, whom they did not know, saved their lives."
 },
+"4f69457a12d70fe6": {
+"lang": "en",
+"text": "The teacher's eyes slide past him."
+},
 "1bea12c3b75d6bcb": {
 "lang": "en",
 "text": "Their father having been arrested, they have to leave at once."
@@ -2965,6 +3121,10 @@
 "lang": "en",
 "text": "Their father makes them promise never to say that they are Jewish."
 },
+"9dbe4d31af8a2949": {
+"lang": "en",
+"text": "Their train does not leave until the evening."
+},
 "4951a595b2524e99": {
 "lang": "en",
 "text": "There was no bread without ration coupons."
@@ -2972,6 +3132,22 @@
 "870b931f8259de68": {
 "lang": "en",
 "text": "They had never seen anything so beautiful."
+},
+"047a8bac6f6d1699": {
+"lang": "en",
+"text": "They have made their communion."
+},
+"dbc050358db62431": {
+"lang": "en",
+"text": "They must wait for night."
+},
+"ec103c4234444363": {
+"lang": "en",
+"text": "They sit on their satchels in the corridor."
+},
+"d58502aa0da31988": {
+"lang": "en",
+"text": "They wait under a tree until dawn."
 },
 "91f76181dd8995ff": {
 "lang": "en",

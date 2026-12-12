@@ -761,6 +761,10 @@
 "lang": "fr",
 "text": "Il a tiré un coup, puis, quelques secondes après, les quatre autres."
 },
+"cf7166e7c3882d43": {
+"lang": "fr",
+"text": "Il a témoigné pour Raymond."
+},
 "9a34730dda5eeb0c": {
 "lang": "fr",
 "text": "Il a vomi pendant une partie de la matinée."
@@ -789,6 +793,10 @@
 "lang": "fr",
 "text": "Il coupe à travers champs."
 },
+"1d7c5f1bf98e3b26": {
+"lang": "fr",
+"text": "Il court pour attraper l'autobus."
+},
 "98afff04e66250c2": {
 "lang": "fr",
 "text": "Il craint d'avoir perdu la face en ne rendant pas le coup, et la réponse le rassure : Meursault ne le méprise pas."
@@ -808,6 +816,10 @@
 "68d76b2a744d136a": {
 "lang": "fr",
 "text": "Il dit qu'il est magasinier."
+},
+"0e37bb097dcf5375": {
+"lang": "fr",
+"text": "Il dit que Paris est sale."
 },
 "8d86a7628312dd20": {
 "lang": "fr",
@@ -840,6 +852,10 @@
 "d720e5de7b6af469": {
 "lang": "fr",
 "text": "Il explique que le soleil en est la cause."
+},
+"59a2e17c4b095cd3": {
+"lang": "fr",
+"text": "Il fait bouillir des pommes de terre pour le dîner."
 },
 "5474612e6f9f8d04": {
 "lang": "fr",
@@ -897,6 +913,10 @@
 "lang": "fr",
 "text": "Il lui offre une cigarette."
 },
+"40ab6eb595890383": {
+"lang": "fr",
+"text": "Il mange presque tout le déjeuner."
+},
 "d5d3a190809d4059": {
 "lang": "fr",
 "text": "Il montre que Raymond le traite désormais en complice et en ami proche, un lien que Meursault accepte sans l'avoir cherché."
@@ -909,9 +929,21 @@
 "lang": "fr",
 "text": "Il n'a jamais pu regretter quoi que ce soit, absorbé par le jour même ou le lendemain ; comme auparavant, il refuse de feindre un sentiment qu'il n'éprouve pas."
 },
+"763cabc2dcf54401": {
+"lang": "fr",
+"text": "Il n'a pas choisi d'avocat."
+},
 "7c87383b839ad4e3": {
 "lang": "fr",
 "text": "Il n'a pas le courage de faire l'effort de monter l'escalier et d'affronter les femmes, et il désire l'ombre et la fraîcheur de la source."
+},
+"94a6e1af2bcb3536": {
+"lang": "fr",
+"text": "Il n'a rien à dire à l'aumônier."
+},
+"f9323de6855f5d3e": {
+"lang": "fr",
+"text": "Il n'aime pas les dimanches."
 },
 "cac36dc3c6c89f67": {
 "lang": "fr",
@@ -928,6 +960,10 @@
 "12b6ac5ea864dc54": {
 "lang": "fr",
 "text": "Il ne se sent ni étrange ni monstrueux et voudrait qu'on l'aime bien, mais il sent que les autres le trouvent différent."
+},
+"063f6673ff5a2091": {
+"lang": "fr",
+"text": "Il ne voit aucune raison de changer."
 },
 "941a4f5033162eef": {
 "lang": "fr",
@@ -1009,6 +1045,10 @@
 "lang": "fr",
 "text": "Il s'évanouit."
 },
+"97a5613c222c93dd": {
+"lang": "fr",
+"text": "Il se lasse vite des discours."
+},
 "decefc0224cc68ff": {
 "lang": "fr",
 "text": "Il se rend aux bains, du côté du port."
@@ -1028,6 +1068,10 @@
 "263f8ee2a544b84b": {
 "lang": "fr",
 "text": "Il tend la main pour la première fois à la seule personne qui ait écouté son chagrin : sa perte fait naître l'émotion et attire l'attention sur la manière dont Meursault a vécu la sienne."
+},
+"5fc0134ffab561e2": {
+"lang": "fr",
+"text": "Il tend presque la main."
 },
 "37b688d1460d8550": {
 "lang": "fr",
@@ -1089,9 +1133,17 @@
 "lang": "fr",
 "text": "L'air s'est rafraîchi et il a un peu froid."
 },
+"d4ac3401967e478c": {
+"lang": "fr",
+"text": "L'appartement est maintenant trop grand pour lui."
+},
 "416fa6eb297b2acc": {
 "lang": "fr",
 "text": "L'asile est à Marengo, à quatre-vingts kilomètres d'Alger."
+},
+"6ecf1992104c4611": {
+"lang": "fr",
+"text": "L'asile se trouve à quatre-vingts kilomètres d'Alger."
 },
 "c674d04e2c0dd7fd": {
 "lang": "fr",
@@ -1157,13 +1209,29 @@
 "lang": "fr",
 "text": "La présence d'une foule de spectateurs qui l'accueilleraient en criant leur haine."
 },
+"e07615f3666d6ca5": {
+"lang": "fr",
+"text": "La salle est pleine."
+},
+"fdc0e1a383849f60": {
+"lang": "fr",
+"text": "La sentence est aussi solide que le mur."
+},
 "91b9396ee8d111d8": {
 "lang": "fr",
 "text": "La trompette d'un vendeur de glaces."
 },
+"a512b84737266f8d": {
+"lang": "fr",
+"text": "Le bruit lui donne le vertige."
+},
 "3ad6d35ef2f2360d": {
 "lang": "fr",
 "text": "Le chien qui gémit dans la chambre de Salamano."
+},
+"18f5d98a438d877f": {
+"lang": "fr",
+"text": "Le chien tire jusqu'à ce que le vieux trébuche."
 },
 "95574da7ad9f2e57": {
 "lang": "fr",
@@ -1321,6 +1389,14 @@
 "lang": "fr",
 "text": "Marie attend de l'amour et un engagement sérieux, comme la plupart des gens ; il ne veut feindre ni l'un ni l'autre, mais il accepte simplement parce qu'elle le souhaite."
 },
+"f3d27a99c535f6cd": {
+"lang": "fr",
+"text": "Marie cueille des iris."
+},
+"ed3703084333b678": {
+"lang": "fr",
+"text": "Marie rit de l'histoire du vieux."
+},
 "7b2906453c08d80a": {
 "lang": "fr",
 "text": "Marie rit, s'étonne de la cravate noire et a un recul, comme le feraient la plupart des gens ; lui annonce la mort sans détour et pense à la question de la faute, sans le dire."
@@ -1372,6 +1448,10 @@
 "785e2e17e49805b4": {
 "lang": "fr",
 "text": "On lui arrache des faits exacts pour composer le portrait d'un homme sans cœur ; elle pleure et proteste ouvertement, alors qu'il raconte la scène sans rien dire de ses sentiments."
+},
+"83e4b63a31dd1537": {
+"lang": "fr",
+"text": "On lui enlève les menottes."
 },
 "17289fe96d343c3b": {
 "lang": "fr",
@@ -1456,6 +1536,10 @@
 "2256cc97effa677c": {
 "lang": "fr",
 "text": "Par quels deux adjectifs a-t-on décrit le caractère de Meursault ?"
+},
+"0db41034eac8228f": {
+"lang": "fr",
+"text": "Par une petite fenêtre, il voit la mer."
 },
 "694e0d1169e69087": {
 "lang": "fr",
@@ -2661,6 +2745,10 @@
 "lang": "fr",
 "text": "Son revolver."
 },
+"bb68e9f207bfb523": {
+"lang": "fr",
+"text": "Son sort se décide sans lui."
+},
 "274e24eb171aced0": {
 "lang": "fr",
 "text": "Sur la couchette de Meursault."
@@ -2945,6 +3033,34 @@
 "lang": "en",
 "text": "Having shouted out his anger, he felt ready to live everything again."
 },
+"0a70eff37f505a7e": {
+"lang": "en",
+"text": "He boils potatoes for supper."
+},
+"10cdc7f50a09136b": {
+"lang": "en",
+"text": "He calls Paris dirty."
+},
+"7f534945897e385c": {
+"lang": "en",
+"text": "He dislikes Sundays."
+},
+"3367ec373da65c13": {
+"lang": "en",
+"text": "He eats almost all the lunch."
+},
+"b5ee8c2789964dd2": {
+"lang": "en",
+"text": "He has not chosen a lawyer."
+},
+"52b4a972a41b96ca": {
+"lang": "en",
+"text": "He has nothing to say to the chaplain."
+},
+"1f805b86d1c109ed": {
+"lang": "en",
+"text": "He nearly holds out his hand."
+},
 "4c73b8aa266d28f2": {
 "lang": "en",
 "text": "He preferred to cook some eggs rather than have people ask him questions he did not like."
@@ -2953,9 +3069,33 @@
 "lang": "en",
 "text": "He realised that he had just destroyed the happiness he had known on that beach."
 },
+"5a8cc6239c0b46f8": {
+"lang": "en",
+"text": "He runs for the bus."
+},
+"31dc784495667a99": {
+"lang": "en",
+"text": "He sees no reason to change."
+},
+"926ee8db59629234": {
+"lang": "en",
+"text": "He soon tires of the speeches."
+},
+"a29f9a6f94b5f2ad": {
+"lang": "en",
+"text": "He testified for Raymond."
+},
 "85df68eb1bbb1f13": {
 "lang": "en",
 "text": "He wanted Meursault to write her a letter that would make her regret what she had done."
+},
+"9ba7b851f90fc0c7": {
+"lang": "en",
+"text": "His fate is being settled without him."
+},
+"5065af516fa034bd": {
+"lang": "en",
+"text": "His handcuffs are removed."
 },
 "6ccb186c55157f7a": {
 "lang": "en",
@@ -3005,6 +3145,14 @@
 "lang": "en",
 "text": "It was the first time that so many people had taken an interest in him."
 },
+"566beffecb0db239": {
+"lang": "en",
+"text": "Marie laughs at the story of the old man."
+},
+"e9b1a410d505cca4": {
+"lang": "en",
+"text": "Marie picks irises."
+},
 "e9696890c7d01be0": {
 "lang": "en",
 "text": "No man is so guilty that God cannot forgive him, provided that he repents."
@@ -3025,13 +3173,29 @@
 "lang": "en",
 "text": "Salamano has been living with his dog for eight years, and the longer they live together, the more they resemble each other."
 },
+"fe1147a40712b156": {
+"lang": "en",
+"text": "The dog pulls until the old man stumbles."
+},
 "a9465e4093a1caa9": {
 "lang": "en",
 "text": "The faster the hearse goes, the further behind the old man falls, although he is doing his utmost to catch up with it."
 },
+"00e54956f4f8326b": {
+"lang": "en",
+"text": "The flat is now too big for him."
+},
+"eeb2f534f3eb5995": {
+"lang": "en",
+"text": "The home is eighty kilometres from Algiers."
+},
 "e8ef543a996c05bc": {
 "lang": "en",
 "text": "The more the magistrate spoke to me, the less I understood him, so hot was it in his office."
+},
+"0b82c4f321d463aa": {
+"lang": "en",
+"text": "The noise makes him dizzy."
 },
 "9b7d9a3311b82f30": {
 "lang": "en",
@@ -3053,9 +3217,21 @@
 "lang": "en",
 "text": "The prosecutor, whose duty it was to accuse him, made Marie say what she would have preferred to keep quiet."
 },
+"2713af77990bb3bb": {
+"lang": "en",
+"text": "The room is packed."
+},
+"2fda3cc9eb420355": {
+"lang": "en",
+"text": "The sentence is as solid as the wall."
+},
 "97ec047b2dc1bf19": {
 "lang": "en",
 "text": "The woman whose smile he could not return was sitting between two of his friends."
+},
+"3e9e22ac543deedc": {
+"lang": "en",
+"text": "Through a small window he can see the sea."
 },
 "ab37ce6a61ef6226": {
 "lang": "en",
