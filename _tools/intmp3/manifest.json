@@ -1169,9 +1169,21 @@
 "lang": "fr",
 "text": "ennuyeux"
 },
+"bbf0c03455369aeb": {
+"lang": "fr",
+"text": "fatigué"
+},
 "fa8cefbc2cdec59a": {
 "lang": "fr",
 "text": "fidèle"
+},
+"8536024d1bef2bca": {
+"lang": "fr",
+"text": "formel"
+},
+"fd73aff563e92af9": {
+"lang": "fr",
+"text": "fragile"
 },
 "2e3472cdbaf0f555": {
 "lang": "fr",
@@ -1185,6 +1197,10 @@
 "lang": "fr",
 "text": "généreux, généreuse"
 },
+"c8d6590d4224cc0d": {
+"lang": "fr",
+"text": "handicapé"
+},
 "8455a4a0411fd60e": {
 "lang": "fr",
 "text": "heureux"
@@ -1192,6 +1208,10 @@
 "3147eb3c7913f8a2": {
 "lang": "fr",
 "text": "honnête"
+},
+"9c19f547b35f3526": {
+"lang": "fr",
+"text": "immense"
 },
 "1ac71e44fd010469": {
 "lang": "fr",
@@ -1485,6 +1505,14 @@
 "lang": "fr",
 "text": "paralysé du cou aux pieds"
 },
+"cbe20bef1e19747c": {
+"lang": "fr",
+"text": "parisien"
+},
+"93bee77afe5aaf4e": {
+"lang": "fr",
+"text": "perdu"
+},
 "d1c4d6848de35518": {
 "lang": "fr",
 "text": "petit"
@@ -1537,6 +1565,14 @@
 "lang": "fr",
 "text": "spectaculaire"
 },
+"ffbf15ebad6bfffb": {
+"lang": "fr",
+"text": "spontané"
+},
+"ffed9f84b7b52f17": {
+"lang": "fr",
+"text": "surpris"
+},
 "9edd28b0d4a887d8": {
 "lang": "fr",
 "text": "sérieux"
@@ -1548,6 +1584,10 @@
 "2750974fce8d7699": {
 "lang": "fr",
 "text": "timide"
+},
+"890069816e6cdb9e": {
+"lang": "fr",
+"text": "touchant"
 },
 "b8c653de41ec3035": {
 "lang": "fr",

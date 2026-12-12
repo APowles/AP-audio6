@@ -1361,6 +1361,10 @@
 "lang": "fr",
 "text": "difficile"
 },
+"c1190d5cca0779b5": {
+"lang": "fr",
+"text": "discret"
+},
 "7b3c7c0e77d7791e": {
 "lang": "fr",
 "text": "drôle"
@@ -1384,6 +1388,18 @@
 "bb9663e5d4720d2a": {
 "lang": "fr",
 "text": "faible"
+},
+"bbf0c03455369aeb": {
+"lang": "fr",
+"text": "fatigué"
+},
+"36c9f9c10d84ab7b": {
+"lang": "fr",
+"text": "fier"
+},
+"8536024d1bef2bca": {
+"lang": "fr",
+"text": "formel"
 },
 "27c6571b02fa483c": {
 "lang": "fr",
@@ -1409,6 +1425,10 @@
 "lang": "fr",
 "text": "généreux"
 },
+"c8d6590d4224cc0d": {
+"lang": "fr",
+"text": "handicapé"
+},
 "8455a4a0411fd60e": {
 "lang": "fr",
 "text": "heureux"
@@ -1416,6 +1436,10 @@
 "3147eb3c7913f8a2": {
 "lang": "fr",
 "text": "honnête"
+},
+"54dbf6478bb8d820": {
+"lang": "fr",
+"text": "horrible"
 },
 "8070107e98be39bf": {
 "lang": "fr",
@@ -1681,6 +1705,10 @@
 "lang": "fr",
 "text": "ravi"
 },
+"831e3519b845eead": {
+"lang": "fr",
+"text": "ridicule"
+},
 "6963ef6b862b21ea": {
 "lang": "fr",
 "text": "rude"
@@ -1697,9 +1725,29 @@
 "lang": "fr",
 "text": "sinistre"
 },
+"ffbf15ebad6bfffb": {
+"lang": "fr",
+"text": "spontané"
+},
+"ffed9f84b7b52f17": {
+"lang": "fr",
+"text": "surpris"
+},
+"9eb5e62be34be51d": {
+"lang": "fr",
+"text": "sympathique"
+},
 "9edd28b0d4a887d8": {
 "lang": "fr",
 "text": "sérieux"
+},
+"e94d672170e2b388": {
+"lang": "fr",
+"text": "terrible"
+},
+"890069816e6cdb9e": {
+"lang": "fr",
+"text": "touchant"
 },
 "969238958c3b31e3": {
 "lang": "fr",
@@ -1828,6 +1876,10 @@
 "9d56294c9b4b8bb3": {
 "lang": "fr",
 "text": "vieux"
+},
+"8bff0805c809e726": {
+"lang": "fr",
+"text": "vivant"
 },
 "7cf1c0ca2da91fa1": {
 "lang": "fr",
