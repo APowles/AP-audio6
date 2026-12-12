@@ -1305,25 +1305,65 @@
 "lang": "fr",
 "text": "affreux, affreuse"
 },
+"9d9c37432849d422": {
+"lang": "fr",
+"text": "amical"
+},
+"bbcb604ff4f7b576": {
+"lang": "fr",
+"text": "amoureux"
+},
+"8af7af74dc9d13ba": {
+"lang": "fr",
+"text": "ancien"
+},
 "bba9ed6628fd66bd": {
 "lang": "fr",
 "text": "autoritaire"
+},
+"3794b60984f3879b": {
+"lang": "fr",
+"text": "beau"
 },
 "5ae2f28a1df60385": {
 "lang": "fr",
 "text": "blessé"
 },
+"c9678e2d048f0239": {
+"lang": "fr",
+"text": "bon"
+},
 "f25a0f64be8912c5": {
 "lang": "fr",
 "text": "bruyant"
+},
+"9e37756f59fe26fb": {
+"lang": "fr",
+"text": "chaleureux"
 },
 "d2fc4436bd31b82b": {
 "lang": "fr",
 "text": "chaleureux, chaleureuse"
 },
+"5908de2eb5e2c604": {
+"lang": "fr",
+"text": "content"
+},
 "c12e72cabf2d1765": {
 "lang": "fr",
 "text": "coupable"
+},
+"ff3ce95d5e81492e": {
+"lang": "fr",
+"text": "courageux"
+},
+"5d83e5722aa52045": {
+"lang": "fr",
+"text": "difficile"
+},
+"7b3c7c0e77d7791e": {
+"lang": "fr",
+"text": "drôle"
 },
 "fb5121e3b1d8c599": {
 "lang": "fr",
@@ -1341,9 +1381,49 @@
 "lang": "fr",
 "text": "ensoleillé"
 },
+"bb9663e5d4720d2a": {
+"lang": "fr",
+"text": "faible"
+},
+"27c6571b02fa483c": {
+"lang": "fr",
+"text": "froid"
+},
+"e8afdafa6b31a9be": {
+"lang": "fr",
+"text": "gentil"
+},
 "6f57d099d00b97c0": {
 "lang": "fr",
 "text": "glacial"
+},
+"2e3472cdbaf0f555": {
+"lang": "fr",
+"text": "grand"
+},
+"d27b4f209d3bf919": {
+"lang": "fr",
+"text": "gris"
+},
+"c3dd908118e1e364": {
+"lang": "fr",
+"text": "généreux"
+},
+"8455a4a0411fd60e": {
+"lang": "fr",
+"text": "heureux"
+},
+"3147eb3c7913f8a2": {
+"lang": "fr",
+"text": "honnête"
+},
+"8070107e98be39bf": {
+"lang": "fr",
+"text": "impoli"
+},
+"a00128187ae60aa0": {
+"lang": "fr",
+"text": "inquiet"
 },
 "4d77e4be597e5891": {
 "lang": "fr",
@@ -1565,21 +1645,69 @@
 "lang": "fr",
 "text": "les vacances"
 },
+"a5c352918f87d9bb": {
+"lang": "fr",
+"text": "libre"
+},
 "c69ec40de50e0849": {
 "lang": "fr",
 "text": "loyal"
+},
+"ba497a07764a8cf0": {
+"lang": "fr",
+"text": "malheureux"
+},
+"dd40bdb217b479bb": {
+"lang": "fr",
+"text": "méchant"
+},
+"d6161e8d7ed31e4f": {
+"lang": "fr",
+"text": "nouveau"
 },
 "28fdb2b3a2d21db5": {
 "lang": "fr",
 "text": "patient"
 },
+"d1c4d6848de35518": {
+"lang": "fr",
+"text": "petit"
+},
+"1b2a587ca9c0180d": {
+"lang": "fr",
+"text": "pluvieux"
+},
+"3e4f8cea88f55936": {
+"lang": "fr",
+"text": "ravi"
+},
 "6963ef6b862b21ea": {
 "lang": "fr",
 "text": "rude"
 },
+"163b50b619f63035": {
+"lang": "fr",
+"text": "seul"
+},
+"0d9cbb990ff42e47": {
+"lang": "fr",
+"text": "simple"
+},
 "a45cdae096c2da30": {
 "lang": "fr",
 "text": "sinistre"
+},
+"9edd28b0d4a887d8": {
+"lang": "fr",
+"text": "sérieux"
+},
+"969238958c3b31e3": {
+"lang": "fr",
+"text": "travailleur"
+},
+"9fbd18099f12343a": {
+"lang": "fr",
+"text": "triste"
 },
 "9766525f0a034aef": {
 "lang": "fr",
@@ -1697,6 +1825,10 @@
 "lang": "fr",
 "text": "une île"
 },
+"9d56294c9b4b8bb3": {
+"lang": "fr",
+"text": "vieux"
+},
 "7cf1c0ca2da91fa1": {
 "lang": "fr",
 "text": "« Bienvenue chez les Ch'tis » est une comédie française qui se passe dans le Nord de la France. Philippe, directeur d'un bureau de poste dans le Sud, est muté à Bergues pour deux ans, comme punition. Il a peur de cette région, car tout le monde lui dit qu'il y fait froid et que les gens sont durs. En réalité, il y trouve des amis fidèles, et il ne veut plus partir."
@@ -1760,6 +1892,10 @@
 "70e0d6a18c62a5e6": {
 "lang": "fr",
 "text": "Étant donné que Julie est triste, Philippe demande une mutation sur la côte."
+},
+"73cfcc24669b5044": {
+"lang": "fr",
+"text": "égoïste"
 },
 "054fb62f59cf9f9a": {
 "lang": "fr",

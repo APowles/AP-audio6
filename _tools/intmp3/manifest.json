@@ -1117,13 +1117,65 @@
 "lang": "fr",
 "text": "ahurissant"
 },
+"9d9c37432849d422": {
+"lang": "fr",
+"text": "amical"
+},
+"bbcb604ff4f7b576": {
+"lang": "fr",
+"text": "amoureux"
+},
+"8af7af74dc9d13ba": {
+"lang": "fr",
+"text": "ancien"
+},
+"a2cf4d74b80e7b6c": {
+"lang": "fr",
+"text": "bizarre"
+},
+"c9678e2d048f0239": {
+"lang": "fr",
+"text": "bon"
+},
+"9e37756f59fe26fb": {
+"lang": "fr",
+"text": "chaleureux"
+},
+"9c03f7e4bcfd91cb": {
+"lang": "fr",
+"text": "cruel"
+},
+"e5b162be452327cb": {
+"lang": "fr",
+"text": "curieux"
+},
+"0efefe59599bcfbe": {
+"lang": "fr",
+"text": "célèbre"
+},
+"5d83e5722aa52045": {
+"lang": "fr",
+"text": "difficile"
+},
+"7b3c7c0e77d7791e": {
+"lang": "fr",
+"text": "drôle"
+},
 "d773a8acd0e99f9a": {
 "lang": "fr",
 "text": "désapprobateur, désapprobatrice"
 },
+"4c6e6a92d37f9bdf": {
+"lang": "fr",
+"text": "ennuyeux"
+},
 "fa8cefbc2cdec59a": {
 "lang": "fr",
 "text": "fidèle"
+},
+"2e3472cdbaf0f555": {
+"lang": "fr",
+"text": "grand"
 },
 "0b0f4bf3d206f4c7": {
 "lang": "fr",
@@ -1133,6 +1185,14 @@
 "lang": "fr",
 "text": "généreux, généreuse"
 },
+"8455a4a0411fd60e": {
+"lang": "fr",
+"text": "heureux"
+},
+"3147eb3c7913f8a2": {
+"lang": "fr",
+"text": "honnête"
+},
 "1ac71e44fd010469": {
 "lang": "fr",
 "text": "impatient"
@@ -1140,6 +1200,10 @@
 "8070107e98be39bf": {
 "lang": "fr",
 "text": "impoli"
+},
+"eafb1f2d95d5d898": {
+"lang": "fr",
+"text": "jeune"
 },
 "4938a1ed4d8affcb": {
 "lang": "fr",
@@ -1393,6 +1457,14 @@
 "lang": "fr",
 "text": "les allocations chômage"
 },
+"a5c352918f87d9bb": {
+"lang": "fr",
+"text": "libre"
+},
+"7493fad99b0691aa": {
+"lang": "fr",
+"text": "malade"
+},
 "c9696a7e2fab7ec8": {
 "lang": "fr",
 "text": "maladroit"
@@ -1401,9 +1473,29 @@
 "lang": "fr",
 "text": "malheureux, malheureuse"
 },
+"c53dbc2c8eb60c0a": {
+"lang": "fr",
+"text": "moderne"
+},
+"d6161e8d7ed31e4f": {
+"lang": "fr",
+"text": "nouveau"
+},
 "5f3f9ab549c25b9e": {
 "lang": "fr",
 "text": "paralysé du cou aux pieds"
+},
+"d1c4d6848de35518": {
+"lang": "fr",
+"text": "petit"
+},
+"e04d60b04463f401": {
+"lang": "fr",
+"text": "poli"
+},
+"1f4b13928696b603": {
+"lang": "fr",
+"text": "populaire"
 },
 "5911602def519587": {
 "lang": "fr",
@@ -1413,13 +1505,41 @@
 "lang": "fr",
 "text": "prudent"
 },
+"a7bc3e06c86b8c20": {
+"lang": "fr",
+"text": "rapide"
+},
 "b5b5e77a6cb1d652": {
 "lang": "fr",
 "text": "rapprocher deux mondes"
 },
+"9cd6a0f73b15448a": {
+"lang": "fr",
+"text": "responsable"
+},
+"74ce1ac90ddd409d": {
+"lang": "fr",
+"text": "riche"
+},
+"163b50b619f63035": {
+"lang": "fr",
+"text": "seul"
+},
+"0d9cbb990ff42e47": {
+"lang": "fr",
+"text": "simple"
+},
+"db7e0462e2bea1a2": {
+"lang": "fr",
+"text": "souriant"
+},
 "961f014e8059dc27": {
 "lang": "fr",
 "text": "spectaculaire"
+},
+"9edd28b0d4a887d8": {
+"lang": "fr",
+"text": "sérieux"
 },
 "060a1e28aacfdabf": {
 "lang": "fr",
@@ -1432,6 +1552,10 @@
 "b8c653de41ec3035": {
 "lang": "fr",
 "text": "traiter quelqu'un d'égal à égal"
+},
+"9fbd18099f12343a": {
+"lang": "fr",
+"text": "triste"
 },
 "281351cdb55ebf0e": {
 "lang": "fr",
@@ -1589,6 +1713,10 @@
 "lang": "fr",
 "text": "vide"
 },
+"9d56294c9b4b8bb3": {
+"lang": "fr",
+"text": "vieux"
+},
 "9a07ce11ee3ab402": {
 "lang": "fr",
 "text": "vif, vive"
@@ -1660,6 +1788,10 @@
 "3b8cae36a9c20236": {
 "lang": "fr",
 "text": "Étant donné que Philippe est seul sans Driss, Yvonne téléphone à Driss."
+},
+"804006b043a4e3d6": {
+"lang": "fr",
+"text": "élégant"
 },
 "054fb62f59cf9f9a": {
 "lang": "fr",
