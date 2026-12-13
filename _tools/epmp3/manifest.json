@@ -661,13 +661,13 @@
 "lang": "fr",
 "text": "Le départ des deux frères est emblématique de la fin de l’enfance, à bien des égards."
 },
-"e35a2b26a9c6013d": {
+"e8f3dd3e9a366847": {
 "lang": "en",
-"text": "through this choice of shot, the viewer feels as if he is VERBING"
+"text": "through this choice of narrator, the reader feels as if he is VERBING"
 },
-"90cc2818fd06c163": {
+"38b740595dbd5b23": {
 "lang": "fr",
-"text": "à travers ce choix de plan, le spectateur a l’impression de INF"
+"text": "à travers ce choix de narrateur, le lecteur a l’impression de INF"
 },
 "ef6e08202296c88e": {
 "lang": "fr",
@@ -960,6 +960,18 @@
 "bbf9d018a26771d9": {
 "lang": "fr",
 "text": "Cette scène est poignante, d’autant plus que Joseph n’est qu’un enfant."
+},
+"7d6d3ce76778c932": {
+"lang": "en",
+"text": "X is not without echoes of Y"
+},
+"d572403ef14f6bdd": {
+"lang": "fr",
+"text": "X n’est pas sans rappeler Y"
+},
+"d72a707435a08991": {
+"lang": "fr",
+"text": "Le retour de Jo n’est pas sans rappeler le début du récit : la boutique porte toujours les mêmes lettres."
 },
 "463375e8d6755de9": {
 "lang": "en",
@@ -1733,14 +1745,6 @@
 "lang": "fr",
 "text": "Cette scène est choquante, d’autant plus que Meursault reste calme."
 },
-"7d6d3ce76778c932": {
-"lang": "en",
-"text": "X is not without echoes of Y"
-},
-"d572403ef14f6bdd": {
-"lang": "fr",
-"text": "X n’est pas sans rappeler Y"
-},
 "197b3a9a5555ece2": {
 "lang": "fr",
 "text": "La fin du roman n’est pas sans rappeler le début : Meursault y pense à sa mère."
@@ -2136,6 +2140,14 @@
 "484901597a307b1d": {
 "lang": "fr",
 "text": "Le père Jean est emblématique du courage moral, à bien des égards."
+},
+"e35a2b26a9c6013d": {
+"lang": "en",
+"text": "through this choice of shot, the viewer feels as if he is VERBING"
+},
+"90cc2818fd06c163": {
+"lang": "fr",
+"text": "à travers ce choix de plan, le spectateur a l’impression de INF"
 },
 "38fc09fbd72bbf16": {
 "lang": "fr",
