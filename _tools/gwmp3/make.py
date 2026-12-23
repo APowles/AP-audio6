@@ -16,12 +16,12 @@ LANG = sys.argv[sys.argv.index('--lang') + 1] if '--lang' in sys.argv else 'fr'
 OUT = os.path.join(ROOT, 'gr' + LANG + 'audio')
 MAN = os.path.join(ROOT, '_tools', 'gwmp3', 'manifest.json')
 VOICES = {
-    'fr': ['fr-FR-RemyMultilingualNeural', 'fr-FR-HenriNeural'],
+    'fr': ['fr-FR-HenriNeural'],   # 23 Dec 2026 (Andrew): never a multilingual voice for a new recording
     'en': ['en-GB-RyanNeural', 'en-GB-ThomasNeural'],   # a British man for the English prompts (Andrew, 2 Dec 2026)
-    'it': ['it-IT-GiuseppeMultilingualNeural', 'it-IT-DiegoNeural'],
+    'it': ['it-IT-DiegoNeural'],
     'es': ['es-ES-AlvaroNeural', 'es-ES-ElviraNeural'],
 }
-SHORT_IT = ['it-IT-DiegoNeural', 'it-IT-GiuseppeMultilingualNeural']   # 1-3 word Italian items: Diego (Giuseppe guesses the language of a single word)
+SHORT_IT = ['it-IT-DiegoNeural']   # 1-3 word Italian items: Diego (Giuseppe guesses the language of a single word)
 HAS_WORD = re.compile(r'[A-Za-zÀ-ÿ0-9]')
 
 def _load(name):
